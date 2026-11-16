@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Repaso de Cisticercosis · Parasitología</title>
+<style>
+:root{--ink:#0b2a4a;--b2:#14507f;--sky:#dff0fa;--sky2:#f1f8fd;--bg:#f6fafd;--ac:#e8590c;--ac2:#fff1e6;--ok:#1a7f4b;--bad:#c0392b;--bd:#c9deec;--tx:#1d2b3a}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font:16px/1.55 "Segoe UI",system-ui,sans-serif;background:var(--bg);color:var(--tx)}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;color:var(--ink);line-height:1.2}
+h2{font-size:1.6rem;margin:0 0 .6rem;border-bottom:3px solid var(--sky);padding-bottom:.3rem}h3{font-size:1.1rem;margin:.2rem 0 .4rem;color:var(--b2)}
+header{position:fixed;top:0;left:0;right:0;height:56px;background:var(--ink);color:#fff;display:flex;align-items:center;gap:.6rem;padding:0 .8rem;z-index:20}
+header b{font-family:Georgia,serif;font-size:1.05rem;white-space:nowrap}
+#menu{background:none;border:0;color:#fff;font-size:1.5rem;cursor:pointer;display:none}
+#q{flex:1;max-width:340px;margin-left:auto;padding:.45rem .7rem;border-radius:8px;border:0;font-size:.95rem}
+#pg{width:110px;height:10px;background:#ffffff33;border-radius:9px;overflow:hidden}#pg div{height:100%;background:var(--ac);width:0}
+nav{position:fixed;top:56px;left:0;bottom:0;width:236px;background:#fff;border-right:1px solid var(--bd);overflow:auto;padding:.7rem;z-index:15}
+nav a{display:flex;justify-content:space-between;padding:.45rem .6rem;border-radius:8px;color:var(--ink);text-decoration:none;font-size:.93rem}
+nav a:hover,nav a.on{background:var(--sky)}nav a.done::after{content:"✓";color:var(--ok);font-weight:700}
+nav small{display:block;margin:.8rem .6rem .2rem;color:#5b7690;text-transform:uppercase;letter-spacing:.06em;font-size:.72rem}
+main{margin:56px 0 0 236px;padding:1.2rem;max-width:1050px}
+section{margin-bottom:2.2rem}
+.card{background:#fff;border:1px solid var(--bd);border-radius:12px;padding:1rem 1.1rem;margin:.8rem 0;box-shadow:0 1px 3px #0b2a4a10}
+.hero{background:linear-gradient(135deg,var(--ink),var(--b2));color:#fff;border-radius:14px;padding:1.4rem}.hero h1{color:#fff;margin:.1rem 0 .4rem;font-size:1.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:.7rem}
+.tag{display:inline-block;font:700 .68rem/1 system-ui;letter-spacing:.05em;padding:.28rem .5rem;border-radius:5px;margin-right:.4rem;vertical-align:middle;text-transform:uppercase}
+.mi{background:var(--ac);color:#fff}.pf{background:#7b3fe4;color:#fff}.re{background:var(--b2);color:#fff}.nc{background:#b3261e;color:#fff}.dc{background:#0f766e;color:#fff}.bk{background:#475569;color:#fff}.nv{background:#e8590c22;color:#9a3d06}
+i.p,i.a,i.b{font:700 .62rem/1 system-ui;font-style:normal;padding:.15rem .35rem;border-radius:4px;margin-right:.3rem;vertical-align:middle}
+i.p::before{content:"PROF"}i.a::before{content:"ATÍAS"}i.b::before{content:"BANCO"}
+i.p{background:#ede3ff;color:#5b21b6}i.a{background:#d9f0ff;color:#075985}i.b{background:#e2e8f0;color:#334155}
+.hl{border-left:5px solid var(--ac);background:var(--ac2);padding:.6rem .8rem;border-radius:0 8px 8px 0;margin:.6rem 0}
+.note{border-left:5px solid #d99a00;background:#fff8e1;padding:.6rem .8rem;border-radius:0 8px 8px 0;margin:.6rem 0;font-size:.93rem}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:520px}
+th{background:var(--ink);color:#fff;text-align:left;padding:.5rem .6rem}td{padding:.45rem .6rem;border-bottom:1px solid var(--bd);vertical-align:top}tr:nth-child(even) td{background:var(--sky2)}td:first-child{font-weight:600;color:var(--ink)}
+ul,ol{margin:.3rem 0;padding-left:1.3rem}li{margin:.2rem 0}
+details{background:var(--sky2);border:1px solid var(--bd);border-radius:8px;padding:.45rem .7rem;margin:.5rem 0}summary{cursor:pointer;font-weight:600;color:var(--b2)}
+button,.btn{font:600 .92rem system-ui;background:var(--ink);color:#fff;border:0;border-radius:8px;padding:.55rem .95rem;cursor:pointer}
+.btn.alt{background:#fff;color:var(--ink);border:1px solid var(--ink)}.btn:disabled{opacity:.4;cursor:not-allowed}.btns{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.8rem}
+.chk{margin-top:.8rem;font-size:.9rem;color:#456}.chk input{margin-right:.4rem}
+.fc{min-height:170px;display:flex;align-items:center;justify-content:center;text-align:center;padding:1.4rem;border-radius:14px;cursor:pointer;font-size:1.15rem;background:var(--sky);border:2px solid var(--b2);color:var(--ink)}
+.fc.back{background:var(--ink);color:#fff;border-color:var(--ac)}
+.qh{display:flex;justify-content:space-between;font-weight:600;color:var(--b2)}.bar{height:8px;background:var(--sky);border-radius:9px;margin:.4rem 0 .8rem;overflow:hidden}.bar div{height:100%;background:var(--ac)}
+.qq{font-size:1.08rem;font-weight:600}.opt{display:block;padding:.5rem .7rem;border:1px solid var(--bd);border-radius:8px;margin:.35rem 0;cursor:pointer}.opt:hover{background:var(--sky2)}
+.mrow{display:flex;gap:.6rem;align-items:center;margin:.35rem 0;flex-wrap:wrap}.mrow span{flex:1 1 220px}select,textarea{font:inherit;padding:.4rem;border:1px solid var(--bd);border-radius:8px;max-width:100%}textarea{width:100%;min-height:70px}
+.fb{margin-top:.7rem;padding:.7rem;border-radius:8px}.fb.ok{background:#e4f6ec;border-left:5px solid var(--ok)}.fb.no{background:#fdeceb;border-left:5px solid var(--bad)}.fb.nu{background:var(--sky2);border-left:5px solid var(--b2)}
+.big{font:700 2.2rem Georgia,serif;color:var(--ink)}.rev{border-top:1px solid var(--bd);padding:.6rem 0}
+#top{position:fixed;right:14px;bottom:14px;width:44px;height:44px;border-radius:50%;background:var(--ac);font-size:1.2rem;z-index:10;padding:0}
+svg text{font:12px system-ui;fill:#0b2a4a}
+@media(max-width:860px){nav{transform:translateX(-100%);transition:.2s}nav.open{transform:none;box-shadow:4px 0 16px #0004}main{margin-left:0;padding:.8rem}#menu{display:block}#pg{display:none}h2{font-size:1.35rem}}
+</style></head><body>
+<header><button id="menu" aria-label="Menú">☰</button><b>Cisticercosis · Repaso</b><div id="pg" title="Progreso de estudio"><div></div></div><input id="q" type="search" placeholder="Buscar término…"></header>
+<nav id="nav"></nav>
+<main>
+<section id="inicio"><div class="hero"><h1>Repaso de Cisticercosis</h1><p>Prioridad de fuentes: <i class="p"></i>diapositivas del Dr. Barriga · <i class="a"></i>Atías, <em>Parasitología Médica</em> (caps. Cisticercosis y Neurocisticercosis) · <i class="b"></i>banco de exámenes anteriores. Cuando una fuente difiere de otra, se indica de cuál procede cada dato.</p>
+<div class="btns"><button onclick="go('gen')">Empezar</button><button class="btn alt" onclick="go('clave')">Lo más importante</button><button class="btn alt" onclick="go('banco')">Practicar</button><button class="btn alt" id="exp">Expandir/contraer ampliaciones</button></div></div>
+<div class="grid" id="stats"></div><div id="sr" class="note" hidden></div></section>
+
+<section class="study" id="gen" data-t="A. Generalidades"><h2>A. Generalidades y definición</h2>
+<div class="card"><h3><i class="p"></i>Definición</h3><p>Enfermedad causada por la <b>larva de <i>Taenia solium</i></b>. Afecta principalmente a <b>cerdos y al hombre</b>; el compromiso del <b>SNC</b> es el de mayor gravedad. La cisticercosis y la malaria son las dos parasitosis humanas más comunes del SNC.</p>
+<details><summary>Ampliación (Atías)</summary><p><i class="a"></i>Infección producida por cisticercos. En el hombre es importante <b><i>Cysticercus cellulosae</i></b>, metacestodo o forma larval de <i>T. solium</i>, que normalmente infecta al cerdo (hospedero intermediario habitual) pero también al ser humano.</p></details></div>
+<div class="card"><h3>Teniasis vs cisticercosis <span class="tag nv">No confundir</span></h3><div class="tw"><table><tr><th></th><th>Teniasis</th><th>Cisticercosis</th></tr>
+<tr><td>Forma que se ingiere</td><td>Cisticerco en carne de cerdo cruda o mal cocida</td><td>Huevos de <i>T. solium</i></td></tr>
+<tr><td>Forma en el hombre</td><td>Parásito adulto en el intestino delgado (fijado por el escólex)</td><td>Cisticerco en los tejidos</td></tr>
+<tr><td>Papel del hombre</td><td>Hospedero definitivo (único natural)</td><td>Hospedero intermediario (accidental, <i class="a"></i>Atías)</td></tr>
+<tr><td>Cerdo</td><td>Fuente de la carne infectante</td><td>Hospedero intermediario habitual: ingiere huevos o proglótides</td></tr></table></div>
+<div class="hl"><span class="tag mi">Muy importante</span><i class="p"></i>El hombre puede ser a la vez hospedero intermediario y definitivo en esta parasitosis. Es el <b>único hospedero definitivo natural</b> de <i>T. solium</i>.</div>
+<p><i class="a"></i>Los huevos de <i>T. saginata</i> ingeridos por el hombre no producirían cisticercosis por <i>C. bovis</i> (razones no bien establecidas).</p></div>
+<div class="card"><h3>Importancia médica y epidemiológica</h3><ul><li><i class="p"></i>Neurocisticercosis: forma más grave; observada en 17 países de América Latina; se estima 100 de cada 100.000 habitantes. Tasas más altas: Brasil, Chile, Salvador, Guatemala, México y Perú.</li>
+<li><i class="a"></i>Problema de salud pública (gravedad en el hombre) y económico (decomisos). En América Latina, tasas en autopsias de 50 a 600 por 100.000 habitantes, cifras que suben ~10 veces en encuestas serológicas. El 40% de los casos de cisticercosis humana tiene localización cerebral.</li></ul></div></section>
+
+<section class="study" id="morf" data-t="B. Morfología"><h2>B. Morfología</h2>
+<div class="card"><h3>Formas del cisticerco</h3><div class="tw"><table><tr><th></th><th>Vesicular o quística</th><th>Racemosa</th><th>Intermedia <i class="a"></i></th></tr>
+<tr><td>Frecuencia</td><td>La más frecuente</td><td>Menos frecuente</td><td>Variante de transición en algunos casos</td></tr>
+<tr><td>Aspecto</td><td>Quistes redondos u ovalados, blanco-transparentes, de 0,5 a 1 cm (<i class="a"></i>5–10 mm, “grano de arroz”)</td><td>Múltiples sacos en racimo, membrana más delgada (<i class="a"></i>“hollejos de uva”)</td><td>Mayor tamaño que la quística</td></tr>
+<tr><td>Tamaño</td><td>0,5–1 cm</td><td>Mayor tamaño (<i class="a"></i>puede medir 10 cm o más)</td><td>Mayor tamaño</td></tr>
+<tr><td>Escólex</td><td><b>Presente</b> (invaginado, visto como punto opaco)</td><td><b>Ausente</b> a simple vista (<i class="a"></i>histología puede mostrar vestigios)</td><td>Escólex total o parcialmente evaginado, visible a ojo desnudo</td></tr>
+<tr><td>Contenido</td><td>Líquido</td><td>Líquido transparente</td><td>—</td></tr>
+<tr><td>Cuadro clínico</td><td>Benigna o asintomática</td><td>Neurocisticercosis graves</td><td>Neurocisticercosis meningobasales graves</td></tr></table></div>
+<div class="hl"><span class="tag pf">Pregunta frecuente</span>Con escólex = vesicular · sin escólex = racemosa.</div></div>
+<div class="card"><h3><i class="p"></i>Escólex y pared vesicular</h3><ul><li>Cuando existe, el escólex es <b>invaginado</b>, con <b>cuatro ventosas</b> y <b>dos coronas de ganchos</b> (<i class="a"></i>“dos filas”) y cuerpo (proglótides hermafroditas).</li>
+<li>La pared vesicular tiene <b>tres capas</b>: externa (acidófila, muy característica por su forma festoneada), media (tejido conjuntivo) e interna (retículo de fibrillas). En las capas interna y media hay abundantes <b>corpúsculos calcáreos</b> en forma de vacuolas.</li></ul>
+<details><summary>Origen de la forma racemosa</summary><p><i class="p"></i>Larva degenerada de <i>T. solium</i> que crece irregularmente en cavidades del SNC (cerebro, cerebelo, médula o bulbo) y excepcionalmente en el parénquima; o larva de tenia de animales de clasificación no definida.</p><p><i class="a"></i>Es muy similar a <i>Multiceps multiceps</i> (cenurosis), pero el cenuro bien desarrollado contiene cientos de escólices y el cisticerco tiene un escólex único con las características de <i>T. solium</i>. Estas formas solo se encontraban en el cerebro humano.</p></details></div></section>
+
+<section class="study" id="ciclo" data-t="C. Ciclo biológico"><h2>C. Ciclo biológico y transmisión</h2>
+<div class="card tw"><svg viewBox="0 0 720 330" width="100%" style="min-width:600px" role="img" aria-label="Ciclo biológico">
+<defs><marker id="ar" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto"><path d="M0,0L9,4.5L0,9z" fill="#e8590c"/></marker></defs>
+<g fill="#dff0fa" stroke="#14507f" stroke-width="1.5"><rect x="10" y="15" width="190" height="64" rx="10"/><rect x="265" y="15" width="190" height="64" rx="10"/><rect x="520" y="15" width="190" height="64" rx="10"/><rect x="520" y="150" width="190" height="64" rx="10"/><rect x="10" y="150" width="190" height="64" rx="10"/></g>
+<rect x="265" y="130" width="190" height="104" rx="10" fill="#fff1e6" stroke="#e8590c" stroke-width="1.5"/>
+<g text-anchor="middle"><text x="105" y="40" font-weight="700">1 · Hombre con teniasis</text><text x="105" y="58">adulto en intestino delgado</text>
+<text x="360" y="40" font-weight="700">2 · Huevos y proglótides</text><text x="360" y="58">salen con las heces (ano)</text>
+<text x="615" y="40" font-weight="700">3 · Cerdo (HI)</text><text x="615" y="58">ingiere huevos: coprofagia</text>
+<text x="615" y="175" font-weight="700">4 · Cisticercos en carne</text><text x="615" y="193">de cerdo (2–3 meses)</text>
+<text x="105" y="175" font-weight="700">5 · Hombre come carne</text><text x="105" y="193">cruda/mal cocida → TENIASIS</text>
+<text x="360" y="152" font-weight="700">Hombre ingiere huevos</text><text x="360" y="170">agua, alimentos, manos</text><text x="360" y="187">(ano-mano-boca), vómito</text><text x="360" y="208" font-weight="700" fill="#e8590c">→ CISTICERCOSIS</text><text x="360" y="224">oncosfera → sangre → tejidos</text></g>
+<g stroke="#e8590c" stroke-width="2.2" fill="none" marker-end="url(#ar)"><path d="M200 47H262"/><path d="M455 47H517"/><path d="M615 79V147"/><path d="M615 214V262H105V217"/><path d="M105 150V82"/><path d="M360 79V127"/></g>
+<text x="360" y="285" text-anchor="middle" font-size="11">Hombre = único HD natural de T. solium; la cisticercosis humana es una infección accidental por huevos</text></svg></div>
+<div class="card"><h3>Pasos del ciclo</h3><ol><li><i class="p"></i>Animales u hombre adquieren cisticercos al ingerir <b>huevos</b> de <i>T. solium</i> (actúan como hospederos intermediarios).</li><li>Los huevos salen en proglótides o con las heces de personas con la tenia adulta.</li><li>Las <b>oncosferas (embriones hexacantos)</b> se liberan en el intestino delgado, penetran la pared y llegan a la circulación → pulmón → corazón izquierdo → circulación arterial a diversos sitios, donde forman cisticercos.</li><li><b>De 2 a 3 meses</b> entre la llegada del huevo al intestino y la formación del cisticerco.</li><li>El hombre adquiere la teniasis al comer carne de cerdo cruda con cisticercos.</li></ol>
+<details><summary>Ampliación (Atías)</summary><p><i class="a"></i>La oncosfera, con sus ganchitos, se interna en la mucosa intestinal, penetra los vasos mesentéricos y se disemina por todos los órganos; sufre vesiculización y forma el cisticerco. El huevo de <i>T. solium</i> es <b>inmediatamente infectante</b>, por eso es fácil la infección por el mecanismo ano-mano-boca.</p></details>
+<div class="hl"><span class="tag dc">Dato clave</span><i class="p"></i>Los cisticercos pueden permanecer <b>viables por muchos años</b> y aparecer con notable diferencia de tiempo (maduración irregular; etapa latente). Vida de una larva: <b>~5 años</b>.</div></div>
+<div class="card"><h3>Mecanismos de adquisición <span class="tag pf">Pregunta frecuente</span></h3><ul><li><b>Heteroinfección</b> (la más frecuente <i class="p"></i>): ingerir huevos de otra persona parasitada.</li><li><b>Autoinfección</b> (paciente con <i>T. solium</i> intestinal): <b>externa</b> (manos o alimentos contaminados con sus propios huevos; ano-mano-boca) o <b>interna</b> (regurgitación de proglótides al estómago, que liberan huevos).</li><li><i class="a"></i>Alimentos o agua contaminados con heces humanas; manos de un portador con malos hábitos higiénicos; <b>vómitos</b> de un portador (el jugo gástrico digiere las paredes de los huevos).</li></ul></div></section>
+
+<section class="study" id="epi" data-t="D. Epidemiología"><h2>D. Epidemiología</h2>
+<div class="card"><ul><li><i class="p"></i>Distribución <b>mundial</b>, coincide con la de la infección por la tenia adulta. Problema serio en países ganaderos: México, Bahamas, Argentina, Uruguay y la India. <b>En el Perú: Puno, Junín, Cajamarca y Cusco.</b></li>
+<li><i class="p"></i>Pacientes de procedencia rural, más frecuente en adultos jóvenes, que pueden tener o haber tenido teniasis.</li>
+<li><b>Factores que favorecen la transmisión</b> <i class="p"></i>: fecalismo al aire libre (contaminación fecal del suelo); falta de diagnóstico y tratamiento precoz de la teniasis humana; crianza deficiente del cerdo; ausencia de inspección médico-veterinaria en mataderos.</li>
+<li><b>Fuente y transmisión</b> <i class="p"></i>: el hombre se infecta por huevos provenientes del intestino de otra persona (alimentos, agua o manos); el cerdo ingiere los huevos por <b>coprofagia</b>; los huevos viven solo semanas o meses; la lluvia puede dispersarlos y contaminar hortalizas.</li>
+<li><i class="p"></i>Datos de cisticercosis porcina provienen de inspección en mataderos y frigoríficos; los cerdos de granjas familiares, sacrificados por sus dueños, no tienen inspección veterinaria.</li>
+<li><i class="a"></i>Cerdos infectados faenados en matanzas domiciliarias o mataderos clandestinos pueden llegar al consumo y cerrar el ciclo.</li></ul></div></section>
+
+<section class="study" id="pato" data-t="E–F. Patogenia y localizaciones"><h2>E–F. Patogenia y localización</h2>
+<div class="card"><h3>Mecanismo de daño</h3><p><i class="p"></i><i class="a"></i>Los cisticercos se comportan como <b>pequeños tumores</b>: daño mecánico (presión sobre tejidos, obstrucciones). Atías agrega las manifestaciones propias de un parásito vivo en el hospedero.</p>
+<div class="hl"><span class="tag mi">Muy importante</span><b>Gravedad y pronóstico dependen de:</b> localización, tipo (vesicular o racemoso; los racemosos son mucho más graves <i class="a"></i>), número y vitalidad del parásito. <i class="b"></i>El banco añade <b>tamaño</b> en algunas versiones.</div>
+<ul><li><i class="p"></i>Mientras el cisticerco viva no se presentan complicaciones; el problema es cuando el quiste <b>calcifica</b> (inducción distrófica).</li><li><i class="a"></i>Cuando el parásito muere aparecen o aumentan los síntomas (absorción de fracciones proteicas, fenómenos toxialérgicos, focos de reblandecimiento más extensos que el parásito).</li></ul></div>
+<div class="card"><h3>Localizaciones</h3><div class="tw"><table><tr><th>Localización</th><th>Importancia</th></tr>
+<tr><td>Tejido celular subcutáneo</td><td>Más frecuente; <i class="a"></i>palpable como tumor &lt;1 cm; requiere diagnóstico diferencial con lipomas (biopsia)</td></tr>
+<tr><td>Musculatura esquelética</td><td>Más frecuente junto al subcutáneo</td></tr>
+<tr><td>SNC (neurocisticercosis)</td><td><b>Más importante</b>; forma más grave</td></tr>
+<tr><td>Ojos y anexos</td><td><i class="a"></i>Muy grave: riesgo de pérdida del órgano; tratamiento quirúrgico</td></tr>
+<tr><td>Corazón, hígado, pulmón, cualquier órgano</td><td>Diseminación sanguínea de las oncosferas; <i class="a"></i>cardíaca relativamente rara</td></tr></table></div></div></section>
+
+<section class="study" id="nco" data-t="G. Neurocisticercosis"><h2>G. Neurocisticercosis</h2>
+<div class="card"><p><i class="a"></i>Una de las parasitosis más frecuentes del cerebro; el tejido nervioso ofrece condiciones favorables (circulación, nutrición, protección). Habitual en adultos jóvenes (20–40 años, 80% de los casos), leve predominio masculino. Las formas racemosas de la base tienen el peor pronóstico.</p>
+<h3>Quística vs racemosa <i class="p"></i></h3><div class="tw"><table><tr><th></th><th>Forma quística</th><th>Forma racemosa</th></tr>
+<tr><td>Ubicación</td><td>Corteza cerebral, parénquima cerebral, algunos ventrículos</td><td>Cavidades cerebrales, espacios subaracnoideos, cisternas de la base (diapositiva: “espacios ontopedunculares”, tal como figura)</td></tr>
+<tr><td>Reacción</td><td>Cápsula conjuntiva, exudado linfocitario; afecta estructura del encéfalo, ventrículos, epéndimo, plexos coroideos</td><td>Afecta meninges y pares craneales; reacción exudativa-productiva → meningitis fibroblástica</td></tr>
+<tr><td>Curso</td><td>Benigna o asintomática</td><td>Más grave, mayor reacción inflamatoria</td></tr></table></div>
+<div class="hl"><span class="tag pf">Pregunta frecuente</span>Las meninges se comprometen más en las formas <b>intermedia y racemosa</b>. En los ventrículos predomina el <b>IV ventrículo</b> (<i class="a"></i> generalmente un quiste único).</div>
+<h3>Fisiopatología <i class="p"></i></h3><p>Degeneración del quiste → reacción inflamatoria y granulomatosa → obstrucción al LCR → <b>hidrocefalia, vasculitis, infarto cerebral, parálisis de nervios craneales</b>.</p>
+<details><summary>Ampliación (Atías): estructuras comprometidas</summary><p><i class="a"></i>Meninges, parénquima, ventrículos, nervios craneanos y arterias. Aracnoiditis basal: causante de compromiso de nervios craneanos, obstrucción del LCR e hidrocefalia secundaria. Arteritis cisticercósica (proliferación del endoarterio) → trombosis y reblandecimiento cerebral. Clasificación morfológica: quística (corticomeníngea, parenquimatosa, ventricular), racemosa cisternal y mixta o generalizada.</p></details></div>
+<div class="card"><h3>Formas clínicas <i class="p"></i></h3><div class="tw"><table><tr><th>Forma</th><th>Rasgos (Atías)</th></tr>
+<tr><td>Convulsiva</td><td>Crisis tipo gran mal generalizado o jacksonianas; se diferencian de la epilepsia esencial salvo por su aparición en mayores de 25 años; pueden preceder por años a otros síntomas</td></tr>
+<tr><td>Hipertensiva</td><td>Cefalea, vómitos explosivos, edema de papila (puede llegar a atrofia y amaurosis); en el IV ventrículo, vértigos y riesgo de muerte súbita</td></tr>
+<tr><td>Pseudotumoral</td><td>Quistes que se acumulan (valle silviano) y semejan un tumor cerebral</td></tr>
+<tr><td>Demencial</td><td>Deterioro orgánico cerebral progresivo: memoria, abstracción, personalidad, manifestaciones psiquiátricas</td></tr></table></div>
+<p><i class="a"></i>Algunos autores añaden formas apoplética y meníngea. Enfermedad cíclica, con agravaciones y remisiones. Meningitis casi siempre, pero el LCR es claro por cronicidad.</p></div>
+<div class="card"><h3>LCR <span class="tag mi">Muy importante</span></h3><ul><li>Líquido <b>claro y a presión</b>, <b>hiperalbuminorraquia</b>, pleocitosis linfocitaria; reacciones de Nonne-Appelt y Pandy positivas.</li><li><b>Eosinófilos: hallazgo casi patognomónico</b> (el banco lo registra como dato patognomónico).</li><li>ELISA en LCR ayuda; rara vez aparecen restos de membranas del parásito.</li></ul></div></section>
+
+<section class="study" id="dx" data-t="H. Diagnóstico"><h2>H. Diagnóstico</h2>
+<div class="card"><div class="tw"><table><tr><th>Método</th><th>Qué aporta</th></tr>
+<tr><td>Antecedente epidemiológico y cuadro clínico <i class="p"></i></td><td>Procedencia rural; investigar teniasis propia o familiar. No hay síntomas patognomónicos</td></tr>
+<tr><td>TAC <i class="p"></i><i class="a"></i></td><td>Con contraste (hay quistes isodensos). Quistes hipodensos; anillo de refuerzo con inflamación; calcificados hiperdensos (no viables). Muy sugerente, <b>no da certeza</b></td></tr>
+<tr><td>RMN <i class="p"></i><i class="a"></i></td><td>Refuerza la TAC (gadolinio): tamaño, estado evolutivo, reacción inflamatoria y localización; sin irradiación; mayor costo</td></tr>
+<tr><td>Serología <i class="p"></i></td><td>ELISA y Western Blot. <i class="a"></i>Se recomienda ELISA o EITB combinados, en suero y LCR; RFC y HAI abandonadas</td></tr>
+<tr><td>LCR <i class="a"></i></td><td>Ver apartado G</td></tr>
+<tr><td>Radiografía de cráneo <i class="a"></i></td><td>Calcificaciones poco frecuentes; suele ser normal</td></tr>
+<tr><td>Histopatología <i class="a"></i></td><td>Única que confirma el diagnóstico</td></tr></table></div>
+<p><i class="a"></i>Sospechar en: crisis convulsivas después de los 25 años, deterioro intelectual progresivo en jóvenes, hipertensión endocraneana, toda meningitis crónica, obnubilación fluctuante.</p></div></section>
+
+<section class="study" id="tto" data-t="I. Tratamiento"><h2>I. Tratamiento</h2>
+<div class="note"><b>Aviso:</b> esquemas transcritos de los apuntes para estudio; difieren entre fuentes. No son una recomendación médica actual.</div>
+<div class="card tw"><table><tr><th>Fuente</th><th>Fármaco y esquema</th><th>Notas</th></tr>
+<tr><td><i class="p"></i></td><td>Prazicuantel 25 mg/kg/día × 3–4 días</td><td>No usar en cisticercosis intraocular; se recomienda con dexametasona; efectos: cefalea, mareos, náuseas, molestias abdominales, erupciones</td></tr>
+<tr><td><i class="p"></i></td><td>Mebendazol 300 mg 2 veces/día × 3 días</td><td>—</td></tr>
+<tr><td><i class="p"></i></td><td>Metrifonato 635 mg/día × 6 días</td><td>Cisticercosis cutánea</td></tr>
+<tr><td><i class="a"></i></td><td>Albendazol 15 mg/kg × 15 días</td><td><b>Droga de elección</b>; el sulfóxido cruza la barrera hematoencefálica; sirve en parenquimatosa, meníngea y cisternal; quistes desaparecen en 80–90%</td></tr>
+<tr><td><i class="a"></i></td><td>Prazicuantel 30–75 mg/kg/día en 2–3 tomas × 15 días (más recomendada 50 mg/kg/día)</td><td>Desaparición ~70%; corticoide previo si hay mucho edema; no en ocular; calcificados no cambian</td></tr>
+<tr><td><i class="b"></i></td><td>Albendazol 10 mg/kg/día en 2–3 tomas × 15 días · Albendazol 400 mg × 15–21 días · Prazicuantel 50 mg/kg 3 veces/día × 14 días + prednisona 1 mg/kg</td><td>Versiones del banco, tal como figuran (una dice “400 mg/kg”)</td></tr></table></div>
+<div class="card"><h3><i class="a"></i>Sintomático y quirúrgico</h3><ul><li>Anticonvulsivantes: fenitoína 100 mg 3 veces/día, fenobarbital o ácido valproico 200 mg 2–3 veces/día.</li><li>Dexametasona 4–16 mg/día (hipertensión endocraneana, edema); manitol si hay mucho edema. No curan, pero alivian síntomas.</li><li>Hidrocefalia: derivación de LCR (válvula ventrículo-atrial o ventrículo-peritoneal). IV ventrículo: extirpación directa. Pseudotumoral: operación directa. Ocular: extracción quirúrgica.</li></ul></div></section>
+
+<section class="study" id="prev" data-t="J. Prevención y control"><h2>J. Prevención y control</h2>
+<div class="card"><ul><li><i class="p"></i>Higiene personal · evitar carne de cerdo de dudosa procedencia o mal cocida · control sanitario.</li><li><i class="p"></i><b>Control:</b> interrumpir la cadena en cualquier punto: producción de huevos por la persona infectada, dispersión de huevos, ingestión por el HI, desarrollo del cisticerco en el HI, llegada del cisticerco al HD, protección personal.</li><li><i class="p"></i>Objetivos: adecuada disposición de excretas, lavado de manos, evitar hortalizas crudas regadas con aguas residuales, <b>tratar a las personas con teniasis</b>, charlas y volantes en escuelas.</li><li><i class="a"></i>Prevención basada en diagnóstico y tratamiento precoz de la teniasis; buscar parasitosis en el grupo familiar; agua potable, riego, excretas, basuras, vectores mecánicos y crianza higiénica de cerdos.</li></ul></div></section>
+
+<section class="study" id="clave" data-t="Lo más importante"><h2>Lo más importante para el examen</h2>
+<div class="card"><h3>Conceptos imprescindibles</h3><ul><li>Cisticercosis = larva de <i>T. solium</i> en tejidos; adquirida por <b>huevos</b>. Teniasis = adulto; adquirida por <b>carne con cisticercos</b>.</li><li>Hombre: HD único natural y también HI.</li><li>Oncosfera/embrión hexacanto: sale del huevo en el intestino delgado.</li></ul>
+<h3>Datos puntuales</h3><ul><li>Vesicular 0,5–1 cm; escólex con 4 ventosas y 2 coronas de ganchos.</li><li>2–3 meses para formar el cisticerco; vida de la larva ~5 años.</li><li>Pared: 3 capas (externa festoneada acidófila).</li><li>Perú: Puno, Junín, Cajamarca, Cusco.</li></ul>
+<h3>Asociaciones</h3><ul><li>Racemosa ↔ sin escólex ↔ meninges/cisternas ↔ grave.</li><li>Quística ↔ parénquima/corteza ↔ benigna; calcificación ↔ muerte del parásito.</li><li>LCR ↔ claro, a presión, proteínas altas, eosinófilos.</li></ul>
+<h3>Errores frecuentes <span class="tag nv">No confundir</span></h3><ul><li>Comer carne con cisticercos NO causa cisticercosis (causa teniasis).</li><li>La TAC no confirma: solo la histopatología.</li><li>Prazicuantel: no en cisticercosis ocular; albendazol es la elección según Atías.</li><li>Meningitis crónica con LCR claro.</li></ul></div>
+<div class="card" style="border:2px solid var(--ac)"><h3>Si solo tuviera 10 minutos para repasar</h3><ol><li>Definición y diferencia teniasis/cisticercosis.</li><li>Ciclo: huevos → oncosfera → sangre → cisticercos (2–3 meses).</li><li>Tres mecanismos: agua/alimentos, ano-mano-boca, vómitos; autoinfección externa e interna.</li><li>Gravedad: localización, tipo, número, vitalidad.</li><li>Vesicular (escólex) vs racemosa (sin escólex, meninges).</li><li>Localizaciones: subcutáneo, músculo, SNC, ojos, corazón.</li><li>Cuatro formas clínicas: convulsiva, hipertensiva, pseudotumoral, demencial.</li><li>LCR: claro, presión, proteínas, eosinófilos.</li><li>Diagnóstico: TAC/RMN, ELISA/Western blot; certeza solo con histopatología.</li><li>Tratamiento: albendazol/prazicuantel + corticoides; prevención: tratar la teniasis.</li></ol></div></section>
+
+<section id="flash"><h2>Tarjetas de memoria</h2><div class="card"><div id="fc" class="fc"></div><p id="fcn" class="chk"></p><div class="btns"><button class="btn alt" onclick="fcm(-1)">← Anterior</button><button onclick="flip()">Voltear</button><button class="btn alt" onclick="fcm(1)">Siguiente →</button><button class="btn alt" onclick="fck(1)">La sé</button><button class="btn alt" onclick="fck(0)">Repasar</button><button class="btn alt" onclick="fcs()">Barajar</button></div></div></section>
+
+<section id="banco"><h2>Banco de preguntas de exámenes anteriores</h2><div class="note">Todas proceden del banco; el enunciado se conserva. Casi todas son de respuesta abierta: escribe tu respuesta, comprueba y califícate. Las marcadas “sin respuesta confirmada” no traen respuesta en el banco.</div><div class="card" id="bq"></div></section>
+
+<section id="sim"><h2>Simulacro de examen</h2><div class="note"><span class="tag bk">Preguntas nuevas de práctica</span> Elaboradas solo con diapositivas y Atías; no son del banco. Modo <label><input type="radio" name="md" value="r" checked> Repaso (corrección inmediata)</label> <label><input type="radio" name="md" value="e"> Examen (resultados al final)</label></div><div class="card" id="sq"></div></section>
+</main><button id="top" onclick="go('inicio')" aria-label="Volver al inicio">↑</button>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const LS={g(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+function go(id){document.getElementById(id).scrollIntoView();$('#nav').classList.remove('open')}
+const secs=$$('section.study'),done=LS.g('cis_done',{});
+const navL=[['inicio','Inicio']].concat(secs.map(s=>[s.id,s.dataset.t]),[['flash','Tarjetas'],['banco','Banco de preguntas'],['sim','Simulacro']]);
+$('#nav').innerHTML='<small>Contenido</small>'+navL.map(n=>`<a href="#${n[0]}" data-i="${n[0]}" onclick="go('${n[0]}');return false">${n[1]}</a>`).join('');
+function prog(){const n=secs.filter(s=>done[s.id]).length;$('#pg div').style.width=n/secs.length*100+'%';$$('nav a').forEach(a=>a.classList.toggle('done',!!done[a.dataset.i]));
+$('#stats').innerHTML=`<div class="card"><div class="big">${n}/${secs.length}</div>temas estudiados</div><div class="card"><div class="big">${LS.g('cis_bq',{}).best??'—'}${LS.g('cis_bq',{}).best!=null?'%':''}</div>mejor resultado en el banco</div><div class="card"><div class="big">${LS.g('cis_sq',{}).best??'—'}${LS.g('cis_sq',{}).best!=null?'%':''}</div>mejor resultado en el simulacro</div>`}
+secs.forEach(s=>{const l=document.createElement('label');l.className='chk';l.innerHTML=`<input type="checkbox" ${done[s.id]?'checked':''}> Marcar este tema como estudiado`;l.firstChild.onchange=e=>{done[s.id]=e.target.checked;LS.s('cis_done',done);prog()};s.appendChild(l)});prog();
+$('#menu').onclick=()=>$('#nav').classList.toggle('open');
+let open=false;$('#exp').onclick=()=>{open=!open;$$('details').forEach(d=>d.open=open)};
+const io=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)$$('nav a').forEach(a=>a.classList.toggle('on',a.dataset.i===x.target.id))}),{rootMargin:'-20% 0px -70% 0px'});$$('main section').forEach(s=>io.observe(s));
+$('#q').oninput=e=>{const v=e.target.value.trim().toLowerCase(),r=$('#sr');$$('main section .card').forEach(c=>c.hidden=!!v&&!c.textContent.toLowerCase().includes(v));
+if(v){const n=$$('main section .card:not([hidden])').length;r.hidden=false;r.textContent=n?`${n} bloque(s) con “${e.target.value}”. Borra la búsqueda para ver todo.`:'Sin resultados para “'+e.target.value+'”.'}else r.hidden=true};
+// Tarjetas
+let FC=[["¿Qué es la cisticercosis?","Enfermedad causada por la larva de T. solium; afecta a cerdos y al hombre; el SNC es lo más grave."],["¿Qué forma ingerida causa cisticercosis y cuál teniasis?","Huevos → cisticercosis. Cisticerco en carne cruda/mal cocida → teniasis."],["¿Único hospedero definitivo natural de T. solium?","El hombre (que además puede ser hospedero intermediario)."],["Forma vesicular: tamaño y escólex","0,5 a 1 cm, blanco-transparente, con escólex invaginado. Es la más frecuente."],["Forma racemosa","Sacos en racimo, membrana más delgada, mayor tamaño, SIN escólex; graves neurocisticercosis."],["Escólex del cisticerco","Invaginado, 4 ventosas, 2 coronas de ganchos."],["Capas de la pared vesicular","Externa (acidófila, festoneada), media (tejido conjuntivo), interna (retículo de fibrillas). Corpúsculos calcáreos en media e interna."],["Tiempo de huevo a cisticerco","2 a 3 meses."],["Camino de la oncosfera","Intestino delgado → pared → circulación → pulmón → corazón izquierdo → arterias → tejidos."],["Mecanismo más frecuente de adquisición","Heteroinfección (huevos de otra persona parasitada)."],["Autoinfección externa vs interna","Externa: manos/alimentos con huevos propios (ano-mano-boca). Interna: regurgitación de proglótides al estómago."],["Factores de gravedad","Localización, tipo, número y vitalidad del parásito."],["Localizaciones más frecuentes","Subcutáneo y músculo esquelético; las más importantes: SNC y ojos."],["Fisiopatología en la neurocisticercosis","Degeneración del quiste → reacción inflamatoria granulomatosa → obstrucción LCR → hidrocefalia, vasculitis, infarto, parálisis de pares craneales."],["Formas clínicas","Convulsiva, hipertensiva, pseudotumoral, demencial."],["LCR en neurocisticercosis","Claro, a presión, hiperalbuminorraquia, pleocitosis linfocitaria; eosinófilos casi patognomónicos."],["Diagnóstico por imagen y serología","TAC y RMN; ELISA y Western Blot. Certeza: histopatología."],["Prazicuantel: precaución","No en cisticercosis intraocular; se asocia a dexametasona/corticoide."],["Droga de elección (Atías)","Albendazol (15 mg/kg × 15 días)."],["Prevención clave","Higiene, no comer cerdo mal cocido, control sanitario y tratar la teniasis."]],fi=0,fb=false,fk=LS.g('cis_fk',{});
+function fr(){const c=FC[fi],e=$('#fc');e.className='fc'+(fb?' back':'');e.textContent=fb?c[1]:c[0];$('#fcn').textContent=`Tarjeta ${fi+1} de ${FC.length} · ${fb?'respuesta':'pregunta'} · sabidas: ${Object.values(fk).filter(x=>x).length}/${FC.length}`+(fk[c[0]]?' · ✓ marcada':'')}
+function flip(){fb=!fb;fr()}function fcm(d){fi=(fi+d+FC.length)%FC.length;fb=false;fr()}function fck(v){fk[FC[fi][0]]=!!v;LS.s('cis_fk',fk);fr()}function fcs(){FC.sort(()=>Math.random()-.5);fi=0;fb=false;fr()}
+$('#fc').onclick=flip;fr();
+// Motor de preguntas
+function Quiz(root,items,key,deferred){let i=0,res=items.map(()=>null);
+const sh=a=>[...a].sort(()=>Math.random()-.5);
+function corr(it){return it.t=='mc'?it.o[it.c]:it.t=='match'?it.p.map(p=>p[0]+' → '+p[1]).join('; '):it.a}
+function inp(it){if(it.t=='mc')return it.o.map((o,k)=>`<label class="opt"><input type="radio" name="o" value="${k}"> ${o}</label>`).join('');
+if(it.t=='match'){it._r=it._r||sh(it.p.map(p=>p[1]));return it.p.map((p,k)=>`<div class="mrow"><span>${p[0]}</span><select data-k="${k}"><option value="">Elegir…</option>${it._r.map(r=>`<option>${r}</option>`).join('')}</select></div>`).join('')}
+return '<textarea placeholder="Escribe tu respuesta (opcional)…"></textarea>'}
+function head(it){return `<div class="qh"><span>Pregunta ${i+1} de ${items.length}</span><span class="tag ${it.cls||'bk'}">${it.badge}</span></div><div class="bar"><div style="width:${i/items.length*100}%"></div></div>`}
+function view(){if(i>=items.length)return fin();const it=items[i];
+root.innerHTML=head(it)+`<p class="qq">${it.q}</p><div id="inp">${inp(it)}</div><div id="fb"></div><div class="btns"><button id="chk">${deferred?'Guardar respuesta':'Comprobar respuesta'}</button><button id="nxt" class="btn alt" disabled>Siguiente</button></div>`;
+const fb=root.querySelector('#fb'),nx=root.querySelector('#nxt');nx.onclick=()=>{i++;view()};
+root.querySelector('#chk').onclick=function(){let ok=null,ans='';
+if(it.t=='mc'){const s=root.querySelector('input:checked');if(!s){fb.innerHTML='<div class="fb nu">Selecciona una alternativa.</div>';return}ok=+s.value==it.c;ans=it.o[+s.value]}
+else if(it.t=='match'){const ss=[...root.querySelectorAll('select')];if(ss.some(s=>!s.value)){fb.innerHTML='<div class="fb nu">Relaciona todos los elementos.</div>';return}ok=ss.every((s,k)=>s.value==it.p[k][1]);ans=ss.map((s,k)=>it.p[k][0]+' → '+s.value).join('; ')}
+else ans=root.querySelector('textarea').value;
+this.disabled=true;root.querySelectorAll('input,select,textarea').forEach(x=>x.disabled=true);
+if(deferred){res[i]={ok,ans};i++;view();return}
+if(ok!==null){res[i]={ok,ans};fb.innerHTML=`<div class="fb ${ok?'ok':'no'}"><b>${ok?'✔ Correcto':'✘ Incorrecto'}</b>${ok?'':'<br>Respuesta correcta: '+corr(it)}<br>${it.e||''}</div>`;nx.disabled=false}
+else{fb.innerHTML=`<div class="fb nu"><b>Respuesta del banco/fuentes:</b> ${it.a}<br>${it.e||''}${it.conf===false?'<br><b>⚠ Sin respuesta confirmada en el banco:</b> resuelta con las fuentes.':''}<div class="btns"><button class="btn alt" id="y">Acerté</button><button class="btn alt" id="n">No acerté</button></div></div>`;
+fb.querySelector('#y').onclick=()=>{res[i]={ok:true,ans};nx.disabled=false;fb.querySelector('.btns').innerHTML='✔ Registrado'};fb.querySelector('#n').onclick=()=>{res[i]={ok:false,ans};nx.disabled=false;fb.querySelector('.btns').innerHTML='✘ Registrado'}}}}
+function fin(){const c=res.filter(r=>r&&r.ok===true).length,w=res.filter(r=>r&&r.ok===false).length,p=items.length-c-w,pc=Math.round(c/items.length*100);
+const o=LS.g(key,{});if(!p){o.best=Math.max(o.best??0,pc);o.last=pc;LS.s(key,o);prog()}
+root.innerHTML=`<div class="qh"><span>Resultado</span></div><div class="big">${pc}%</div><p>✔ ${c} correctas · ✘ ${w} incorrectas${p?` · ${p} por calificar`:''} · ${items.length} preguntas</p><div class="btns"><button id="rp">Repetir</button></div>`+(deferred?items.map((it,k)=>{const r=res[k];return `<div class="rev"><b>${k+1}. ${it.q}</b><br>Tu respuesta: ${r.ans||'—'}<br>${r.ok===null?`Respuesta: ${it.a}<br>${it.e||''}<div class="btns"><button class="btn alt" data-k="${k}" data-v="1">Acerté</button><button class="btn alt" data-k="${k}" data-v="0">No acerté</button></div>`:`<b style="color:var(--${r.ok?'ok':'bad'})">${r.ok?'✔ Correcto':'✘ Incorrecto'}</b> · Correcta: ${corr(it)}<br>${it.e||''}`}</div>`}).join(''):'');
+root.querySelector('#rp').onclick=()=>{i=0;res=items.map(()=>null);items.forEach(x=>delete x._r);view()};
+root.querySelectorAll('[data-k]').forEach(b=>b.onclick=()=>{res[+b.dataset.k].ok=b.dataset.v=='1';fin()})}
+view()}
+const B=(q,a,src,e,conf)=>({t:'open',q,a,e:`<i class="b"></i>Aparece en: ${src}.${e?' '+e:''}`,conf,badge:'Banco de exámenes',cls:'bk'});
+const BANK=[B("La patología de la cisticercosis dependerá de:","Número, tipo, ubicación y vitalidad del parásito (otras versiones añaden tamaño).","Exámenes II unidad; 2.º banco; 3.er banco","Coincide con diapositivas y Atías."),
+B("Señale tres mecanismos para adquirir la cisticercosis.","Ingestión de huevos (agua y alimentos contaminados); manos de un portador de teniasis con malos hábitos higiénicos (autoinfección ano-mano-boca); vómitos de un portador de teniasis.","Exámenes II unidad; 2.º y 3.er banco","Atías describe estos tres mecanismos."),
+B("El mecanismo de contagio de la cisticercosis es:","Autoinfección (mecanismo ano-mano-boca).","Exámenes II unidad; 2.º y 3.er banco; Examen N.º 3 (sin respuesta)","Diapositivas: la heteroinfección es la más frecuente; la autoinfección ocurre en quien tiene T. solium intestinal."),
+B("La patogenia de la cisticercosis se debe a:","Número, tamaño, tipo, vitalidad y ubicación de los parásitos.","Exámenes II unidad; Examen N.º 3 (sin respuesta)","Diapositivas y Atías: localización, tipo, número y vitalidad."),
+B("En la cisticercosis las meninges se comprometen más en la forma:","Formas intermedias y racemosas (forma racemosa).","Exámenes II unidad; 2.º, 3.er banco y último bloque","Atías: meningitis fibroplástica basal en formas racemosas."),
+B("Tratamiento de la cisticercosis.","Albendazol 10 mg/kg/día en 2–3 tomas × 15 días; o albendazol 400 mg × 15–21 días con descanso y repetir; prazicuantel 50 mg/kg 3 veces/día × 14 días (con corticoides: prednisona 1 mg/kg). Esquemas tal como figuran en el banco.","Exámenes II unidad; 2.º, 3.er banco y bloque de tratamientos","Las dosis difieren entre fuentes: ver apartado I."),
+B("En la cisticercosis el LCR presenta… y el dato patognomónico es…","Aumento de la presión y de las proteínas (hiperalbuminorraquia, líquido claro); dato patognomónico: presencia de eosinófilos.","Exámenes II unidad; 2.º, 3.er banco; Examen N.º 4 (sin respuesta)","Atías: eosinófilos casi patognomónicos."),
+B("Señale la estructura que se compromete en la cisticercosis.","Corteza cerebral, cavidad ventricular, cisterna basal y espacios subaracnoideos; también meninges, encéfalo, pares craneales y vasos sanguíneos.","2.º y 3.er banco; último bloque","Atías: meninges, parénquima, ventrículos, nervios craneanos y arterias."),
+B("Señale cuatro componentes clínicos de la forma demencial.","Alteraciones de la memoria, alteración del comportamiento y la conducta, ansiedad, pánico.","2.º y 3.er banco","Atías: deterioro cerebral progresivo con manifestaciones psiquiátricas, alteración de memoria y personalidad."),
+B("Señale dos signos para diferenciar la forma convulsionante del gran mal.","Crisis de epilepsia con pérdida de la conciencia, caída temblorosa, trismus y presencia de secreciones (respuesta del banco).","2.º y 3.er banco","Atías: se diferencia del gran mal salvo por su aparición en mayores de 25 años."),
+B("La forma convulsiva del gran mal:","…salvo su aparición en personas mayores de 25 años.","Último bloque","Concuerda con Atías."),
+B("Parasitosis que causan calcificación:","Hidatidosis, cisticercosis.","Exámenes I unidad","Diapositivas: el problema aparece cuando el quiste calcifica."),
+B("¿Cuál es la ubicación de las formas racemosas en la cisticercosis?","Cisternas basales, espacios subaracnoideos y cavidades cerebrales (según diapositivas y Atías).","Examen N.º 4 (sin respuesta)","",false),
+B("Tratamiento de la cisticercosis (pregunta 30).","Albendazol o prazicuantel con corticoides; ver pregunta de tratamiento.","II examen 2013 (sin respuesta en el banco)","",false)];
+Quiz($('#bq'),BANK,'cis_bq',false);
+// Simulacro
+const M=(q,o,c,e,b)=>({t:'mc',q,o,c,e,badge:b});
+const VF=(q,v,e,b)=>({t:'mc',q,o:['Verdadero','Falso'],c:v?0:1,e,badge:b});
+const SIM=[M("El agente que produce la cisticercosis es:",["La larva (cisticerco) de T. solium","El adulto de T. solium","El huevo de T. saginata","La larva de E. granulosus"],0,"Prof.: enfermedad causada por la larva de T. solium.","Básica"),
+VF("Comer carne de cerdo cruda con cisticercos produce cisticercosis.",false,"Produce teniasis; la cisticercosis se adquiere por huevos.","Básica"),
+M("¿Cuál forma del cisticerco tiene escólex?",["Vesicular","Racemosa","Ninguna","Ambas, siempre"],0,"La vesicular tiene escólex invaginado; la racemosa no.","Básica"),
+M("Tiempo entre la llegada del huevo al intestino y la formación del cisticerco:",["2 a 3 días","2 a 3 semanas","2 a 3 meses","2 a 3 años"],2,"Diapositivas y Atías: 2 a 3 meses.","Básica"),
+{t:'short',q:"¿Qué es la autoinfección externa?",a:"Cuando se contaminan manos o alimentos con los huevos que el propio paciente eliminó (ano-mano-boca).",e:"Prof.: la interna es por regurgitación de proglótides al estómago.",badge:"Básica"},
+{t:'match',q:"Relacione cada forma con su característica:",p:[["Vesicular","Escólex invaginado, 0,5–1 cm"],["Racemosa","Sin escólex, sacos en racimo"],["Intermedia","Mayor tamaño con escólex evaginado visible"],["Nódulo calcificado","Hiperdenso en TAC, parásito no viable"]],e:"Prof. y Atías.",badge:"Intermedia"},
+M("Las formas racemosas se ubican preferentemente en:",["Corteza cerebral","Cisternas basales y espacios subaracnoideos","Músculo esquelético","Cuarto ventrículo únicamente"],1,"Prof. y Atías.","Intermedia"),
+M("Identifique la afirmación INCORRECTA sobre prazicuantel:",["Se recomienda con dexametasona","No debe usarse en cisticercosis intraocular","Los quistes calcificados responden bien","Puede provocar cefalea y náuseas"],2,"Los quistes calcificados no se modifican con el tratamiento (Atías).","Intermedia"),
+M("En el LCR de la neurocisticercosis es casi patognomónico encontrar:",["Neutrófilos","Eosinófilos","Hematíes","Glucosa muy baja"],1,"Atías y banco: eosinófilos.","Intermedia"),
+VF("La TAC permite el diagnóstico de certeza de neurocisticercosis.",false,"Solo el estudio histopatológico confirma (Atías).","Intermedia"),
+{t:'match',q:"Relacione la forma clínica con su rasgo:",p:[["Convulsiva","Crisis tipo gran mal o jacksoniana"],["Hipertensiva","Cefalea, vómitos explosivos, edema de papila"],["Pseudotumoral","Quistes acumulados, simulan tumor"],["Demencial","Deterioro cerebral progresivo"]],e:"Atías.",badge:"Intermedia"},
+M("Paciente rural con crisis tipo gran mal; la TAC muestra quistes hipodensos con anillo de refuerzo y nódulos hiperdensos calcificados. ¿Qué es correcto?",["Excluye neurocisticercosis","Pueden coexistir imágenes de distinta evolución, pero no hay certeza diagnóstica","Confirma la forma racemosa","Contraindica la serología"],1,"Atías: pueden verse imágenes de distinta evolución en un mismo examen; se correlaciona con clínica, LCR y serología.","Difícil"),
+M("¿Por qué pueden agravarse los síntomas cuando muere el parásito?",["Por pérdida de escólex","Por absorción de fracciones proteicas con fenómenos toxialérgicos","Por mayor producción de huevos","Por alcalosis del LCR"],1,"Atías.","Difícil"),
+M("Identifique la afirmación INCORRECTA:",["Los huevos de T. saginata producen cisticercosis por C. bovis","El hombre es el único HD natural de T. solium","La heteroinfección es la más frecuente","Los huevos de T. solium viven semanas o meses"],0,"Atías: no produciría cisticercosis.","Difícil"),
+{t:'short',q:"Mencione los factores que determinan la gravedad y el pronóstico.",a:"Localización, tipo (vesicular o racemoso), número y vitalidad del parásito.",e:"Prof. y Atías.",badge:"Difícil"},
+VF("La forma racemosa basal es la de peor pronóstico.",true,"Atías.","Difícil")];
+let sm='r';function mk(){SIM.forEach(x=>delete x._r);Quiz($('#sq'),SIM,'cis_sq',sm=='e')}
+$$('input[name=md]').forEach(r=>r.onchange=e=>{sm=e.target.value;mk()});mk();
+</script></body></html>

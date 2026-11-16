@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repaso de Neumocistosis</title>
+<style>
+:root{--nv:#0b2a5b;--cel:#38bdf8;--cl:#e8f4fd;--ac:#f59e0b;--bg:#f4f8fc;--tx:#1b2638;--ok:#15803d;--ko:#b91c1c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:var(--tx)}
+aside{position:fixed;top:0;left:0;bottom:0;width:260px;background:var(--nv);color:#fff;overflow:auto;padding:14px;z-index:5;transition:transform .2s}
+aside h1{font-size:18px;margin:0 0 8px}aside a{display:block;color:#cfe8fb;text-decoration:none;padding:5px 8px;border-radius:6px;font-size:14px}
+aside a:hover,aside a.on{background:#1d4690;color:#fff}
+#q{width:100%;padding:8px;border-radius:6px;border:0;margin-bottom:8px}#pg{height:8px;background:#1d4690;border-radius:4px;overflow:hidden;margin:6px 0}#pg b{display:block;height:100%;background:var(--ac);width:0}
+#mb{display:none;position:fixed;top:8px;left:8px;z-index:6;background:var(--nv);color:#fff;border:0;border-radius:6px;padding:8px 12px;font-size:18px}
+main{margin-left:260px;padding:20px 28px;max-width:1050px}
+section{background:#fff;border:1px solid #d5e3f1;border-radius:12px;padding:18px 22px;margin:0 0 20px;box-shadow:0 1px 3px #0b2a5b14}
+h2{color:var(--nv);margin:0 0 10px;border-bottom:3px solid var(--cel);padding-bottom:6px}h3{color:#1d4690;margin:14px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:14px;display:block;overflow-x:auto}th{background:var(--nv);color:#fff;text-align:left}td,th{border:1px solid #c9dbee;padding:6px 8px;vertical-align:top}tr:nth-child(even) td{background:var(--cl)}
+.t{display:inline-block;font:700 11px/1 system-ui;padding:4px 7px;border-radius:4px;color:#fff;margin-right:6px;vertical-align:middle}
+.muy{background:#dc2626}.pf{background:#7c3aed}.rec{background:#0284c7}.nc{background:#b45309}.dk{background:var(--ac);color:#000}
+.box{border-left:5px solid var(--ac);background:#fff8e6;padding:8px 12px;margin:10px 0;border-radius:0 8px 8px 0}
+.warn{border-left:5px solid var(--ko);background:#fee2e2;padding:8px 12px;margin:10px 0;border-radius:0 8px 8px 0}
+.s{font-size:11px;background:var(--cl);color:var(--nv);border-radius:4px;padding:1px 5px;font-weight:700}
+details{border:1px solid #c9dbee;border-radius:8px;padding:6px 12px;margin:8px 0}summary{cursor:pointer;font-weight:600;color:var(--nv)}
+.flow{display:flex;flex-direction:column;align-items:stretch;gap:4px}.flow div{background:var(--cl);border:1px solid var(--cel);border-radius:8px;padding:7px 12px;font-size:14px}.flow div.x{background:none;border:0;text-align:center;color:var(--ac);padding:0;font-size:20px;line-height:1}
+button{background:var(--nv);color:#fff;border:0;border-radius:8px;padding:9px 16px;margin:6px 6px 0 0;cursor:pointer;font-size:15px}button:hover{background:#1d4690}button.alt{background:#fff;color:var(--nv);border:1px solid var(--nv)}
+.op{display:block;border:1px solid #c9dbee;border-radius:8px;padding:8px 10px;margin:6px 0;cursor:pointer}.op.ok{background:#dcfce7;border-color:var(--ok)}.op.ko{background:#fee2e2;border-color:var(--ko)}
+textarea{width:100%;padding:8px;border:1px solid #9bb6d4;border-radius:8px;font:inherit}
+.bar{height:8px;background:#dbe8f5;border-radius:4px;overflow:hidden}.bar b{display:block;height:100%;background:var(--cel)}.m{color:#556;font-size:13px}
+.fc{min-height:130px;background:var(--nv);color:#fff;border-radius:12px;padding:22px;font-size:18px;cursor:pointer;display:flex;align-items:center;justify-content:center;text-align:center}.fc.b{background:var(--ac);color:#000}
+.badge{background:#fde68a;border-radius:6px;padding:2px 8px;font-size:12px;font-weight:700}
+#top{position:fixed;right:14px;bottom:14px;z-index:6;border-radius:50%;width:44px;height:44px;padding:0}
+@media(max-width:860px){aside{transform:translateX(-100%)}aside.open{transform:none}#mb{display:block}main{margin:0;padding:54px 12px 20px}}
+</style></head><body>
+<button id="mb" onclick="document.querySelector('aside').classList.toggle('open')">☰</button>
+<aside><h1>Neumocistosis</h1><input id="q" placeholder="Buscar término…" aria-label="Buscar"><div id="pg"><b></b></div><div id="pgt" style="font-size:12px"></div><nav id="nav"></nav></aside>
+<main>
+<section id="inicio"><h2>Repaso de Neumocistosis — Parasitología (UNA Puno)</h2>
+<p>Fuentes y prioridad: <span class="s">Prof</span> diapositivas del profesor (dos exposiciones; prioridad 1) · <span class="s">Atías</span> Atlas de Atías, cap. 30 «Neumocistosis» (prioridad 2) · <span class="s">Banco</span> preguntas de exámenes anteriores. Donde las fuentes difieren se indica. Se conserva el nombre <i>Pneumocystis carinii</i> usado en los documentos.</p>
+<div class="box"><span class="t dk">RECUERDA</span>Los datos de dosis son <b>copia de los apuntes</b>, con discrepancias entre fuentes; no son recomendación médica actual. <span id="found"></span></div></section>
+
+<section id="A"><h2>A. Generalidades y definición</h2>
+<p><span class="s">Atías</span> <i>P. carinii</i>: microorganismo de <b>clasificación incierta</b>, muy diseminado en la naturaleza; en el humano actúa <b>exclusivamente como patógeno oportunista</b> (SIDA, hematooncológicos, trasplantados, otros inmunocomprometidos). Produce neumopatía con <b>severo compromiso intersticial y exudado alveolar espumoso</b>; sin tratamiento específico la evolución es fatal (mortalidad cercana al 100%). La profilaxis primaria es muy útil.</p>
+<p><span class="s">Prof</span> Fue <b>la primera infección oportunista reconocida en pacientes con SIDA</b>. <span class="s">Atías</span> Descrito en 1909 por Carlos Chagas en pulmones de ratón (creyó que era forma de <i>T. cruzi</i>); Carini postuló que era distinto (comprobado por Delanoë). Casos humanos: Van der Meer y Berg, 1942, dos niños; brotes tras la II Guerra en niños desnutridos y prematuros; desde los años 80 es la «vedette maligna» del SIDA.</p>
+<h3>Discusión filogenética</h3>
+<table><tr><th>Hacia hongos</th><th>Hacia protozoos/parásitos</th></tr>
+<tr><td><span class="s">Prof</span> secuencias de DNA homólogas; comparación de ARN ribosomal con hongos del género <i>Saccharomyces</i>.<br><span class="s">Atías</span> afinidad por tinciones argénticas; carencia de algunas estructuras de protozoos.</td>
+<td><span class="s">Prof</span> otros análisis de ARNr lo emparentan con protozoos; el ARNr de <i>E. histolytica</i> y <i>G. lamblia</i> se parece al de hongos (el argumento pierde valor).<br><span class="s">Atías</span> morfología, respuesta a antiprotozoarios, no crece en cultivos para hongos, nula susceptibilidad a anfotericina.</td></tr></table>
+<div class="box"><span class="t nc">NO CONFUNDIR</span>Las fuentes no lo clasifican de forma definitiva: «taxonomía y árbol filogenético aún inciertos». Cualquier reclasificación moderna sería una aclaración externa a los apuntes.</div></section>
+
+<section id="B"><h2>B. Biología y morfología</h2>
+<p>Organismo <b>unicelular, eucarionte, difícil de cultivar</b> (<span class="s">Prof</span><span class="s">Atías</span>). Dos formas evolutivas en histología.</p>
+<table><tr><th></th><th>QUISTE</th><th>TROFOZOÍTO</th></tr>
+<tr><td>Frecuencia</td><td>Forma más habitual</td><td>Forma proliferativa en el alvéolo</td></tr>
+<tr><td>Tamaño</td><td><b>5–8 µm</b> (3–12,5 µm, Atías)</td><td><b>1–5 µm</b></td></tr>
+<tr><td>Forma</td><td>Redondeado u ovalado</td><td>Pleomórfico; filopodios en superficie (anclaje al alvéolo; no fagocitosis ni locomoción – Atías)</td></tr>
+<tr><td>Pared</td><td>Más gruesa; capta tinciones argénticas (Gomori) y azul de ortotoluidina</td><td><b>Más delgada</b>; se ve mejor con Giemsa (tiñe su contenido)</td></tr>
+<tr><td>Contenido</td><td>Hasta <b>8 cuerpos intraquísticos</b> ameboides/esporozoítos (1–2 µm)</td><td>—</td></tr>
+<tr><td>Papel</td><td>Forma inhalada; adquisición de la infección</td><td>Prolifera y se asocia al neumocito tipo I</td></tr></table></section>
+
+<section id="C"><h2>C. Ciclo biológico</h2>
+<div class="box"><span class="t muy">MUY IMPORTANTE</span><span class="s">Prof</span> 2 formas evolutivas (quística, trofozoíto) y 2 fases (sexual, asexual); «el ciclo vital es complejo». <span class="s">Atías</span> es un <b>ciclo probable (postulado)</b>: muchas etapas son poco claras o desconocidas (basado en Matsumoto y Yoshida).</div>
+<svg viewBox="0 0 640 300" style="width:100%;max-width:640px" role="img" aria-label="Ciclo probable de Pneumocystis">
+<defs><marker id="ar" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0L8,4L0,8z" fill="#f59e0b"/></marker></defs>
+<g font-size="12" fill="#0b2a5b" text-anchor="middle"><g stroke="#38bdf8" fill="#e8f4fd">
+<rect x="20" y="20" width="160" height="56" rx="8"/><rect x="240" y="20" width="160" height="56" rx="8"/><rect x="460" y="20" width="160" height="56" rx="8"/>
+<rect x="460" y="200" width="160" height="56" rx="8"/><rect x="240" y="200" width="160" height="56" rx="8"/><rect x="20" y="200" width="160" height="56" rx="8"/></g>
+<text x="100" y="42">1. Quiste: 8 cuerpos</text><text x="100" y="58">intraquísticos haploides</text>
+<text x="320" y="42">2. Quiste roto libera</text><text x="320" y="58">cuerpos → trofozoítos</text>
+<text x="540" y="42">3. Cópula → elementos</text><text x="540" y="58">diploides (fase SEXUADA)</text>
+<text x="540" y="222">4. Prequiste</text><text x="540" y="238">(meiosis ×2 + mitosis)</text>
+<text x="320" y="222">Nuevos cuerpos intra-</text><text x="320" y="238">quísticos haploides</text>
+<text x="100" y="222">Quiste maduro liberado</text><text x="100" y="238">(inhalación → transmisión)</text>
+<text x="320" y="150" fill="#b45309">5. Trofozoítos: posible multiplicación ASEXUADA</text><text x="320" y="166" fill="#b45309">(fisión binaria y/o endogenia) – «es posible»</text></g>
+<g stroke="#f59e0b" stroke-width="2" fill="none" marker-end="url(#ar)"><path d="M180,48H238"/><path d="M400,48H458"/><path d="M540,78V198"/><path d="M458,228H402"/><path d="M238,228H182"/></g></svg>
+<ol><li>Adquisición: <b>inhalación de quistes</b> (muy diseminados); solo continúan el ciclo los inhalados por individuos con sistema inmune severamente alterado (<span class="s">Prof</span><span class="s">Atías</span>).</li>
+<li>Cuerpos intraquísticos haploides se liberan del quiste roto y se transforman en trofozoítos.</li><li>Trofozoítos → cópula → elementos diploides (fase sexuada).</li><li>Prequiste: se forman cuerpos haploides por dos meiosis sucesivas y una mitosis.</li><li>Trofozoítos liberados podrían multiplicarse asexuadamente (fisión binaria y/o endogenia).</li></ol>
+<div class="warn"><b>Nota de fuentes:</b> otro apartado de Atías (cap. de neumonitis, líneas sobre «Neumocistosis») resume: trofozoítos se juntan con el neumocito I y maduran formando quistes que se rompen liberando «esporozoitos». Es una descripción más simple que la del cap. 30.</div></section>
+
+<section id="D"><h2>D. Epidemiología</h2>
+<ul><li>Amplia distribución; casi toda la población se infecta en los <b>primeros años de vida</b> (anticuerpos anti-<i>P. carinii</i>), con infección respiratoria autolimitada o asintomática (<span class="s">Prof</span><span class="s">Atías</span>).</li>
+<li>EE.UU.: <b>60–80%</b> de los pacientes con SIDA presentará neumocistosis en algún momento; cifra en descenso por diagnóstico precoz de VIH y profilaxis primaria (<span class="s">Prof</span><span class="s">Atías</span>). Cifras menores en África, que parecen deberse a problema de diagnóstico (<span class="s">Atías</span>).</li>
+<li>Afecta numerosas especies; hay diferencias antigénicas y de ácidos nucleicos entre especies (<span class="s">Atías</span>). Casos en no inmunocomprometidos aparentes: ancianos con diabetes, insuficiencia cardíaca o corticoterapia (<span class="s">Atías</span>).</li><li>Incidencia aumenta al disminuir el recuento de CD4 (<span class="s">Prof</span>).</li></ul>
+<table><tr><th>Grupo susceptible</th><th>Por qué (según fuentes)</th></tr>
+<tr><td>SIDA</td><td>Depleción progresiva de linfocitos T CD4; principal causa de morbimortalidad</td></tr>
+<tr><td>Hematooncológicos / leucemia</td><td>Inmunosupresión por enfermedad y quimioterapia</td></tr>
+<tr><td>Trasplantados de órganos</td><td>Inmunosupresión terapéutica (frecuencia minimizada por profilaxis)</td></tr>
+<tr><td>Niños desnutridos, prematuros</td><td>Brotes tras la II Guerra Mundial</td></tr>
+<tr><td>Inmunodeficiencias primarias</td><td>Tipo celular y combinada</td></tr></table></section>
+
+<section id="E"><h2>E. Factores predisponentes e inmunosupresión</h2>
+<p><span class="s">Prof</span> Factores: SIDA, prematurez, desnutrición, leucemia, trasplante de órganos, desórdenes de inmunodeficiencia, enfermedades del colágeno, enfermedad infecciosa, enfermedad renal, policitemia. Se relaciona con <b>disminución de la inmunidad mediada por linfocitos T</b>. Atías añade corticoterapia e inmunosupresores prolongados, hipo/agammaglobulinemia.</p>
+<div class="box"><span class="t dk">DATO CLAVE</span><span class="s">Prof</span> Se presenta <b>raramente con CD4 > 200/mm³</b>. Profilaxis en SIDA: CD4 <b>≤ 200 cél/mm³</b>. En SIDA, la aparición se correlaciona con la depleción de CD4 (<span class="s">Atías</span>). Neutrófilos: sin importancia aparente (<span class="s">Atías</span>); inmunidad celular y humoral participan, sin mecanismos claros.</div>
+<details><summary>¿Por qué la neumocistosis es una infección oportunista?</summary><p>Porque los quistes están ampliamente diseminados y casi toda la población se infecta sin enfermar; solo cuando la inmunidad (sobre todo celular, T CD4) está severamente alterada el microorganismo prolifera en el alvéolo y causa enfermedad. En el humano actúa <b>exclusivamente</b> como oportunista (<span class="s">Atías</span>). Otro apartado de Atías: se mantiene frenado por linfocitos T, latente en los alvéolos; al suprimirse los T helper se activa y prolifera; los corticoides impiden la fagocitosis. <i>(Atías cap. 30 propone, en cambio, inhalación nueva y no reactivación de infección latente: diferencia entre fuentes.)</i></p></details></section>
+
+<section id="F"><h2>F. Patología y fisiopatología pulmonar</h2>
+<p><span class="s">Prof</span> Órgano: pulmones; estructura: alvéolos; la patología se basa en 3 aspectos: <b>descamación, proliferación, reacción inflamatoria con infiltrado proteínico</b>.</p>
+<div class="flow">
+<div>1. Inhalación de quistes por individuo inmunocomprometido</div><div class="x">↓</div>
+<div>2. Llegada al alvéolo; prolifera en forma <b>trofozoítica</b></div><div class="x">↓</div>
+<div>3. Trofozoíto se asocia al <b>neumocito tipo I</b> (unión deletérea; fibronectina sugerida) → daño y <b>descamación persistente</b> de las paredes alveolares</div><div class="x">↓</div>
+<div>4. <b>Neumocito tipo II</b> afectado: reacciona proliferando → hiperplasia e hipertrofia</div><div class="x">↓</div>
+<div>5. Proliferación de trofozoítos + formación de quistes + reacción del hospedero (células inflamatorias, exudado proteináceo)</div><div class="x">↓</div>
+<div>6. <b>Relleno espumoso</b> característico en alvéolos; luego se condensa y obstruye bronquiolos finos</div><div class="x">↓</div>
+<div>7. <b>Engrosamiento del intersticio</b> (neumocitos II + linfocitos y células plasmáticas + edema de tabiques) — varias veces el grosor normal</div><div class="x">↓</div>
+<div style="background:#fee2e2;border-color:#dc2626">8. Relleno alveolar + engrosamiento intersticial → <b>imposibilidad de hematosis</b> → insuficiencia respiratoria</div></div>
+<div class="box"><span class="t pf">PREGUNTA FRECUENTE</span>¿Por qué se engrosa el intersticio? <b>Por hiperplasia e hipertrofia de los neumocitos tipo II, por infiltración de linfocitos y células plasmáticas y por edema de los tabiques interalveolares</b> (Atías; banco).</div>
+<p><span class="s">Prof</span> Histología: en la forma endémica infantil, abundantes organismos en alvéolos con extensa infiltración de células plasmáticas e invasión intersticial; en enfermedad severa, alveolitis descamativa difusa con alvéolo lleno de microorganismos, macrófagos, linfocitos y neutrófilos, <u>sin</u> células plasmáticas.</p></section>
+
+<section id="G"><h2>G. Hallazgos histopatológicos</h2>
+<table><tr><th>Alteración</th><th>Estructura</th><th>Consecuencia</th></tr>
+<tr><td>Unión trofozoíto–neumocito I y descamación</td><td>Pared alveolar</td><td>Daño de la membrana alveolar</td></tr>
+<tr><td>Hiperplasia e hipertrofia de neumocito II</td><td>Intersticio/alvéolo</td><td>Engrosamiento intersticial</td></tr>
+<tr><td>Infiltrado de linfocitos y células plasmáticas</td><td>Intersticio</td><td>Engrosamiento («endurecimiento») del intersticio</td></tr>
+<tr><td>Edema de tabiques interalveolares</td><td>Tabiques</td><td>Engrosamiento; menor intercambio</td></tr>
+<tr><td>Exudado proteináceo + descamación + proliferación</td><td>Luz alveolar</td><td>Relleno espumoso; obstruye bronquiolos finos</td></tr>
+<tr><td>Todo lo anterior</td><td>Barrera alvéolo-capilar</td><td>Hematosis impedida</td></tr></table></section>
+
+<section id="H"><h2>H. Manifestaciones clínicas</h2>
+<p><span class="t pf">PREGUNTA FRECUENTE</span><span class="s">Atías</span> Signos más frecuentes: <b>tos seca no productiva</b>, fiebre de intensidad variable, <b>disnea progresiva</b>, <b>cianosis</b>, baja de peso, dolor torácico. Estertores y expectoración solo en 20–30%. Dependen del tipo y severidad de la inmunosupresión.</p>
+<p><span class="s">Prof</span> Disnea, taquipnea, fiebre, estertores crepitantes, insuficiencia respiratoria; puede haber infección subclínica y formas atípicas. SIDA: 2–8 semanas previas de enflaquecimiento, astenia, tos seca, disnea progresiva, fiebre alta, polipnea y escasos crépitos basales; exudado algodonoso en fondo de ojo (otro apartado de Atías).</p>
+<div class="box"><span class="t dk">DATO CLAVE</span>La gravedad respiratoria <b>contrasta con la pobreza de la auscultación</b> (Atías). <span class="t nc">NOTA</span>Otro apartado de Atías dice «tos seca, sin fiebre»; Atías cap. 30 y el banco incluyen fiebre.</div></section>
+
+<section id="I"><h2>I. Evolución según el paciente</h2>
+<table><tr><th>Paciente</th><th>Evolución (Atías / Prof)</th></tr>
+<tr><td>SIDA</td><td>Inicio <b>larvado, lento y progresivo</b> durante semanas o más; tos y disnea crecientes hasta insuficiencia respiratoria</td></tr>
+<tr><td>Hematooncológicos</td><td>Neumonía <b>30–100 días</b> tras iniciar quimioterapia (tiempo para que el microorganismo alcance cantidad suficiente); luego evolución y agravamiento <b>abruptos (pocos días)</b></td></tr>
+<tr><td>Niños con desnutrición calórico-proteica severa</td><td>Históricamente evolución lenta y progresiva (comparado con hematooncológicos)</td></tr>
+<tr><td>Trasplantados / otros inmunodeprimidos</td><td>Complicación temida; las fuentes no dan tiempos de evolución específicos</td></tr></table></section>
+
+<section id="J"><h2>J. Compromiso pulmonar atípico y extrapulmonar</h2>
+<p><b>Atípico</b> (SIDA, Atías): zonas de necrosis, cavitaciones, lesiones granulomatosas, derrame pleural; recuerde que estos pacientes suelen tener otras infecciones simultáneas. Radiología otro apartado: neumotórax, neumomediastino, consolidación lobar, infiltrados pseudonodulares.</p>
+<p><b>Extrapulmonar</b> (creciente, sobre todo SIDA; se sugiere relación con la profilaxis inhalatoria): ganglios linfáticos, piel, retina, coroides, hígado, bazo, médula ósea, tiroides, intestino, músculo, riñón y casos diseminados (Atías).</p></section>
+
+<section id="K"><h2>K. Diagnóstico</h2>
+<p><b>1. Presuntivo.</b> Siempre plantearlo ante un cuadro respiratorio en cualquier inmunocomprometido o con sospecha de SIDA (indagar conductas sexuales, promiscuidad, drogadicción, transfusiones). Si aparece en alguien sin antecedentes → estudiar VIH (Atías).</p>
+<p><b>2. Generales.</b> Rx de tórax: <b>infiltrado bilateral algodonoso</b> que se intensifica a parches más condensantes; variantes atípicas (unilateral, nódulos, broncograma, cavitaciones, neumotórax, derrame); con pentamidina inhalatoria puede haber compromiso apical. Otros: Galio-67, gasometría, DTPA, VEF1/CVF; <b>LDH</b> elevada apoya diagnóstico y sugiere peor pronóstico. Otro apartado de Atías: 5–10% de pacientes con SIDA y neumonitis confirmada tienen Rx normal.</p>
+<table><tr><th>Método</th><th>Muestra</th><th>Utilidad / limitaciones</th></tr>
+<tr><td><b>Fibrobroncoscopia + lavado broncoalveolar</b></td><td>Líquido de lavado (sedimento teñido)</td><td>Técnica de elección; rendimiento <b>&gt;90%</b> en centros experimentados (Atías); 85–89% (otro apartado)</td></tr>
+<tr><td><b>Expectoración asistida</b></td><td>Esputo inducido (hidratar, mucolítico, nebulizar salino, kinesiterapia)</td><td>50–70% (Atías); 50–60% en SIDA y 79% con medidas estrictas (otro apartado). En niños: aspiración faringotraqueal/nasotraqueal</td></tr>
+<tr><td>Expectoración simple</td><td>Esputo</td><td>Sensibilidad muy baja</td></tr>
+<tr><td>Biopsia (percutánea/toracotomía)</td><td>Tejido</td><td>Solo excepcional; transbronquial 88–97% (otro apartado)</td></tr>
+<tr><td>Inmunofluorescencia / anticuerpos monoclonales; PCR</td><td>Respiratoria</td><td>Efectivos pero de costo muy alto para uso rutinario; posibles técnicas de elección futuras (Atías). Prof: inmunofluorescencia indirecta</td></tr>
+<tr><td>Serología</td><td>Suero</td><td>No útil (población sana tiene anticuerpos; el inmunocomprometido puede no responder)</td></tr></table>
+<h3>Tinciones</h3>
+<table><tr><th>Tinción</th><th>Qué contrasta</th></tr><tr><td>Metenamina de plata (Gomori-Grocott), azul de ortotoluidina</td><td>Pared del quiste</td></tr><tr><td>Giemsa, Gram</td><td>Contenido del quiste y trofozoítos</td></tr></table>
+<p>Por la «inestabilidad» de las tinciones: usar dos y controles positivos (Atías). Prof lista: Grocott, ortotoluidina, Giemsa, Wright. Se desaconseja el tratamiento empírico salvo que no haya alternativa.</p></section>
+
+<section id="L"><h2>L. Cultivo y características especiales</h2>
+<div class="warn"><span class="t muy">MUY IMPORTANTE</span><b>No hay método de cultivo confirmado.</b> Prof: «difícil de cultivar, lo que complica su estudio». Atías: «los cultivos de <i>P. carinii</i> humano no han mostrado éxito» y no crece en cultivos para hongos. Por eso se usan métodos directos (tinciones, lavado broncoalveolar).</div></section>
+
+<section id="M"><h2>M. Tratamiento</h2>
+<p>Primera elección: <b>cotrimoxazol (trimetoprim-sulfametoxazol)</b> en la mayoría de centros, para tratamiento y profilaxis (<span class="s">Prof</span><span class="s">Atías</span>). Pentamidina (isotianato) mejoró el pronóstico en los años 60; cotrimoxazol se usa desde los 70; eficacia similar, ambos con efectos adversos frecuentes (cotrimoxazol algo más tolerable).</p>
+<table><tr><th>Fuente</th><th>Trimetoprim</th><th>Sulfametoxazol</th><th>Pentamidina isotianato</th></tr>
+<tr><td>Atías</td><td>15–20 mg/kg/día</td><td>75–100 mg/kg/día; VO o EV, 3–4 veces al día</td><td>4 mg/kg/día IM o EV, dosis única</td></tr>
+<tr><td>Prof (1.ª exposición)</td><td>15–20 mg/kg/día</td><td>75–100 mg/kg/día, 3–4 dosis IV, 14–21 días</td><td>—</td></tr>
+<tr><td>Prof (2.ª exposición)</td><td>20 mg/kg, 2 veces × 14 días</td><td>100 mg/kg, 2 veces × 14 días</td><td>200 mg/kg, 1 vez × 12–14 días</td></tr>
+<tr><td>Banco</td><td>20 mg/kg, 2 veces × 14 días (otra versión: «20 mg/kg adultos / 20 mg 2 v/d × 4 d niños»)</td><td>100 mg/kg, 1 vez × 12–14 días</td><td>200 mg/kg (otra versión: «200 mg») 1 vez × 12–14 días</td></tr></table>
+<div class="warn"><b>Cuidado: diferencias entre las fuentes.</b> Pentamidina: Atías 4 mg/kg/día vs. 200 mg/kg (Prof y Banco). Sulfametoxazol: 1 vez (Banco) vs. 2 veces (Prof) vs. 3–4 dosis/día (Atías). Duración: 12–14 días vs. 14 vs. 14–21. Algunas pueden ser errores de transcripción; aquí se copian sin corregir.</div>
+<p><b>Efectos adversos.</b> Cotrimoxazol: reacciones cutáneas, fiebre, leucopenia, trombocitopenia, hiponatremia, alteración de enzimas hepáticas (Atías); en SIDA llegan a 40% (Prof: fiebre, neutropenia, estomatitis, náusea, vómito, trombocitopenia, leucopenia, nefritis). Pentamidina: hipo/hiperglicemia, hipo/hipertensión, leucopenia, insuficiencia renal tubular reversible, arritmias, alteraciones neurológicas; vía IM con dolor local y abscesos estériles.</p>
+<p><b>Alternativas y casos graves (Atías):</b> dapsona, atovacuona; pirimetamina + sulfas, trimetrexato, clindamicina, difluorometilornitina, primaquina; en neumocistosis grave, metilprednisolona asociada al tratamiento específico para disminuir el componente inflamatorio.</p></section>
+
+<section id="N"><h2>N. Prevención y quimioprofilaxis</h2>
+<p>Dada la toxicidad del tratamiento, lo ideal es prevenir. Grupos (<span class="s">Prof</span><span class="s">Atías</span>): <b>inmunodeficiencias primarias</b> de tipo celular y combinada; <b>hematooncológicos durante quimioterapia</b>; <b>trasplantados</b> (incluida médula); tratamientos corticoides/inmunosupresores prolongados; <b>SIDA</b> (grupo de mayor relevancia). Quimioprofilaxis con <b>cotrimoxazol</b>.</p>
+<div class="box"><span class="t dk">DATO CLAVE</span>En adultos con SIDA, iniciar cuando <b>CD4 ≤ 200 células/mm³</b>. En hijos de madre VIH(+): <b>desde el primer mes de vida</b>, pues el CD4 normal del niño es muy superior al del adulto.</div>
+<div class="box"><span class="t nc">NO CONFUNDIR</span><b>Tratamiento</b> = infección establecida, dosis altas (p. ej., 75–100 mg/kg/día de SMX). <b>Quimioprofilaxis</b> = prevención en riesgo, antes de la enfermedad.</div></section>
+
+<section id="R"><h2>Lo más importante para el examen</h2>
+<ul><li><b>Conceptos:</b> oportunista exclusivo; primera infección oportunista del SIDA; clasificación incierta (hongos vs. protozoos).</li>
+<li><b>Morfología:</b> quiste 5–8 µm, hasta 8 cuerpos intraquísticos; trofozoíto 1–5 µm, pared delgada; 2 fases (sexual y asexual).</li>
+<li><b>Adquisición:</b> inhalación de quistes.</li><li><b>Predisposición:</b> déficit de linfocitos T/CD4; rara con CD4 &gt; 200.</li>
+<li><b>Patología:</b> descamación, proliferación, inflamación con infiltrado proteínico, relleno espumoso, neumocitos I (unión) y II (hiperplasia), engrosamiento intersticial, alteración de hematosis.</li>
+<li><b>Clínica:</b> tos seca no productiva, disnea progresiva, fiebre, cianosis; poca auscultación; hematooncológico abrupto (30–100 días), SIDA larvado.</li>
+<li><b>Diagnóstico:</b> Rx algodonosa bilateral; fibrobroncoscopia + LBA; expectoración asistida; Gomori/ortotoluidina (pared), Giemsa (contenido); cultivo sin éxito.</li>
+<li><b>Tratamiento/prevención:</b> cotrimoxazol de elección; pentamidina; dosis difieren entre fuentes; profilaxis CD4 ≤ 200.</li></ul>
+<h3>Errores frecuentes</h3>
+<ul><li>Culbertson es de <i>Naegleria</i> (meningoencefalitis amebiana), no de <i>Pneumocystis</i>.</li><li>Neumocito I = sitio de unión del trofozoíto; neumocito II = hiperplasia/hipertrofia que engruesa el intersticio.</li><li>Profilaxis ≠ tratamiento. Giemsa (contenido) ≠ plata (pared).</li></ul>
+<details open><summary>Si solo tuviera 10 minutos</summary><p>Oportunista exclusivo (SIDA, hematooncológicos, trasplantados). Quiste 5–8 µm con hasta 8 cuerpos; trofozoíto 1–5 µm. Se inhala el quiste. Trofozoíto → neumocito I → descamación; neumocito II prolifera; relleno espumoso; intersticio engrosado (neumocitos II + linfocitos/plasmáticas + edema) → sin hematosis. Tos seca, disnea, fiebre, cianosis con auscultación pobre. Dx: Rx algodonosa, LBA por fibrobroncoscopia (elección), expectoración asistida, tinciones (plata/ortotoluidina = pared; Giemsa = contenido). No hay cultivo. Cotrimoxazol primera elección; pentamidina alternativa; revisa la tabla de dosis. Profilaxis con cotrimoxazol si CD4 ≤ 200.</p></details></section>
+
+<section id="FC"><h2>Flashcards</h2><div class="fc" id="fc"></div><p class="m" id="fcn"></p><button class="alt" onclick="fcm(-1)">← Anterior</button><button onclick="fcf()">Voltear</button><button class="alt" onclick="fcm(1)">Siguiente →</button></section>
+
+<section id="BQ"><h2>Banco de preguntas de exámenes anteriores <span class="badge">ORIGINALES</span></h2>
+<p class="m">Enunciados y alternativas originales; la respuesta del banco se contrasta con las fuentes. Resultado guardado: <span id="bq_last">sin intentos</span></p><div id="bq"></div></section>
+
+<section id="SM"><h2>Simulacro de examen <span class="badge">PREGUNTAS NUEVAS DE PRÁCTICA</span></h2>
+<p class="m">Basadas solo en diapositivas y Atías. <b>Modo estudio:</b> respuesta tras cada pregunta. <b>Modo examen:</b> respuestas al final. Último: <span id="sm_last">sin intentos</span></p>
+<button onclick="sm.start('study')">Modo estudio</button><button onclick="sm.start('exam')">Modo examen</button><div id="sm"></div></section>
+<button id="top" onclick="scrollTo(0,0)" aria-label="Inicio">↑</button>
+</main>
+<script>
+const LS={g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},s(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}},d(k){try{localStorage.removeItem(k)}catch(e){}}};
+const secs=[...document.querySelectorAll('main section')],nav=document.getElementById('nav');
+secs.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.textContent=s.querySelector('h2').childNodes[0].textContent.trim().slice(0,38);a.dataset.id=s.id;nav.appendChild(a)});
+const seen=new Set(LS.g('neu_seen')||[]);
+function pg(){document.querySelector('#pg b').style.width=seen.size/secs.length*100+'%';document.getElementById('pgt').textContent='Secciones vistas: '+seen.size+'/'+secs.length;LS.s('neu_seen',[...seen])}
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){seen.add(e.target.id);pg();nav.querySelectorAll('a').forEach(a=>a.classList.toggle('on',a.dataset.id==e.target.id))}}),{threshold:.2});secs.forEach(s=>io.observe(s));pg();
+nav.onclick=()=>document.querySelector('aside').classList.remove('open');
+document.getElementById('q').oninput=e=>{const v=e.target.value.toLowerCase().trim();let n=0;secs.forEach(s=>{const m=!v||s.textContent.toLowerCase().includes(v);s.hidden=!m;nav.querySelector('[data-id='+s.id+']').style.display=m?'':'none';if(m&&v)n++});document.getElementById('found').textContent=v?`Coincidencias: ${n} sección(es).`:''};
+const FC=[["¿Quiste: tamaño y contenido?","5–8 µm; hasta 8 cuerpos intraquísticos ameboides (1–2 µm)"],["¿Trofozoíto: tamaño y pared?","1–5 µm; pared más delgada; se ve mejor con Giemsa"],["¿Cómo se adquiere?","Inhalación de quistes"],["¿Fases del ciclo?","Sexual y asexual (ciclo probable/postulado)"],["¿CD4 y neumocistosis?","Rara con CD4 > 200; profilaxis en SIDA con CD4 ≤ 200 cél/mm³"],["¿Qué neumocito se une al trofozoíto?","Tipo I (unión deletérea); el tipo II prolifera (hiperplasia e hipertrofia)"],["¿Causas del engrosamiento intersticial?","Hiperplasia e hipertrofia de neumocitos II + infiltración de linfocitos y células plasmáticas + edema de tabiques interalveolares"],["¿Signos más frecuentes?","Tos seca no productiva, fiebre variable, disnea progresiva, cianosis, baja de peso, dolor torácico"],["¿Técnica diagnóstica de elección?","Fibrobroncoscopia con lavado broncoalveolar (>90% en centros experimentados)"],["¿Tinción de la pared quística?","Metenamina de plata (Gomori-Grocott) y azul de ortotoluidina"],["¿Cultivo?","Sin éxito en P. carinii humano; difícil de cultivar"],["¿Fármaco de elección?","Cotrimoxazol (trimetoprim-sulfametoxazol); alternativa: pentamidina"],["¿Hematooncológicos: cuándo aparece?","30–100 días tras iniciar quimioterapia; luego evolución abrupta"]];
+let fi=0,fb=false;function fcd(){const e=document.getElementById('fc');e.className='fc'+(fb?' b':'');e.textContent=FC[fi][fb?1:0];document.getElementById('fcn').textContent=`Tarjeta ${fi+1}/${FC.length} · ${fb?'respuesta':'pregunta'}`}
+function fcf(){fb=!fb;fcd()}function fcm(d){fi=(fi+d+FC.length)%FC.length;fb=false;fcd()}document.getElementById('fc').onclick=fcf;fcd();
+const VF=["Verdadero","Falso"];
+const BANCO=[
+{t:"Patología",f:"sa",q:"En la neumocistosis hay un engrosamiento del intersticio pulmonar por:",a:"HIPERPLASIA E HIPERTROFIA DE LOS NEUMOCITOS tipo II Y POR LA INFILTRACIÓN DE LINFOCITOS Y CÉLULAS PLASMÁTICAS (otra versión del banco añade «además del edema de los tabiques interalveolares»; una versión incompleta cita solo los neumocitos II).",e:"✔ Confirmada por Atías (cap. 30). Las diapositivas citan hiperplasia e hipertrofia del neumocito tipo II y endurecimiento del intersticio. La respuesta completa incluye infiltración celular y edema de tabiques."},
+{t:"Clínica",f:"mc",q:"El signo más frecuente de la neumocistosis es",o:["a) tos seca","b) diarrea","c) fiebre","d) cianosis","e) ninguna"],a:0,e:"Banco: a) tos seca (con la nota «ojo también la cianosis»). Atías lista tos seca no productiva, fiebre, disnea, cianosis, baja de peso y dolor torácico como más frecuentes; no menciona diarrea. Coincide en gran parte, aunque Atías no jerarquiza un único signo."},
+{t:"Clínica",f:"sa",q:"EL SIGNO MÁS FRECUENTE EN LA NEUMOCISTOSIS: (versión de respuesta abierta)",a:"tos seca, disnea, fiebre, cianosis",e:"✔ Coincide con Atías y las diapositivas (tos seca no productiva, disnea progresiva, fiebre, cianosis)."},
+{t:"Tratamiento",f:"sa",w:"Cuidado: el banco tiene varias versiones de dosis y no coinciden con Atías ni entre sí.",q:"Tratamiento de la neumocistosis:",a:"COTRIMOXAZOL: TRIMETOPRIM 20 mg/kg 2 veces × 14 días; SULFAMETOXAZOL 100 mg/kg 1 vez × 12–14 días; PENTAMIDINA ISOTIANATO 200 mg/kg 1 vez × 12–14 días. (Otra versión: «TRIMETOPIM 20 mg/kg adultos / 20 mg 2 v/d × 4 d niños»; pentamidina «200 mg».)",e:"Fármacos coinciden con las fuentes (cotrimoxazol y pentamidina). Dosis discrepantes: Atías da pentamidina 4 mg/kg/día y cotrimoxazol 15–20 (TMP) y 75–100 (SMX) mg/kg/día en 3–4 dosis. Prof 2.ª exposición coincide con el banco. Respuesta parcialmente respaldada."},
+{t:"Tratamiento",f:"sa",w:"Respuesta incompleta del banco.",q:"Tratamiento de la neumocistosis: (versión con respuesta «sulfametoxasol»)",a:"sulfametoxasol",e:"Solo el sulfametoxazol no es la respuesta completa: la primera elección es la asociación trimetoprim-sulfametoxazol (cotrimoxazol); alternativa, pentamidina."},
+{t:"Cultivo",f:"sa",w:"⚠ POSIBLE ERROR DE CLASIFICACIÓN O ATRIBUCIÓN EN EL BANCO: el medio de Culbertson aparece en el banco en la sección de meningoencefalitis amebiana (<i>Naegleria</i>), no de neumocistosis.",q:"Método de cultivo recomendable es",a:"CULBERTSON (respuesta del banco). NO CONFIRMADA para Pneumocystis.",e:"Respuesta no confirmada. Diapositivas: difícil de cultivar. Atías: los cultivos de P. carinii humano no han mostrado éxito. Culbertson corresponde a Naegleria (MAP) en el propio banco."},
+{t:"Ciclo",f:"sa",q:"El ciclo evolutivo de la neumocistosis tiene dos fases de reproducción………… y es más frecuente en…….",a:"El banco no da respuesta. Según las fuentes: fase sexual (sexuada) y fase asexual (asexuada). «Más frecuente en»: respuesta no confirmada (Atías enfatiza SIDA como principal grupo).",e:"Primera parte respaldada por Prof y Atías (ciclo postulado). Segunda parte: Respuesta no confirmada."},
+{t:"Clínica",f:"sa",w:"El banco no indica a qué enfermedad se refiere.",q:"Las formas atípicas en esta patología son:",a:"Sin respuesta en el banco. Si fuera neumocistosis: compromiso pulmonar atípico (necrosis, cavitaciones, lesiones granulomatosas, derrame pleural) y compromiso extrapulmonar (Atías).",e:"Respuesta no confirmada; la pregunta aparece junto a preguntas de neumocistosis y tricomoniasis."}];
+const NEW=[
+{t:"Agente",lv:"Básica",f:"mc",q:"Según las diapositivas, la ubicación de <i>P. carinii</i> en el árbol filogenético es:",o:["Hongo definitivamente","Protozoo definitivamente","Incierta: hay argumentos para hongos y para parásitos","Bacteria"],a:2,e:"Diapositiva «Definición»."},
+{t:"Morfología",lv:"Básica",f:"mc",q:"El quiste de <i>P. carinii</i> mide:",o:["1–5 µm","5–8 µm con hasta 8 cuerpos intraquísticos","20–30 µm con 4 núcleos","50 µm"],a:1,e:"Prof y Atías: 5–8 µm; el trofozoíto mide 1–5 µm."},
+{t:"Morfología",lv:"Básica",f:"mc",q:"Verdadero o falso: el trofozoíto tiene pared más delgada que el quiste.",o:VF,a:0,e:"Prof y Atías."},
+{t:"Ciclo",lv:"Intermedia",f:"mc",q:"Identifica la afirmación INCORRECTA sobre el ciclo:",o:["Los cuerpos intraquísticos haploides se liberan del quiste roto y forman trofozoítos","La cópula de trofozoítos forma elementos diploides (fase sexuada)","El ciclo está completamente confirmado en todas sus etapas","Los trofozoítos podrían multiplicarse por fisión binaria y/o endogenia"],a:2,e:"Atías: es un ciclo probable con etapas aún poco claras."},
+{t:"CD4 y prevención",lv:"Intermedia",f:"mc",q:"En adultos con SIDA, la quimioprofilaxis se inicia con CD4:",o:["≤ 200 cél/mm³","≤ 500 cél/mm³","≥ 200 cél/mm³","Solo al diagnosticar neumonía"],a:0,e:"Prof y Atías."},
+{t:"Epidemiología",lv:"Intermedia",f:"mc",q:"¿Por qué es una infección oportunista?",o:["Porque solo existe en hospitales","Porque los quistes inhalados solo continúan el ciclo en individuos con sistema inmune severamente alterado","Porque lo transmiten vectores","Porque afecta solo a niños sanos"],a:1,e:"Prof y Atías."},
+{t:"Diagnóstico",lv:"Intermedia",f:"mc",q:"Relaciona: 1 Metenamina de plata; 2 Giemsa; 3 Fibrobroncoscopia con LBA; 4 Hematooncológicos — A pared del quiste; B contenido y trofozoítos; C técnica de elección; D neumonía 30–100 días tras quimioterapia.",o:["1A 2B 3C 4D","1B 2A 3C 4D","1A 2B 3D 4C","1C 2A 3B 4D"],a:0,e:"Atías."},
+{t:"Patología",lv:"Intermedia",f:"mc",q:"El engrosamiento intersticial se debe a:",o:["Solo relleno espumoso","Hiperplasia/hipertrofia de neumocitos II, infiltración de linfocitos y células plasmáticas y edema de tabiques","Fibrosis por quistes calcificados","Neumocitos tipo I proliferando"],a:1,e:"Atías y banco."},
+{t:"Clínica",lv:"Intermedia",f:"mc",q:"Un dato relevante de la neumocistosis es que:",o:["Siempre hay abundantes estertores","La gravedad respiratoria contrasta con la pobreza de la auscultación","No hay disnea","La tos es productiva con esputo purulento"],a:1,e:"Atías."},
+{t:"Clínica",lv:"Avanzada",f:"mc",q:"Hematooncológicos vs. SIDA: ¿cuál es correcta?",o:["Ambos tienen inicio lento de meses","Hematooncológicos: aparición 30–100 días tras quimioterapia y agravamiento abrupto; SIDA: inicio larvado y lento","SIDA: agravamiento abrupto en pocos días","Hematooncológicos: nunca desarrollan insuficiencia respiratoria"],a:1,e:"Atías y diapositivas."},
+{t:"Prevención",lv:"Avanzada",f:"mc",q:"Paciente VIH(+) con CD4 de 150 cél/mm³ sin síntomas respiratorios. Según las diapositivas, corresponde:",o:["Quimioprofilaxis con cotrimoxazol","Esperar hasta que baje a 50","Pentamidina IV a dosis de tratamiento","No hay indicación"],a:0,e:"Profilaxis cuando CD4 ≤ 200."},
+{t:"Patología",lv:"Avanzada",f:"mc",q:"El relleno espumoso alveolar resulta de:",o:["Solo edema cardiogénico","Descamación persistente, proliferación de trofozoítos/formación de quistes y reacción inflamatoria con exudado proteináceo","Hemorragia alveolar masiva","Fibrosis intersticial"],a:1,e:"Atías."},
+{t:"Diagnóstico",lv:"Intermedia",f:"mc",q:"Verdadero o falso: los cultivos de <i>P. carinii</i> humano son el método confirmatorio de elección.",o:VF,a:1,e:"Atías: no han mostrado éxito."},
+{t:"Diagnóstico",lv:"Básica",f:"mc",q:"La radiografía típica muestra:",o:["Infiltrado bilateral algodonoso que evoluciona a parches más condensantes","Cavernas apicales siempre","Derrame pleural masivo","Radiografía siempre normal"],a:0,e:"Atías (5–10% pueden tener Rx normal según otro apartado)."},
+{t:"Diagnóstico",lv:"Básica",f:"sa",q:"Menciona dos técnicas específicas/confirmatorias para identificar <i>Pneumocystis</i>.",a:"Fibrobroncoscopia con lavado broncoalveolar y expectoración asistida (también biopsia, excepcional).",e:"Diapositivas y Atías."},
+{t:"Ciclo",lv:"Básica",f:"sa",q:"Completar: la adquisición de la infección es por inhalación de ______.",a:"quistes",e:"Prof y Atías."},
+{t:"Tratamiento",lv:"Básica",f:"mc",q:"El medicamento de primera elección es:",o:["Anfotericina B","Cotrimoxazol (trimetoprim-sulfametoxazol)","Metronidazol","Ivermectina"],a:1,e:"Prof y Atías. Pentamidina es alternativa de primera línea según otro apartado."}];
+function quiz(id,qs,key,exam){
+ const r=document.getElementById(id);let mode='study',i=0,res=[];
+ const lastEl=document.getElementById(id+'_last');const show=()=>{const l=LS.g(key);if(l&&lastEl)lastEl.textContent=`${l.ok}/${l.n} (${l.p}%) · ${l.m}`};show();
+ function start(m){if(m)mode=m;i=0;res=[];draw()}
+ function next(v){res[i]=v;i++;draw()}
+ function draw(){
+  if(i>=qs.length)return fin();const q=qs[i];
+  let h=`<div class="bar"><b style="width:${i/qs.length*100}%"></b></div><p class="m">Pregunta ${i+1} de ${qs.length} · ${q.t}${q.lv?' · '+q.lv:''}${exam?' · modo '+(mode=='exam'?'examen':'estudio'):''}</p>${q.w?`<div class="warn">${q.w}</div>`:''}<h4>${q.q}</h4>`;
+  h+=q.f=='sa'?`<textarea rows="2" placeholder="Escribe tu respuesta…"></textarea>`:q.o.map((o,k)=>`<label class="op"><input type="radio" name="${id}r" value="${k}"> ${o}</label>`).join('');
+  h+=`<div class="fb"></div><button class="go">${mode=='exam'?'Guardar y continuar':'Comprobar respuesta'}</button>`;
+  r.innerHTML=h;const fb=r.querySelector('.fb'),go=r.querySelector('.go');
+  go.onclick=()=>{
+   if(q.f=='sa'){
+    if(mode=='exam')return next(null);
+    fb.innerHTML=`<div class="box"><b>Respuesta del banco/clave:</b> ${q.a}<br>${q.e}</div><button class="alt" id="y">Lo sabía</button><button class="alt" id="n">No lo sabía</button>`;go.style.display='none';
+    r.querySelector('#y').onclick=()=>next(true);r.querySelector('#n').onclick=()=>next(false);return}
+   const s=r.querySelector('input:checked');if(!s){fb.innerHTML='<p class="m">Selecciona una alternativa.</p>';return}
+   const v=+s.value,ok=v==q.a;if(mode=='exam')return next(ok);
+   r.querySelectorAll('.op').forEach((l,k)=>{l.classList.toggle('ok',k==q.a);if(k==v&&!ok)l.classList.add('ko');l.querySelector('input').disabled=true});
+   fb.innerHTML=`<div class="box"><b>${ok?'✔ Correcto':'✘ Incorrecto'}</b> — Respuesta: ${q.o[q.a]}<br>${q.e}</div>`;go.textContent='Siguiente →';go.onclick=()=>next(ok)}}
+ function fin(){
+  const g=res.filter(x=>x!==null),ok=g.filter(x=>x).length,p=g.length?Math.round(ok/g.length*100):0;
+  const miss=[...new Set(qs.filter((q,k)=>res[k]===false).map(q=>q.t))];
+  LS.s(key,{ok,n:g.length,p,m:mode=='exam'?'examen':'estudio'});show();
+  let h=`<h3>Resultado: ${ok} aciertos, ${g.length-ok} errores · ${p}%</h3><div class="bar"><b style="width:${p}%"></b></div><p>${miss.length?'Temas a repasar: <b>'+miss.join(', ')+'</b>':'Sin temas pendientes.'}</p>`;
+  if(mode=='exam')h+='<h4>Revisión</h4>'+qs.map((q,k)=>`<details><summary>${res[k]===null?'✍':res[k]?'✔':'✘'} ${q.q}</summary><p>${q.f=='sa'?q.a:q.o[q.a]}<br>${q.e}</p></details>`).join('');
+  h+=`<button onclick="${id}.start()">Repetir cuestionario</button><button class="alt" onclick="${id}.reset()">Borrar resultado guardado</button>`;r.innerHTML=h}
+ return{start,reset(){LS.d(key);if(lastEl)lastEl.textContent='sin intentos';r.innerHTML=''}}}
+const bq=quiz('bq',BANCO,'neu_bq',false),sm=quiz('sm',NEW,'neu_sm',true);bq.start();
+</script></body></html>

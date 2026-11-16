@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repaso: Fasciolosis</title>
+<style>
+:root{--n:#0b2a4a;--c:#1c9bd7;--l:#e8f4fb;--bg:#f3f8fc;--ok:#1b8a4b;--bad:#c0392b;--w:#f5a623}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:#1d2b3a}
+header{background:var(--n);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:5}
+header h1{margin:0 0 6px;font-size:1.15rem}
+#q{width:100%;max-width:420px;padding:7px 10px;border-radius:8px;border:0;font-size:1rem}
+#sc{font-size:.85rem;margin-left:8px;color:#bfe3f7}
+.pb{height:8px;background:#335;border-radius:5px;margin-top:8px;overflow:hidden}#bar{height:100%;width:0;background:var(--c);transition:width .3s}
+#pt{font-size:.8rem;color:#bfe3f7}
+#nav{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:#fff;border-bottom:1px solid #cde;position:sticky;top:96px;z-index:4}
+#nav a{white-space:nowrap;padding:5px 10px;border-radius:14px;background:var(--l);color:var(--n);text-decoration:none;font-size:.85rem}
+#nav a:hover{background:var(--c);color:#fff}
+main{max-width:1000px;margin:0 auto;padding:12px}
+.sec{background:#fff;border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 1px 4px #0b2a4a22;scroll-margin-top:150px}
+.sec[hidden]{display:none!important}
+h2{color:var(--n);margin:0 0 8px;border-bottom:3px solid var(--c);padding-bottom:4px;font-size:1.3rem}
+h3{color:var(--c);margin:12px 0 4px}
+details{border:1px solid #cde;border-radius:8px;margin:8px 0;padding:6px 10px;background:#fafdff}
+summary{cursor:pointer;font-weight:600;color:var(--n)}
+.key{background:#fff7e0;border-left:5px solid var(--w);padding:8px 12px;border-radius:6px;margin:8px 0}
+.warn{background:#fdecea;border-left:5px solid var(--bad);padding:8px 12px;border-radius:6px;margin:8px 0}
+.info{background:var(--l);border-left:5px solid var(--c);padding:8px 12px;border-radius:6px;margin:8px 0}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;margin:8px 0}
+th{background:var(--n);color:#fff;text-align:left}th,td{padding:6px 8px;border:1px solid #cde;vertical-align:top}tr:nth-child(even) td{background:#f4faff}
+.chip{display:inline-block;font-size:.7rem;padding:1px 7px;border-radius:9px;background:var(--c);color:#fff;margin-right:4px}.chip.a{background:#6a4ca8}
+ul,ol{margin:4px 0;padding-left:22px}
+.grp{border-radius:10px;padding:8px 10px;margin:10px 0;border:2px solid}
+.grp h4{margin:0 0 6px;font-size:.95rem}.grp .row{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.grp .b{background:#fff;border:1px solid #9ab;border-radius:8px;padding:5px 8px;font-size:.88rem;max-width:230px}
+.grp .ar{color:#555;font-weight:700}
+.g-df{background:#fff1dc;border-color:#e08a00}.g-aq{background:#e3f2ff;border-color:#1c78c8}.g-cr{background:#e6f7ea;border-color:#2e9d54}.g-ad{background:#efe6fa;border-color:#7b4bb5}
+.b.inf{border:3px solid var(--bad);background:#fdecea;font-weight:700}.b.adu{border:3px solid #7b4bb5;background:#f3eafc;font-weight:700}
+.leg span{display:inline-block;padding:2px 8px;border-radius:8px;margin:2px;font-size:.8rem;border:2px solid}
+#fcw{border:2px solid var(--c);border-radius:12px;padding:14px;background:#fff;text-align:center}
+#fcq{font-size:1.15rem;font-weight:700;color:var(--n);min-height:50px}#fca{background:var(--l);padding:10px;border-radius:8px;margin:10px 0}
+button{cursor:pointer;border:0;background:var(--c);color:#fff;border-radius:8px;padding:6px 12px;font-size:.9rem;margin:2px}
+button:hover{background:var(--n)}button.g{background:var(--ok)}button.r{background:var(--bad)}
+.qbar{position:sticky;top:140px;background:#fff;padding:6px;border:1px solid #cde;border-radius:8px;z-index:3}
+.sc{font-weight:700;color:var(--n);margin-right:8px}
+.q{border:1px solid #cde;border-radius:10px;padding:10px;margin:10px 0}.q.real{border-left:6px solid var(--n)}.q.gen{border-left:6px solid #8e44ad;background:#fbf7fd}
+.tag{font-size:.75rem;font-weight:700;color:var(--n)}.q.gen .tag{color:#8e44ad}
+.opt{display:block;width:100%;text-align:left;background:#fff;color:#1d2b3a;border:1px solid #9bd;margin:4px 0}.opt:hover{background:var(--l)}
+.opt.ok{background:#d6f5e3;border-color:var(--ok)}.opt.bad{background:#fadbd8;border-color:var(--bad)}.opt.sel{background:#cfe9f8;border-color:var(--c)}
+.fb{background:var(--l);padding:8px;border-radius:6px;margin-top:6px;font-size:.92rem}
+.done{display:block;margin-top:10px;font-size:.85rem;color:#456}
+</style></head><body>
+<header><h1>🪱 Fasciolosis (<i>Fasciola hepatica</i>) — Repaso interactivo</h1>
+<input id="q" type="search" placeholder="🔍 Buscar concepto (ej. metacercaria)"><span id="sc"></span>
+<div class="pb"><div id="bar"></div></div><div id="pt"></div></header>
+<nav id="nav"></nav>
+<main>
+
+<section class="sec" id="s1" data-t="1 Generalidades"><h2>🦠 A. Generalidades y definición</h2>
+<div class="key"><b>Fasciolosis:</b> parasitosis causada por <b><i>Fasciola hepatica</i></b>, <b>trematodo digenético</b> que vive en las <b>vías biliares</b>. Es una <b>zoonosis</b>: afecta a herbívoros (ovejas, vacunos, cabras, cerdos, caballos) y al hombre. <span class="chip">Diap. 316, 349</span> <span class="chip a">Atías</span></div>
+<ul><li><b>Nombres comunes:</b> <b>pirihuín</b> (Chile), <b>saguaipé</b> (Argentina). También distomatosis hepática / "pirihuín" en las diapositivas. <span class="chip">Diap. 317, 349</span></li>
+<li>Parásito <b>heteroxénico</b>: necesita un caracol (hospedero intermediario) y un hospedero vertebrado. <span class="chip">Diap. 317</span></li>
+<li><b>Infección:</b> por ingestión de <b>vegetales acuáticos crudos (berros) o agua contaminados con metacercarias</b>. Clínica <b>hepatobiliar</b> e <b>hipersensibilidad</b>. <span class="chip">Diap. 349</span></li>
+<li><b>Hospedero intermediario:</b> caracol de agua dulce <b><i>Lymnaea columella</i></b> (diap.); Atías: género <i>Limnaea</i> (5–10 mm).</li>
+<li><b>Hospederos definitivos:</b> herbívoros y el hombre. Adulto en <b>conductos biliares</b>.</li></ul>
+<h3>Clasificación taxonómica <span class="chip">Diap. 349</span></h3>
+<div class="tbl"><table><tr><th>Nivel</th><th>Diapositiva 349</th></tr><tr><td>Phylum</td><td>Platyhelminthes</td></tr><tr><td>Clase</td><td>Digenea</td></tr><tr><td>Superorden</td><td>Anepitheliocystida</td></tr><tr><td>Orden</td><td>Echinostomida</td></tr><tr><td>Familia</td><td>"Faciolidae" (así escrito en la diapositiva)</td></tr></table></div>
+<div class="warn"><b>Inconsistencia en las diapositivas:</b> la diap. 316 dice «<i>Fasciola hepatica</i> – Nematodo». <b>Es incorrecto.</b> La misma presentación (diap. 318, 349) y <b>Atías</b> la ubican como <b>platelminto, clase Digenea, trematodo digenético</b>. Usa siempre: <b>Platyhelminthes – trematodo digenético</b>.</div></section>
+
+<section class="sec" id="s2" data-t="2 Morfología"><h2>🔬 B. Biología y morfología</h2>
+<h3>Adulto</h3>
+<div class="tbl"><table><tr><th>Característica</th><th>Dato</th></tr>
+<tr><td>Forma / tamaño / color</td><td>Hoja (lanceolada) con <b>cono cefálico</b> bien diferenciado; <b>2–3 cm × 1–1,5 cm</b>; <b>café blanquecino</b>; aplanado dorsoventral, no segmentado</td></tr>
+<tr><td>Simetría / fijación</td><td>Bilateral · <b>ventosa oral (peribucal)</b> y <b>ventosa ventral (acetábulo)</b> · poro excretor posterior</td></tr>
+<tr><td>Tegumento</td><td><b>Sincitial</b> con ornamentaciones (<b>espinas</b>)</td></tr>
+<tr><td>Digestivo</td><td><b>Incompleto</b>, con <b>2 ciegos intestinales</b> (Atías: intestino muy ramificado)</td></tr>
+<tr><td>Excretor / nervioso</td><td>Protonefridial (osmorregulador) · troncos nerviosos y ganglios</td></tr>
+<tr><td>Reproductor</td><td><b>Hermafrodita</b>; órganos sexuales en la <b>porción central</b>; se reproduce sexualmente en las vías biliares</td></tr></table></div>
+<h3>Formas evolutivas</h3>
+<div class="tbl"><table><tr><th>Forma</th><th>Morfología / datos</th><th>Dónde</th><th>Transformación y función</th></tr>
+<tr><td><b>1. Huevo</b></td><td>Elíptico, ~<b>150 µm</b>, pardo amarillento (pigmentos biliares), con opérculo (Atías). Requiere <b>10–30 °C</b></td><td>Bilis → intestino → heces → agua</td><td>En 2–3 semanas da el miracidio. <b>Se busca en heces y bilis</b></td></tr>
+<tr><td><b>2. Miracidio</b></td><td>Primer estadio larvario, ovalado, <b>ciliado</b>; escapa por el <b>opérculo</b> (130–180 µm, Atías)</td><td>Agua dulce</td><td>Nada (atraído por sustancias del caracol; estimulado por luz); <b>≤24 h</b> para hallar al caracol; penetra por su pie y pierde los cilios</td></tr>
+<tr><td><b>3. Esporoquiste</b></td><td>Elemento alargado, <b>en bolsa</b></td><td>Dentro del caracol</td><td>Forma <b>redias</b> a partir de brotes germinales</td></tr>
+<tr><td><b>4. Redia</b></td><td><b>Dos generaciones</b> (madres e hijas), por brotes germinales</td><td>Caracol</td><td>Originan las cercarias</td></tr>
+<tr><td><b>5. Cercaria</b></td><td>Redondeada con <b>cola larga, fina, no bifurcada</b></td><td>Sale del caracol (nada)</td><td><b>500–600</b> por miracidio; se adhiere a hierbas, pierde la cola y se enquista</td></tr>
+<tr><td><b>6. Metacercaria</b></td><td>Cercaria enquistada, ~<b>500 µm</b> (poco visible a simple vista)</td><td>Hojas de <b>berros</b> y pasto, agua</td><td><b>FORMA INFECTANTE</b> para los hospederos definitivos</td></tr>
+<tr><td><b>7. Distoma joven</b></td><td>Forma juvenil liberada al disolverse la envoltura</td><td>Intestino → peritoneo → hígado</td><td>Migra hasta las vías biliares</td></tr>
+<tr><td><b>8. Adulto</b></td><td>Ver tabla superior</td><td><b>Conductos biliares</b></td><td>Madura ~2 meses tras la infección y pone huevos</td></tr></table></div></section>
+
+<section class="sec" id="s3" data-t="3 Ciclo biológico"><h2>🔁 C. Hospederos y ciclo biológico <span class="chip">Diap. 322-326</span></h2>
+<ul><li><b>Intermediario:</b> caracol de agua dulce (<i>Lymnaea columella</i>): en él ocurre la <b>multiplicación asexual</b> (esporoquiste → redias → cercarias).</li>
+<li><b>Definitivos:</b> ovinos, bovinos, caprinos, porcinos, equinos y el <b>hombre</b> (diap. 317: definitivo; diap. 323 y Atías: «accidentalmente» en el hombre).</li></ul>
+<div class="leg"><span class="g-aq">🌊 Medio acuático</span><span class="g-cr">🐌 Dentro del caracol</span><span class="g-df">🐑 Hospedero definitivo</span><span style="border-color:#c0392b;background:#fdecea">⚠ Forma infectante</span><span class="g-ad">🟣 Adulto</span></div>
+<div id="cyc"></div>
+<div class="key"><b>⏱ CICLO BIOLÓGICO EN 30 SEGUNDOS:</b> El <b>adulto</b> vive en las <b>vías biliares</b> y pone <b>huevos</b> → salen por <b>bilis e intestino</b> con las heces → en <b>agua</b> (10–30 °C, 2–3 semanas) nace el <b>miracidio</b> → tiene <b>24 h</b> para penetrar en el <b>caracol</b> → <b>esporoquiste → 2 generaciones de redias → 500–600 cercarias</b> → salen, se pegan a <b>berros</b>, pierden la cola y forman la <b>metacercaria (infectante)</b> → el hombre o herbívoro la <b>ingiere</b> → el <b>distoma joven</b> cruza el intestino, pasa por el <b>peritoneo</b> (3–15 días), perfora la <b>cápsula de Glisson</b>, atraviesa el <b>parénquima</b> y llega a los <b>conductos biliares</b>, donde es <b>adulto a los ~2 meses</b>.</div>
+<details><summary>Los 22 pasos del ciclo</summary><ol>
+<li>El adulto vive en los conductos biliares.</li><li>Produce huevos.</li><li>Los huevos llegan al intestino con la bilis.</li><li>Se eliminan con las heces.</li><li>Los que caen a agua adecuada (10–30 °C) se desarrollan (2–3 semanas).</li><li>Se forma el miracidio, que sale por el opérculo.</li><li>El miracidio nada y busca al caracol (≤24 h).</li><li>Penetra por el pie del caracol de agua dulce.</li><li>Se transforma en esporoquiste.</li><li>Se forman dos generaciones de redias.</li><li>Se forman las cercarias (500–600).</li><li>Las cercarias abandonan el caracol.</li><li>Se adhieren a vegetales acuáticos y pierden la cola.</li><li>Se enquistan: metacercarias (~500 µm).</li><li>El hospedero definitivo ingiere las metacercarias.</li><li>Se libera el distoma joven en el tubo digestivo.</li><li>Atraviesa la pared intestinal (3 h después ya está en el peritoneo).</li><li>Está en la cavidad peritoneal 3–15 días.</li><li>Llega a la cápsula de Glisson y la perfora.</li><li>Penetra y migra por el parénquima hepático.</li><li>Llega a los conductos biliares.</li><li>Alcanza el estado adulto (~2 meses).</li></ol></details>
+<h3>Datos numéricos</h3>
+<div class="tbl"><table><tr><th>Dato</th><th>Valor</th></tr><tr><td>Temperatura favorable</td><td>10–30 °C</td></tr><tr><td>Huevo → miracidio</td><td>2–3 semanas</td></tr><tr><td>Miracidio busca al caracol</td><td>≤ 24 horas</td></tr><tr><td>Cercarias por miracidio</td><td>500–600</td></tr><tr><td>Metacercaria</td><td>~500 µm</td></tr><tr><td>Huevo</td><td>~150 µm</td></tr><tr><td>Distoma joven en peritoneo</td><td>3–15 días</td></tr><tr><td>Hasta adulto / período de invasión</td><td>~2 meses</td></tr></table></div></section>
+
+<section class="sec" id="s4" data-t="4 Epidemiología"><h2>🗺️ D. Epidemiología</h2>
+<h3>Lo que dice el profesor <span class="chip">Diap. 327-328, 362</span></h3>
+<ul><li>Zoonosis común en <b>ovejas y vacunos</b>; también cabras, cerdos y caballos.</li>
+<li>En Latinoamérica está en casi todos los países; <b>casos humanos más numerosos: Chile, Perú y Argentina</b>.</li>
+<li><b>Perú: Puno</b>, y dentro de Puno la mayor prevalencia es en la <b>provincia de Azángaro</b>.</li>
+<li>Chile: todo el país excepto Magallanes.</li>
+<li>La metacercaria se encuentra en <b>vegetales acuáticos, sobre todo berros</b>. Hay lugares donde no se consumen berros y aun así hay parasitosis: el <b>agua</b> podría ser el vehículo, o tal vez otros vegetales (el «<b>pilli</b>», nombre común).</li>
+<li>Ambiente: huevos solo se desarrollan en agua con <b>escasa materia orgánica</b> (vertientes, acequias) y 10–30 °C.</li></ul>
+<details><summary>Complemento de Atías</summary><ul><li>Más casos humanos: Chile, <b>Cuba</b>, Perú y Argentina; en Europa, países mediterráneos (Francia) y norte de África (datos de distribución del libro, no estadísticas actuales).</li><li>Pérdidas por decomiso de hígados; en algunas regiones &gt;80% del ganado infectado. Los animales se infectan al comer pasto con metacercarias; la metacercaria se pierde en pasto seco.</li><li>El hombre se infecta con <b>berro crudo</b>: antecedente en <b>90–95%</b> de los casos. Puede haber <b>brotes familiares</b>: investigar al grupo familiar.</li></ul></details>
+<div class="info">El banco de exámenes incluye «fasciolasis en Puno» entre las principales causas de morbimortalidad.</div></section>
+
+<section class="sec" id="s5" data-t="5 Infección"><h2>🥬 E. Mecanismo de infección</h2>
+<div class="key"><b>¿CÓMO SE INFECTA EL SER HUMANO?</b><br>Ingiere <b>metacercarias</b> adheridas a <b>berros u otros vegetales acuáticos crudos</b> (o en <b>agua contaminada</b>). Ya en el intestino, se disuelve la envoltura y sale el <b>distoma joven</b>, que cruza la pared intestinal, pasa por el peritoneo, perfora la cápsula de Glisson, atraviesa el hígado y llega a las <b>vías biliares</b> (~2 meses).</div>
+<ul><li><b>Forma infectante:</b> metacercaria · <b>Vía:</b> oral · <b>Vehículos:</b> berros, vegetales acuáticos, agua · <b>No</b> se transmite de persona a persona.</li>
+<li>Los síntomas dependen del <b>número de metacercarias</b> ingeridas (Atías): infección escasa puede ser asintomática.</li></ul></section>
+
+<section class="sec" id="s6" data-t="6 Patología"><h2>🧬 F. Patología y anatomía patológica</h2>
+<div class="tbl"><table><tr><th></th><th>PERÍODO INVASIVO (agudo) — ~2 meses</th><th>PERÍODO DE ESTADO (crónico)</th></tr>
+<tr><td><b>Causa</b></td><td>Migración del <b>distoma joven</b> (peritoneo, cápsula de Glisson, parénquima)</td><td><b>Adultos</b> en las vías biliares</td></tr>
+<tr><td><b>Peritoneo</b></td><td>Inflamación peritoneal con <b>exudación</b>; <b>edema del epiplón mayor</b>; <b>adherencias laxas</b> a órganos vecinos</td><td>Adherencias firmes (Atías)</td></tr>
+<tr><td><b>Cápsula de Glisson</b></td><td>Engrosamiento e <b>infiltración leucocitaria</b> (eosinófilos, Atías)</td><td>—</td></tr>
+<tr><td><b>Hígado</b></td><td><b>Microabscesos</b> (~2 mm) en el trayecto → <b>hepatomegalia</b>; abscesos eosinofílicos; trayectos con <b>necrosis</b> + infiltrado inflamatorio + <b>cristales de Charcot-Leyden</b>; <b>fibrosis</b> y <b>tejido granulomatoso</b></td><td><b>Nódulos amarillentos</b> (~0,5 cm, caseosos); <b>focos necróticos</b>; <b>esclerosis de espacios portobiliares</b> con infiltrado <b>linfocitario</b>; hepatomegalia; atrofia parenquimatosa; <b>cirrosis periportal</b></td></tr>
+<tr><td><b>Vías biliares</b></td><td>—</td><td><b>Hiperplasia e hipertrofia</b> de conductos (por <b>prolina e hidroxiprolina</b>), <b>fibrosis y esclerosis periductal</b>, <b>dilatación</b>, con o sin obstrucción; cambios adenomatosos</td></tr>
+<tr><td><b>Fuera del hígado</b></td><td colspan="2"><b>Fasciolosis (distomatosis) errática</b>: localizaciones en otros tejidos.</td></tr></table></div>
+<details><summary>Cómo se explica cada lesión</summary><ul><li>El parásito avanza → deja <b>trayectos necróticos</b>; alrededor se organizan eosinófilos, cristales de Charcot-Leyden, fibrosis y granulomas.</li><li>Los focos necróticos del período invasivo son los <b>nódulos amarillentos</b> del estado, ahora con cápsula linfoplasmocitaria (Atías).</li><li><b>Prolina</b> (producida por <i>F. hepatica</i>) → interviene en la síntesis de colágeno → <b>hiperplasia</b> del epitelio biliar (<b>pseudoglandular</b>) con inflamación crónica <b>pericanalicular</b>. <span class="chip a">Atías</span></li><li>Resistencia (Atías): reacción fibrótica; en el vacuno y el hombre mata a muchos distomas, en la oveja no logra aislarlos.</li></ul></details></section>
+
+<section class="sec" id="s7" data-t="7 Clínica"><h2>🩺 G. Manifestaciones clínicas</h2>
+<div class="info"><b>Clave:</b> invasión = <b>migración del parásito y daño del parénquima</b>; estado = <b>adultos en las vías biliares y daño hepatobiliar</b>. En el estado los síntomas son <b>los mismos, más acentuados</b>, y aparecen digestivos e ictericia.</div>
+<div class="tbl"><table><tr><th></th><th>PERÍODO DE INVASIÓN (~2 meses, puede pasar inadvertido)</th><th>PERÍODO DE ESTADO</th></tr>
+<tr><td><b>1</b></td><td><b>DOLOR:</b> síntoma <b>más constante</b>; <b>hipocondrio derecho</b>; desde malestar hasta <b>cólico biliar</b>; peso u opresión en base del tórax derecho, «en cinturón»</td><td><b>TRASTORNOS DIGESTIVOS:</b> dispepsia (tipo biliar), plenitud abdominal, flatulencia, náuseas, vómitos, diarrea</td></tr>
+<tr><td><b>2</b></td><td><b>HEPATOMEGALIA:</b> dolorosa, grado variable; por <b>congestión e inflamación</b> del parénquima</td><td><b>DOLOR:</b> hipocondrio y <b>hemitórax derechos</b>; tipo <b>cólico biliar</b>, más frecuente que en invasión</td></tr>
+<tr><td><b>3</b></td><td><b>FIEBRE:</b> constante, generalmente <b>baja</b>; brotes cortos (pocos días) con <b>escalofríos</b></td><td><b>ICTERICIA:</b> subictericia o ictericia <b>transitoria</b>; más frecuente; <b>obstructiva</b> por paso de gusanos al <b>colédoco</b></td></tr>
+<tr><td><b>4</b></td><td><b>URTICARIA:</b> grandes placas pruriginosas, fugaces, muy rebeldes al tratamiento sintomático</td><td><b>HEPATOMEGALIA:</b> más acentuada que en el período anterior</td></tr>
+<tr><td><b>5</b></td><td>—</td><td><b>FIEBRE:</b> en <b>brotes</b> por inflamación de las vías biliares, sobre todo con obstrucción y cavidades cerradas</td></tr></table></div>
+<div class="warn"><b>Trampa de examen:</b> «tenesmo» y «urticaria» <b>no</b> son síntomas del período de estado (urticaria es del <b>invasión</b>). «Nódulos amarillentos» y «focos necróticos» son <b>hallazgos anatomopatológicos</b>, no clínicos.</div></section>
+
+<section class="sec" id="s8" data-t="8 Complicaciones"><h2>⚠️ H. Complicaciones <span class="chip a">Atías</span></h2>
+<ul><li>Los parásitos pueden desplazarse al <b>conducto cístico, vesícula biliar, colédoco o ampolla de Vater</b> → complicaciones, a veces <b>cirugía urgente</b>.</li>
+<li><b>Colecistitis aguda, empiema vesicular y obstrucción coledociana</b>, incluso sin litiasis. Frecuente asociación con <b>litiasis</b>: la cirugía se hace tras tratar la parasitosis.</li>
+<li>Obstrucción con cavidades cerradas → inflamación → <b>fiebre en brotes</b> (diap. 378).</li>
+<li><b>Localizaciones erráticas</b> (distomatosis errática): peritoneo (nódulos blanquecinos), pulmón, piel (tumor errático pruriginoso), cercanías del hígado.</li>
+<li>Los cólicos pueden llevar a operar una vesícula sana: <b>revisar eosinofilia</b> en el hemograma.</li></ul></section>
+
+<section class="sec" id="s9" data-t="9 Diagnóstico"><h2>🧪 I. Diagnóstico</h2>
+<div class="tbl"><table><tr><th>Método</th><th>Tipo</th><th>Qué evalúa / hallazgo</th><th>Importancia</th></tr>
+<tr><td>Examen de <b>heces</b></td><td>Directo</td><td>Huevos de <i>Fasciola</i> (repetir 10 días seguidos, Atías)</td><td><b>Negativo en invasión</b>: el parásito madura a los ~2 meses</td></tr>
+<tr><td><b>Bilis</b> / sondaje duodenal</td><td>Directo</td><td>Huevos en bilis (placas de Petri; mucosidad)</td><td>Se complementa con heces</td></tr>
+<tr><td>Acto quirúrgico</td><td>Directo</td><td>Hallazgo del gusano en vía biliar</td><td>Hallazgo casual</td></tr>
+<tr><td><b>Hemograma</b></td><td>Indirecto</td><td>Leucocitosis, anemia variable y <b>eosinofilia elevada</b> (40–60% relativa)</td><td>Signo más importante de sospecha</td></tr>
+<tr><td>Reacción inmunobiológica (intradermorreacción)</td><td>Indirecto</td><td>Antígeno del helminto; positiva ya en invasión</td><td>Depende del antígeno</td></tr>
+<tr><td><b>ELISA, IEF, CIEF</b></td><td>Indirecto</td><td>Anticuerpos; <b>alta sensibilidad y especificidad</b></td><td>Recomendadas para uso rutinario</td></tr>
+<tr><td>Pruebas de función hepática</td><td>Complementario</td><td><b>Fosfatasa alcalina</b> elevada; <b>bilirrubina</b> normal o elevada; floculación normal/leve</td><td>Apoya; normalización = índice de cura</td></tr>
+<tr><td>Imágenes</td><td>Complementario</td><td>Ecotomografía, cintigrafía, escáner: lesiones, hepatomegalia</td><td>Diferenciar de metástasis</td></tr></table></div>
+<p><span class="chip">Diap. 379-380</span> El profesor lista: directos (acto quirúrgico, parasitológico de bilis y heces, sondaje duodenal) e indirectos (hemograma, reacción inmunobiológica, ELISA/IEF/CIEF, función hepática, fosfatasa alcalina, bilirrubina, imágenes). Los detalles de la tabla son de <span class="chip a">Atías</span>.</p></section>
+
+<section class="sec" id="s10" data-t="10 Tratamiento"><h2>💊 J. Tratamiento</h2>
+<div class="key"><b>Según el profesor (diap. 382):</b> <b>Triclabendazol</b>, <b>derivado benzoimidazólico</b> (uso veterinario), <b>10 mg/kg, UNA dosis</b>.</div>
+<ul><li><span class="chip a">Atías</span> Su metabolito sulfóxido actúa sobre el tegumento del adulto y del juvenil; vía oral, dosis única 10 mg/kg; curación ~<b>80%</b>; los persistentes responden a una segunda dosis; buena tolerancia.</li>
+<li><b>Tratamientos históricos (diap. 383 «ANTES»):</b> <b>emetina, dehidroemetina, albithionol</b> (Atías: usados por décadas pese a su toxicidad; el triclabendazol los reemplaza). <b>Praziquantel</b> no tiene acción de trascendencia en <i>F. hepatica</i> (Atías).</li></ul>
+<div class="warn">Son datos de tus fuentes (algunas antiguas), <b>no indicaciones clínicas actuales</b>. Las fuentes no ofrecen información actualizada: consulta guías vigentes. Las versiones del banco que citan 1–2 días de triclabendazol, ditrionol, benznidazol o nifurtimox se detallan en «Diferencias entre las fuentes».</div></section>
+
+<section class="sec" id="s11" data-t="11 Prevención"><h2>🛡️ K. Prevención y control</h2>
+<ul><li><b>Romper el ciclo:</b> destruir los <b>caracoles</b> (Atías: sulfato de cobre y otras sustancias químicas en las aguas donde viven).</li>
+<li><b>Berros</b> cultivados con aguas libres de contaminación por heces de animales; <b>no comerlos crudos</b> (profilaxis individual).</li>
+<li>Saneamiento: desecar charcos, rectificar cursos de agua, drenar zonas pantanosas (costosos y difíciles).</li>
+<li>Evitar agua contaminada (las diapositivas señalan que el agua puede ser vehículo).</li>
+<li>Ante un caso, investigar al <b>grupo familiar</b> (brotes familiares).</li></ul>
+<div class="info">Las fuentes <b>no</b> desarrollan control en animales ni vigilancia epidemiológica; no se agregan datos externos.</div></section>
+
+<section class="sec" id="s12" data-t="12 Lo que sí o sí"><h2>⭐ LO QUE SÍ O SÍ DEBO SABER PARA MI EXAMEN</h2>
+<div class="tbl"><table><tr><th>Tema</th><th>Dato</th></tr>
+<tr><td>Agente / tipo</td><td><b><i>Fasciola hepatica</i></b> · trematodo digenético (Platyhelminthes, Digenea) · zoonosis</td></tr>
+<tr><td>Nombre popular</td><td><b>Pirihuín</b> (Chile) · saguaipé (Argentina)</td></tr>
+<tr><td>Hospedero intermediario</td><td>Caracol de agua dulce <b><i>Lymnaea columella</i></b></td></tr>
+<tr><td>Hospederos definitivos</td><td>Herbívoros (ovino, bovino, caprino, porcino, equino) y <b>hombre</b></td></tr>
+<tr><td>Forma infectante</td><td><b>Metacercaria</b> (~500 µm) en <b>berros</b> / agua</td></tr>
+<tr><td>Forma que se halla en heces</td><td><b>Huevo</b> (~150 µm, operculado)</td></tr>
+<tr><td>Habitat del adulto</td><td><b>Conductos biliares</b></td></tr>
+<tr><td>Multiplicación en caracol</td><td>Esporoquiste → <b>2 generaciones de redias</b> → <b>500–600 cercarias</b></td></tr>
+<tr><td>Migración</td><td>Peritoneo (3–15 días) → Glisson → parénquima → vías biliares; adulto ~<b>2 meses</b></td></tr>
+<tr><td>Invasión</td><td><b>Dolor</b> (más constante), hepatomegalia, fiebre, <b>urticaria</b></td></tr>
+<tr><td>Estado</td><td>Digestivos, dolor, <b>ictericia obstructiva</b>, hepatomegalia, fiebre en brotes</td></tr>
+<tr><td>Lesiones</td><td>Agudo: microabscesos, necrosis, Charcot-Leyden · Crónico: hiperplasia biliar (<b>prolina</b>), fibrosis, cirrosis periportal</td></tr>
+<tr><td>Perú</td><td><b>Puno → provincia de Azángaro</b></td></tr>
+<tr><td>Diagnóstico</td><td>Directo: heces, bilis, sondaje, cirugía · Indirecto: hemograma (eosinofilia), <b>ELISA/IEF/CIEF</b>, fosfatasa alcalina, bilirrubina, imágenes</td></tr>
+<tr><td>Tratamiento (profesor)</td><td><b>Triclabendazol 10 mg/kg, dosis única</b></td></tr></table></div>
+<h3>🚫 ERRORES FRECUENTES QUE DEBO EVITAR</h3>
+<ul><li>Decir que <i>F. hepatica</i> es <b>nematodo</b> (error de la diap. 316): es <b>trematodo</b>.</li>
+<li>Confundir <b>huevo</b> (sale en heces, diagnóstico) con <b>metacercaria</b> (infectante, en berros).</li>
+<li>Confundir <b>intermediario</b> (caracol) con <b>definitivo</b> (herbívoro/hombre).</li>
+<li>Ubicar redias y cercarias en el agua: se forman <b>dentro del caracol</b>; la metacercaria se forma <b>fuera</b>, en vegetales.</li>
+<li>Poner <b>urticaria</b> en el período de estado, o <b>ictericia/trastornos digestivos</b> como propios de la invasión.</li>
+<li>Esperar <b>huevos en heces durante la invasión</b>: son negativos.</li>
+<li>Confundir lesiones <b>agudas</b> (microabscesos, Charcot-Leyden) con <b>crónicas</b> (nódulos amarillentos, esclerosis, cirrosis periportal).</li>
+<li>Confundir <b>métodos directos</b> (buscan el parásito/huevos) con <b>indirectos</b> (hemograma, serología).</li>
+<li>Usar los fármacos de Chagas (nifurtimox, benznidazol) para fasciolosis: aparecen mezclados en una versión del banco.</li>
+<li>Decir que el hombre elimina huevos que lo reinfectan directamente: necesitan agua y caracol.</li></ul>
+<div class="warn"><b>DIFERENCIAS ENTRE LAS FUENTES</b><ul>
+<li><b>Clasificación:</b> diap. 316 «nematodo» vs diap. 318/349 y Atías: platelminto, trematodo digenético. Se usa esta última.</li>
+<li><b>Familia:</b> la diap. 349 escribe «Faciolidae» (probable error de tipeo de Fasciolidae; Atías no da familia).</li>
+<li><b>Hombre:</b> diap. 317/350 lo dan como hospedero definitivo; diap. 323 y Atías: accidental.</li>
+<li><b>Caracol:</b> diapositivas <i>Lymnaea columella</i>; Atías: <i>Limnaea</i> (<i>L. truncatula</i> en Europa; <i>L. viatrix</i> en Argentina/Chile).</li>
+<li><b>Países:</b> diapositivas: Chile, Perú, Argentina; Atías agrega Cuba.</li>
+<li><b>Tratamiento en el banco:</b> triclabendazol «una dosis» (diap., Atías) vs «1 vez al día × 1–2 días»; dihidroemetina 1–1,5 mg/kg × 5 días (p.12) vs 1 mg/kg × 10 días (p.28/38); algunas versiones agregan ditrionol, benznidazol, nifurtimox y praziquantel (los dos primeros son fármacos de Chagas; Atías: praziquantel sin trascendencia).</li>
+<li><b>Errática:</b> diapositivas «fasciolosis errática»; Atías «distomatosis errática»; el banco escribe «fasciolasis herrática» o «fibromatosis errática» (errores de tipeo).</li>
+<li><b>Prolina:</b> el banco da «inflamatoria crónica pericanalicular» y «pseudoglandular/pseudoganglionar»; Atías describe <b>ambas</b>: hiperplasia pseudoglandular del epitelio + inflamación crónica pericanalicular. «Pseudoganglionar» es error de tipeo.</li>
+<li><b>Acción patógena:</b> el banco da «tóxica» (p.2, opción e «ninguna») y «inmunoalérgica» (p.34); las fuentes no resuelven cuál es.</li></ul></div></section>
+
+<section class="sec" id="s13" data-t="13 Flashcards"><h2>🃏 Tarjetas de memorización</h2>
+<div id="fcw"><div id="fcn" class="tag"></div><div id="fcq"></div><div id="fca" hidden></div>
+<button id="fb1">👁 Mostrar respuesta</button><button id="fb2">◀ Anterior</button><button id="fb3">Siguiente ▶</button><br>
+<button class="g" id="fb4">✔ Aprendida</button><button class="r" id="fb5">⚠ Difícil</button><button id="fb6">↻ Repetir difíciles</button><button id="fb7">Todas</button></div></section>
+
+<section class="sec" id="s14" data-t="14 Preguntas reales"><h2>📄 PREGUNTAS REALES DE EXÁMENES ANTERIORES</h2>
+<p>Fuente: Banco_maestro_parasitologia. Las preguntas repetidas en varios exámenes se unificaron, indicando sus páginas. Casi todas son abiertas: revela la respuesta y autoevalúate; cuatro traen alternativas. Las que no traen clave llevan una <b>respuesta propuesta por la IA</b>, no oficial.</p><div id="qr"></div></section>
+
+<section class="sec" id="s15" data-t="15 Preguntas nuevas"><h2>✨ PREGUNTAS NUEVAS PARA PRACTICAR</h2>
+<p>Generadas a partir de tus diapositivas y de Atías. <b>No provienen del banco de exámenes.</b></p><div id="qg"></div></section>
+
+<section class="sec" id="s16" data-t="16 Modo examen"><h2>📝 Modo examen</h2>
+<p>Mezcla las preguntas reales con alternativas y las nuevas. No se muestran respuestas hasta finalizar.</p><div id="ex"></div></section>
+
+<section class="sec" id="s17" data-t="17 Mis errores"><h2>📌 Registro de errores de esta sesión</h2>
+<p>Las preguntas falladas (práctica o examen) se guardan aquí mientras no cierres la página.</p>
+<button id="le">Cargar / repasar mis errores</button><div id="qe"></div></section>
+
+<section class="sec" id="s18" data-t="18 Repaso rápido"><h2>⏱️ Repaso rápido antes del examen</h2><ol>
+<li><i>F. hepatica</i>: trematodo digenético; zoonosis; pirihuín.</li>
+<li>Caracol <i>Lymnaea</i> = intermediario; herbívoros y hombre = definitivos.</li>
+<li>Huevo (heces) → miracidio (24 h) → esporoquiste → 2 redias → 500–600 cercarias → metacercaria (infectante, berros).</li>
+<li>Distoma joven: intestino → peritoneo (3–15 d) → Glisson → hígado → vías biliares; adulto a los ~2 meses.</li>
+<li>Invasión (~2 meses): dolor, hepatomegalia, fiebre, urticaria. Lesión: microabscesos, Charcot-Leyden.</li>
+<li>Estado: digestivos, dolor, ictericia obstructiva, hepatomegalia, fiebre en brotes. Lesión: nódulos amarillentos, prolina → hiperplasia biliar, cirrosis periportal.</li>
+<li>Errática: fuera del hígado (peritoneo, piel, pulmón).</li>
+<li>Diagnóstico: huevos en heces/bilis (negativo en invasión); eosinofilia; ELISA, IEF, CIEF; fosfatasa alcalina.</li>
+<li>Tratamiento: triclabendazol 10 mg/kg dosis única (antes: emetina, dehidroemetina, albithionol).</li>
+<li>Perú: Puno, Azángaro. Prevención: no comer berros crudos, controlar caracoles, agua segura.</li></ol></section>
+</main>
+<script>
+const $=(s,r=document)=>r.querySelector(s);
+const secs=[...document.querySelectorAll('.sec')],nav=$('#nav');
+function prog(){const n=secs.filter(s=>$('.done input',s).checked).length;$('#bar').style.width=(100*n/secs.length)+'%';$('#pt').textContent=n+' de '+secs.length+' secciones repasadas';}
+secs.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.textContent=s.dataset.t;nav.appendChild(a);
+const l=document.createElement('label');l.className='done';l.innerHTML='<input type="checkbox"> Marcar esta sección como repasada';s.appendChild(l);$('input',l).onchange=prog;});
+prog();
+$('#q').oninput=e=>{const v=e.target.value.toLowerCase().trim();let c=0;
+secs.forEach(s=>{const m=!v||s.textContent.toLowerCase().includes(v);s.hidden=!m;if(m&&v)c++;
+s.querySelectorAll('details').forEach(d=>{if(v)d.open=d.textContent.toLowerCase().includes(v);});});
+$('#sc').textContent=v?c+' sección(es) coinciden':'';};
+/* ciclo */
+const CY=[["g-df","🐑 1. Hospedero definitivo (herbívoro / hombre)",[["Adulto en <b>conductos biliares</b> (hermafrodita)","adu"],["Huevos → bilis → intestino → <b>heces</b>"]]],
+["g-aq","🌊 2. Medio acuático",[["Huevo en agua (10–30 °C, 2–3 sem)"],["<b>Miracidio</b> ciliado (sale por opérculo; ≤24 h)"]]],
+["g-cr","🐌 3. Dentro del caracol <i>Lymnaea</i>",[["Penetra por el pie · <b>Esporoquiste</b>"],["<b>Redias</b> (2 generaciones)"],["<b>Cercarias</b> (500–600 por miracidio)"]]],
+["g-aq","🌊 4. Medio acuático / vegetales",[["Cercaria nada, se adhiere a hierbas, pierde la cola"],["<b>METACERCARIA</b> (~500 µm) en berros","inf"]]],
+["g-df","🐑 5. Nuevo hospedero definitivo",[["<b>Ingestión</b> de metacercarias","inf"],["<b>Distoma joven</b> en intestino"],["Cruza pared intestinal → <b>peritoneo</b> (3–15 d)"],["<b>Cápsula de Glisson</b> → parénquima hepático"],["<b>Conductos biliares</b>: <b>adulto</b> (~2 meses)","adu"]]]];
+$('#cyc').innerHTML=CY.map(g=>'<div class="grp '+g[0]+'"><h4>'+g[1]+'</h4><div class="row">'+g[2].map((b,i)=>(i?'<span class="ar">➜</span>':'')+'<div class="b '+(b[1]||'')+'">'+b[0]+'</div>').join('')+'</div></div>').join('<div style="text-align:center;font-weight:700">⬇</div>');
+/* flashcards */
+const FC=[["¿Forma infectante de <i>F. hepatica</i>?","Metacercaria (~500 µm), enquistada en berros y vegetales acuáticos."],["¿Hospedero intermediario?","Caracol de agua dulce <i>Lymnaea columella</i> (género <i>Lymnaea/Limnaea</i>)."],["¿Qué ocurre dentro del caracol?","Miracidio → esporoquiste → 2 generaciones de redias → cercarias (500–600 por miracidio)."],["¿Dónde se localiza el adulto?","En los conductos (vías) biliares."],["¿Síntoma más constante del período de invasión?","Dolor en el hipocondrio derecho."],["Cuatro síntomas del período de invasión","Dolor, hepatomegalia, fiebre, urticaria."],["Cinco síntomas del período de estado","Trastornos digestivos, dolor, ictericia, hepatomegalia, fiebre."],["¿Qué produce la hepatomegalia de la invasión?","Congestión e inflamación del parénquima hepático; microabscesos del trayecto."],["¿Lesiones del período agudo?","Inflamación peritoneal, edema del epiplón, Glisson engrosada, microabscesos, necrosis, eosinófilos, Charcot-Leyden, fibrosis y granulomas."],["¿Cambios del período crónico?","Nódulos amarillentos, focos necróticos, esclerosis portobiliar, hiperplasia e hipertrofia de conductos, fibrosis periductal, atrofia, cirrosis periportal."],["¿Qué produce la prolina?","Hiperplasia de los conductos biliares (inflamación crónica pericanalicular / hiperplasia pseudoglandular)."],["Métodos directos de diagnóstico","Heces, bilis, sondaje duodenal, hallazgo quirúrgico."],["Métodos indirectos","Hemograma (eosinofilia), reacción inmunobiológica, ELISA/IEF/CIEF, fosfatasa alcalina, bilirrubina, imágenes."],["¿Por qué las heces son negativas en la invasión?","Los gusanos aún no son maduros; maduran en las vías biliares a los ~2 meses."],["Tratamiento según el profesor","Triclabendazol 10 mg/kg, una dosis (derivado benzoimidazólico). Antes: emetina, dehidroemetina, albithionol."],["¿Dónde es más prevalente en el Perú?","Puno, provincia de Azángaro."],["¿Qué es la fasciolosis errática?","Localización del parásito fuera del hígado/vías biliares (peritoneo, piel, pulmón...)."],["Temperatura y tiempo de desarrollo del huevo","10–30 °C; 2–3 semanas hasta miracidio."],["¿Cuánto tiempo tiene el miracidio para hallar al caracol?","No más de 24 horas."],["¿Cómo se infecta el hombre?","Ingiriendo metacercarias en berros crudos u otros vegetales acuáticos o agua contaminada."]];
+let fo=FC.map((_,i)=>i),fi=0,lrn=new Set(),hd=new Set();
+function fr(){if(!fo.length){$('#fcq').textContent='No hay tarjetas en este mazo.';$('#fcn').textContent='';$('#fca').hidden=true;return;}
+const c=FC[fo[fi]];$('#fcq').innerHTML=c[0];$('#fca').innerHTML=c[1];$('#fca').hidden=true;$('#fb1').textContent='👁 Mostrar respuesta';
+$('#fcn').textContent='Tarjeta '+(fi+1)+'/'+fo.length+' · aprendidas '+lrn.size+' · difíciles '+hd.size+(lrn.has(fo[fi])?' · ✔':'')+(hd.has(fo[fi])?' · ⚠':'');}
+$('#fb1').onclick=()=>{const a=$('#fca');a.hidden=!a.hidden;$('#fb1').textContent=a.hidden?'👁 Mostrar respuesta':'🙈 Ocultar';};
+$('#fb2').onclick=()=>{if(fo.length){fi=(fi-1+fo.length)%fo.length;fr();}};
+$('#fb3').onclick=()=>{if(fo.length){fi=(fi+1)%fo.length;fr();}};
+$('#fb4').onclick=()=>{if(fo.length){lrn.add(fo[fi]);hd.delete(fo[fi]);fr();}};
+$('#fb5').onclick=()=>{if(fo.length){hd.add(fo[fi]);lrn.delete(fo[fi]);fr();}};
+$('#fb6').onclick=()=>{fo=[...hd];fi=0;fr();};
+$('#fb7').onclick=()=>{fo=FC.map((_,i)=>i);fi=0;fr();};
+fr();
+/* motor de preguntas */
+const LOG=new Set();
+function quiz(id,items){
+const root=$(id);let all=items.slice(),list=all.slice(),res=new Map(),rev=new Set();
+root.innerHTML='<div class="qbar"><span class="sc"></span><button data-a="sh">🔀 Mezclar</button><button data-a="rt">↻ Reintentar incorrectas</button><button data-a="rs">Reiniciar</button></div><div class="ql"></div>';
+const ql=$('.ql',root),sc=$('.sc',root);
+function score(){const v=[...res.values()],ok=v.filter(x=>x.ok).length;sc.textContent='Puntaje: '+ok+'/'+list.length+' · respondidas: '+v.length+(v.length?' · '+Math.round(100*ok/v.length)+'% de aciertos':'');}
+function render(){ql.innerHTML=list.map((it,i)=>{const r=res.get(it);
+let h='<div class="q '+(it.real?'real':'gen')+'"><span class="tag">'+(it.real?'📄 PREGUNTA REAL DE EXAMEN':'✨ PREGUNTA NUEVA GENERADA')+(it.lvl?' · '+it.lvl:'')+(it.rep?' · 🔁 '+it.rep:'')+'</span><p>'+(i+1)+'. '+it.q+'</p>';
+if(it.o){h+=it.o.map((o,j)=>{let c='';if(r){if(j==it.a)c='ok';else if(j==r.c)c='bad';}return '<button class="opt '+c+'" data-i="'+i+'" data-j="'+j+'"'+(r?' disabled':'')+'>'+'abcdef'[j]+') '+o+'</button>';}).join('');}
+else if(!rev.has(it)){h+='<button data-i="'+i+'" data-a="rv">Mostrar respuesta</button>';}
+else{h+='<div class="fb"><b>Respuesta:</b> '+it.a+'</div>';if(!r)h+='<button data-i="'+i+'" data-a="y">✔ La sabía</button><button data-i="'+i+'" data-a="n">✘ No la sabía</button>';}
+if(r){h+='<div class="fb">'+(r.ok?'✅ Correcto':'❌ Incorrecto')+(it.o?' — correcta: <b>'+it.o[it.a]+'</b>':'')+'<br>'+it.e+(it.k?'<br><i>'+it.k+'</i>':'')+'<br><small>Fuente: '+it.s+'</small></div>';}
+return h+(it.ai&&rev.has(it)?'<div class="warn">Respuesta propuesta por la IA, no verificada con una clave oficial.</div>':'')+'</div>';}).join('');score();}
+function setr(it,ok,c){res.set(it,{ok:ok,c:c});if(ok)LOG.delete(it);else LOG.add(it);}
+ql.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const it=list[b.dataset.i],a=b.dataset.a;
+if(b.dataset.j!==undefined)setr(it,+b.dataset.j==it.a,+b.dataset.j);
+else if(a=='rv')rev.add(it);else if(a=='y')setr(it,true);else if(a=='n')setr(it,false);render();};
+$('.qbar',root).onclick=e=>{const a=e.target.dataset.a;if(!a)return;
+if(a=='sh'){for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]];}}
+if(a=='rs'){list=all.slice();res.clear();rev.clear();}
+if(a=='rt'){const w=list.filter(i=>res.get(i)&&!res.get(i).ok);if(!w.length){sc.textContent='No tienes preguntas incorrectas 🎉';return;}list=w;w.forEach(i=>{res.delete(i);rev.delete(i);});}
+render();};
+render();}
+/* datos */
+const R=(q,a,e,s,x)=>Object.assign({real:1,q,a,e,s},x||{});
+const REAL=[
+R("En la clínica de la fasciolasis se identifican los siguientes síntomas (período de estado):","Trastornos digestivos (dispepsia de tipo biliar), dolor (hipocondrio derecho), ictericia, hepatomegalia y fiebre.","Coincide con diap. 374-378 y Atías: en el estado predominan los síntomas biliares.","Banco p.12, 28, 38, 45 · Diap. 374-378",{rep:"repetida en 4 exámenes"}),
+R("De las siguientes técnicas, ¿cuál tiene un alto grado de sensibilidad y especificidad? a) CIEF b) ELISA c) LEF d) todas e) ninguna",3,"Atías: ELISA, IEF y CIEF tienen alto grado de sensibilidad y especificidad. Otras versiones listan «CIEF, ELISA, IEF (TODAS)».","Banco p.12 (clave); p.28, 38 · Diap. 380 · Atías",{o:["CIEF","ELISA","LEF","Todas","Ninguna"],t:"Diagnóstico"}),
+R("La ubicación extrahepática de la fasciolasis se denomina:","Fasciolosis (distomatosis) errática. El banco la escribe «fasciolasis herrática» (p.12), «distomatosis errática» (p.28, 38) y «fibromatosis errática» (p.42).","Diap. 365: «fasciolosis errática: en otros tejidos»; Atías: distomatosis erráticas (peritoneo, pulmón, piel).","Banco p.12, 28, 38, 42 · Diap. 365 · Atías",{rep:"repetida en 4 exámenes"}),
+R("Los síntomas del período de estado NO corresponden a: a) dispepsias b) dolor c) hepatomegalia d) tenesmo e) fiebre",3,"El tenesmo no es un síntoma de fasciolosis; los demás sí son del período de estado.","Banco p.12 · Diap. 374-378",{o:["Dispepsias","Dolor","Hepatomegalia","Tenesmo","Fiebre"],t:"Clínica"}),
+R("Tratamiento para la distomatosis hepática:","Triclabendazol 10 mg/kg (una dosis; otras versiones «1 vez al día × 1–2 días»); emetina 1 mg/kg × 7–10 días; dihidroemetina (1–1,5 mg/kg × 5 días, p.12; 1 mg/kg IM × 10 días, p.28/38). Versiones p.28/38 agregan ditrionol, benznidazol, nifurtimox y praziquantel.","Diap. 382-383: triclabendazol 10 mg/kg dosis única; ANTES emetina, dehidroemetina, albithionol. Benznidazol y nifurtimox son fármacos de Chagas y praziquantel no tiene trascendencia en F. hepatica (Atías). Datos históricos, no pauta actual.","Banco p.12, 28, 32-33, 38 · Diap. 382-383 · Atías",{rep:"repetida en 5 versiones"}),
+R("Esquematice el ciclo de la fasciolasis:","Adultos en vía biliar → huevos → intestino → heces → agua: miracidio → caracol (esporoquiste, redias, cercarias) → metacercarias en berro → ingestión por hombre y otros herbívoros → distomas juveniles → adulto. Forma corta (p.45): huevos – caracol – berros – ovino – humano.","Corresponde al ciclo de la sección C y a la figura 43-3 de Atías (el banco transcribe sus rótulos).","Banco p.13, 29, 38, 45 · Diap. 322-326",{rep:"repetida en 4 exámenes"}),
+R("La prolina produce:","Hiperplasia de conductos biliares (otra versión: «aumento de la proliferación del T. pseudoglandular»).","Atías: la prolina, producida por F. hepatica, interviene en la síntesis de colágeno e induce químicamente la hiperplasia de los conductos biliares.","Banco p.13, 28, 38, 45 · Diap. 365 · Atías",{rep:"repetida en 4 exámenes"}),
+R("La Fasciola hepática produce prolina, originando una reacción:","Inflamatoria crónica pericanalicular (p.13, 28) / inflamatoria pseudoglandular (p.38, 42; «pseudoganglionar» es error de tipeo).","Atías describe ambas: hiperplasia pseudoglandular del epitelio e inflamación crónica pericanalicular.","Banco p.13, 28-29, 38, 42 · Atías",{rep:"repetida en 4 exámenes"}),
+R("La clínica del período de estado presenta todo lo siguiente excepto: a) dolor b) dispepsias c) ictericia d) fiebre e) urticaria f) todas",4,"La urticaria es del período de invasión.","Banco p.13, 42 · Diap. 336, 374-378",{o:["Dolor","Dispepsias","Ictericia","Fiebre","Urticaria","Todas"],t:"Clínica",rep:"repetida en 2 exámenes"}),
+R("La clínica del período de estado pertenece todo lo siguiente excepto:","Nódulos amarillentos y focos necróticos (según el banco).","Son hallazgos anatomopatológicos del período de estado (diap. 365), no manifestaciones clínicas.","Banco p.28-29, 38",{rep:"repetida en 2 exámenes"}),
+R("La Fasciola hepática, acción patógena: a) sustractora b) traumática c) inmunoalérgica d) mecánica e) ninguna",4,"La clave marca «acción tóxica» y la opción e) ninguna. Otra versión del banco (p.34) dice «inmunoalérgica»: las fuentes no resuelven la discrepancia.","Banco p.2 (clave); p.34",{o:["Sustractora","Traumática","Inmunoalérgica","Mecánica","Ninguna"],t:"Patología",k:"Clave según el PDF; ver «Diferencias entre las fuentes»."}),
+R("La hiperplasia de conductos biliares se produce por:","Propuesta: la prolina producida por F. hepatica (con hidroxiprolina, síntesis de colágeno).","El banco no trae clave. Basado en diap. 365 y Atías.","Banco p.23 · Diap. 365 · Atías",{ai:1}),
+R("La eosinofilia en la fasciolasis es de:","Propuesta: elevada (comúnmente 40–60% relativa); aumenta en la invasión y se mantiene en el estado.","El banco no trae clave. Basado en Atías (hemograma).","Banco p.23 · Atías",{ai:1}),
+R("Señale dos exámenes serológicos con alta especificidad y sensibilidad:","Propuesta: ELISA y CIEF (también IEF).","El banco no trae clave (pregunta contigua a la de eosinofilia en fasciolasis). Basado en diap. 380 y Atías.","Banco p.23 · Diap. 380 · Atías",{ai:1}),
+R("¿A qué se denomina parásito heteroxénico?","Parásitos que necesitan pasar por dos o más hospederos para alcanzar su pleno desarrollo.","La diap. 317 indica que F. hepatica es heteroxénica (caracol + herbívoro/hombre). Pregunta de generalidades relacionada.","Banco p.4 · Diap. 317",{}),
+R("Señale cuatro parasitosis que son las principales causas de morbimortalidad:","Malaria, tripanosoma, leishmaniasis, fasciolasis en Puno.","Coincide con la importancia de Puno/Azángaro en las diapositivas. Otra versión (p.1) da otras parasitosis.","Banco p.34 · Diap. 362",{})
+];
+const G=(lvl,t,q,o,a,e,s)=>({lvl,t,q,o,a,e,s});
+const GEN=[
+G("Básico","Generalidades","<i>Fasciola hepatica</i> pertenece a:",["Nematodos","Trematodos digenéticos (Platyhelminthes)","Cestodos","Protozoos"],1,"Platyhelminthes, clase Digenea. La diap. 316 que dice «nematodo» es un error.","Diap. 318, 349 · Atías"),
+G("Básico","Generalidades","El hospedero intermediario es:",["Triatomino","Anopheles","Caracol de agua dulce (<i>Lymnaea</i>)","Perro"],2,"El caracol alberga las fases larvarias asexuales.","Diap. 350"),
+G("Básico","Ciclo","La forma infectante para el hombre es:",["Huevo","Miracidio","Cercaria libre","Metacercaria"],3,"La metacercaria enquistada en berros o agua.","Diap. 359, 326"),
+G("Básico","Ciclo","Verdadero o falso: los huevos eliminados en las heces infectan directamente al hombre.",["Verdadero","Falso"],1,"Primero deben desarrollarse en el agua y pasar por el caracol hasta metacercaria.","Diap. 322-326"),
+G("Básico","Generalidades","El nombre común «pirihuín» corresponde a:",["Fasciolosis (Chile)","Hidatidosis","Cisticercosis","Chagas"],0,"Pirihuín en Chile; saguaipé en Argentina.","Diap. 349"),
+G("Básico","Morfología","El adulto vive en:",["Intestino delgado","Conductos biliares","Pulmón","Sangre"],1,"Habitat definitivo: vías biliares.","Diap. 350"),
+G("Básico","Morfología","Larva ciliada que escapa del huevo por el opérculo:",["Miracidio","Redia","Cercaria","Esporoquiste"],0,"Primer estado larvario.","Diap. 355"),
+G("Básico","Morfología","El adulto mide aproximadamente:",["2–3 mm","2–3 cm × 1–1,5 cm","20–30 cm","150 µm"],1,"Forma de hoja, café blanquecino, con cono cefálico.","Diap. 351"),
+G("Intermedio","Ciclo","Orden correcto de las fases:",["Huevo → miracidio → esporoquiste → redias → cercarias → metacercaria","Huevo → cercaria → redia → miracidio → metacercaria","Miracidio → huevo → esporoquiste → cercaria → redias","Huevo → esporoquiste → miracidio → redia → metacercaria"],0,"Dentro del caracol: esporoquiste → redias → cercarias.","Diap. 355-359"),
+G("Intermedio","Ciclo","Relacione: 1 miracidio, 2 esporoquiste, 3 cercaria, 4 metacercaria con A bolsa con redias, B cola larga no bifurcada, C ciliado que sale por opérculo, D cercaria enquistada ~500 µm.",["1C, 2A, 3B, 4D","1A, 2C, 3D, 4B","1C, 2B, 3A, 4D","1D, 2A, 3B, 4C"],0,"Resume las formas evolutivas.","Diap. 355-359"),
+G("Intermedio","Ciclo","¿Cuántas cercarias produce cada miracidio que penetra en el caracol?",["5–6","50–60","500–600","5000"],2,"500–600 cercarias.","Diap. 358"),
+G("Intermedio","Ciclo","El miracidio debe encontrar al caracol en un plazo no mayor de:",["24 horas","3 días","15 días","2 meses"],0,"Plazo de 24 h (Atías, diap. 324).","Diap. 324"),
+G("Intermedio","Clínica","El período de invasión dura aproximadamente:",["3 días","2 semanas","2 meses","2 años"],2,"Suele pasar inadvertido.","Diap. 368"),
+G("Intermedio","Clínica","Síntoma más constante del período de invasión:",["Ictericia","Dolor en hipocondrio derecho","Diarrea","Tenesmo"],1,"Desde malestar hasta cólico biliar.","Diap. 369"),
+G("Intermedio","Patología","Hallazgo del período agudo en el hígado:",["Cirrosis periportal","Microabscesos con necrosis y cristales de Charcot-Leyden","Nódulos amarillentos caseosos","Atrofia parenquimatosa"],1,"Las otras son lesiones crónicas.","Diap. 363-364"),
+G("Intermedio","Patología","La hiperplasia de los conductos biliares se relaciona con:",["Histamina","Prolina","Hemozoína","Toxina botulínica"],1,"La prolina interviene en la síntesis de colágeno y el epitelio prolifera.","Diap. 365 · Atías"),
+G("Intermedio","Diagnóstico","Verdadero o falso: en el período de invasión el examen de heces suele ser positivo.",["Verdadero","Falso"],1,"Los parásitos maduran en las vías biliares a los ~2 meses.","Atías, diagnóstico"),
+G("Intermedio","Diagnóstico","¿Cuál NO es un método directo?",["Sondaje duodenal","Hallazgo quirúrgico","Hemograma con eosinofilia","Examen parasitológico de bilis"],2,"Hemograma es indirecto.","Diap. 379-380"),
+G("Intermedio","Clínica","La ictericia del período de estado es de tipo:",["Hemolítico","Obstructivo","Hepatocelular puro","Neonatal"],1,"Por paso de gusanos al colédoco.","Diap. 376"),
+G("Avanzado","Integración","Mujer de 35 años de Azángaro (Puno): dolor en hipocondrio derecho, fiebre baja con escalofríos, placas urticariformes, hepatomegalia dolorosa; comió berros crudos hace 6 semanas. ¿Período y examen de heces?",["Estado; huevos abundantes","Invasión; heces probablemente negativas, eosinofilia y serología útiles","Estado; sin eosinofilia","Crónico tardío; cirrosis"],1,"Síntomas por migración del distoma joven; aún no hay adultos que pongan huevos.","Diap. 368-372 · Atías"),
+G("Avanzado","Integración","Varón de zona ganadera con cólicos biliares, ictericia transitoria, fiebre en brotes y hepatomegalia acentuada; huevos ovalados, pardo-amarillentos, de ~150 µm en bilis. ¿Diagnóstico y fármaco que cita el profesor?",["Fasciolosis en período de estado; triclabendazol 10 mg/kg dosis única","Fasciolosis invasiva; emetina","Hidatidosis; albendazol","Amebiasis; metronidazol"],0,"Huevos en bilis + clínica biliar = estado. Datos de las fuentes, no indicación actual.","Diap. 373-382"),
+G("Avanzado","Integración","Tumor pruriginoso en piel, sin lesión hepática evidente, en un paciente con antecedente de berros. Es compatible con:",["Fasciolosis (distomatosis) errática","Cisticercosis","Chagas agudo","Filariosis"],0,"Atías: distomas jóvenes que no llegan al hígado pueden localizarse en la piel.","Atías, patología"),
+G("Avanzado","Patología","Los nódulos amarillentos caseosos de ~0,5 cm del hígado corresponden a:",["Microabscesos de la invasión","Focos necróticos del período de estado, ahora encapsulados","Quistes hidatídicos","Granulomas de esquistosoma"],1,"Son los focos necróticos de la invasión que persisten con cápsula linfoplasmocitaria.","Diap. 365 · Atías"),
+G("Avanzado","Epidemiología","En Puno, la mayor prevalencia de fasciolosis se describe en la provincia de:",["Azángaro","Juliaca","Chucuito","Moho"],0,"Dato específico de las diapositivas.","Diap. 362"),
+G("Avanzado","Ciclo","¿En qué hospedero ocurre la multiplicación asexual larvaria?",["Hombre","Berro","Caracol","Ovino"],2,"Esporoquiste, redias y cercarias se forman dentro del caracol.","Diap. 325"),
+G("Avanzado","Prevención","Medida individual de prevención de la fasciolosis:",["Hervir las heces","No comer berros crudos","Usar repelente","Vacunarse"],1,"Atías: abstenerse de comer berros crudos; destruir caracoles y cultivar berros con agua libre de heces animales.","Atías, prevención")
+];
+quiz('#qr',REAL);quiz('#qg',GEN);
+/* modo examen */
+const MC=REAL.filter(i=>i.o).concat(GEN);
+function exam(){
+const root=$('#ex');let list,pick=new Map(),fin=false;
+const sh=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;};
+list=sh(MC.slice());
+function r(){let h='<div class="qbar">';
+if(!fin)h+='<span class="sc">'+pick.size+'/'+list.length+' respondidas</span><button data-a="sh">🔀 Mezclar</button><button class="g" data-a="fn">✔ Finalizar examen</button>';
+else{const ok=list.filter(i=>pick.get(i)===i.a).length,n=list.length,T={};
+list.forEach(i=>{const t=i.t||'General';T[t]=T[t]||[0,0];T[t][0]++;if(pick.get(i)!==i.a)T[t][1]++;});
+const tp=Object.entries(T).filter(x=>x[1][1]).sort((a,b)=>b[1][1]-a[1][1]).map(x=>x[0]+' ('+x[1][1]+'/'+x[1][0]+')').join(', ');
+h+='<span class="sc">Correctas: '+ok+' · Incorrectas: '+(n-ok)+' · '+Math.round(100*ok/n)+'% de rendimiento</span><button data-a="nw">↻ Nuevo intento</button><button data-a="wr">Repetir solo incorrectas</button><div>Temas con más errores: <b>'+(tp||'ninguno 🎉')+'</b></div>';}
+h+='</div>'+list.map((it,i)=>{const p=pick.get(it);
+return '<div class="q '+(it.real?'real':'gen')+'"><span class="tag">'+(it.real?'📄 REAL':'✨ NUEVA')+' · '+(it.t||'General')+'</span><p>'+(i+1)+'. '+it.q+'</p>'+it.o.map((o,j)=>{let c='';if(fin){if(j==it.a)c='ok';else if(j===p)c='bad';}else if(j===p)c='sel';
+return '<button class="opt '+c+'" data-i="'+i+'" data-j="'+j+'"'+(fin?' disabled':'')+'>'+'abcdef'[j]+') '+o+'</button>';}).join('')+(fin?'<div class="fb">'+(p===it.a?'✅ Correcto':(p===undefined?'⚪ Sin responder':'❌ Incorrecto'))+'<br>'+it.e+'<br><small>Fuente: '+it.s+'</small></div>':'')+'</div>';}).join('');
+root.innerHTML=h;}
+root.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const a=b.dataset.a;
+if(b.dataset.j!==undefined&&!fin){pick.set(list[b.dataset.i],+b.dataset.j);}
+else if(a=='sh')sh(list);
+else if(a=='fn'){fin=true;list.forEach(i=>{if(pick.get(i)!==i.a)LOG.add(i);else LOG.delete(i);});}
+else if(a=='nw'){list=sh(MC.slice());pick.clear();fin=false;}
+else if(a=='wr'){const w=list.filter(i=>pick.get(i)!==i.a);if(!w.length)return;list=sh(w);pick.clear();fin=false;}
+r();};
+r();}
+exam();
+$('#le').onclick=()=>{if(!LOG.size){$('#qe').innerHTML='<div class="info">Aún no tienes errores registrados. Responde preguntas en las secciones de práctica o en el examen.</div>';return;}quiz('#qe',[...LOG]);};
+</script></body></html>

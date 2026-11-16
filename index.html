@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Biblioteca de Repasos de Parasitología</title>
+<style>
+/* ===== 1. TOKENS ===== */
+:root{
+  --navy:#0b2545; --navy-2:#13315c; --teal:#12a09a; --teal-d:#0c7c77; --teal-l:#e2f5f4;
+  --bg:#f3f6f9; --panel:#fff; --line:#dbe3ec; --text:#1b2a3d; --muted:#5a6b80;
+  --danger:#a63a2b; --r:10px; --shadow:0 1px 3px rgba(11,37,69,.08),0 4px 14px rgba(11,37,69,.05);
+  --hh:68px; --sw:300px;
+  font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+*{box-sizing:border-box;margin:0}
+html,body{height:100%}
+body{background:var(--bg);color:var(--text);display:flex;flex-direction:column;overflow:hidden}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+
+/* ===== 2. ENCABEZADO ===== */
+header{height:var(--hh);background:var(--navy);color:#fff;display:flex;align-items:center;gap:14px;padding:0 20px;border-bottom:3px solid var(--teal);flex:none}
+.logo{width:42px;height:42px;border-radius:10px;background:var(--teal);display:grid;place-items:center;flex:none}
+.logo svg{width:26px;height:26px}
+.brand{min-width:0;flex:1}
+.brand h1{font-size:1.05rem;font-weight:700;letter-spacing:.02em;line-height:1.2}
+.brand p{font-size:.8rem;opacity:.82;line-height:1.35;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.current{display:flex;align-items:center;gap:8px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);padding:6px 12px;border-radius:999px;font-size:.85rem;white-space:nowrap}
+.dot{width:9px;height:9px;border-radius:50%;background:#7a8aa3}
+.current.on .dot{background:#4be0d6;box-shadow:0 0 0 3px rgba(75,224,214,.25)}
+#menuBtn{display:none;background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;border-radius:8px;width:42px;height:42px;cursor:pointer;place-items:center}
+
+/* ===== 3. LAYOUT ===== */
+.layout{flex:1;min-height:0;display:flex}
+aside{width:var(--sw);background:var(--panel);border-right:1px solid var(--line);display:flex;flex-direction:column;flex:none}
+main{flex:1;min-width:0;display:flex;flex-direction:column}
+
+/* ===== 4. PANEL LATERAL ===== */
+.search{padding:14px;border-bottom:1px solid var(--line);position:relative}
+.search svg{position:absolute;left:26px;top:50%;transform:translateY(-50%);color:var(--muted);width:18px;height:18px}
+.search input{width:100%;padding:10px 12px 10px 38px;border:1px solid var(--line);border-radius:var(--r);background:var(--bg)}
+.search input:focus{border-color:var(--teal);background:#fff}
+.navhead{padding:12px 16px 4px;font-size:.8rem;color:var(--muted);font-weight:600}
+#nav{list-style:none;padding:6px 10px 14px;overflow-y:auto;flex:1}
+#nav button{width:100%;display:flex;align-items:center;gap:12px;padding:10px 12px;margin:2px 0;border:0;border-left:4px solid transparent;border-radius:8px;background:transparent;text-align:left;cursor:pointer;transition:background .15s}
+#nav button:hover{background:var(--teal-l)}
+#nav button .ic{width:34px;height:34px;border-radius:8px;background:var(--bg);color:var(--navy-2);display:grid;place-items:center;flex:none}
+#nav button[aria-current="page"]{background:var(--teal-l);border-left-color:var(--teal);font-weight:600;color:var(--navy)}
+#nav button[aria-current="page"] .ic{background:var(--teal);color:#fff}
+#empty{display:none;margin:18px 14px;padding:18px;border:1px dashed var(--line);border-radius:var(--r);text-align:center;color:var(--muted);font-size:.9rem}
+#empty svg{width:28px;height:28px;margin-bottom:6px}
+
+/* ===== 5. BARRA Y VISOR ===== */
+.bar{display:flex;align-items:center;gap:10px;padding:10px 16px;background:var(--panel);border-bottom:1px solid var(--line);flex:none}
+.bar h2{font-size:1rem;font-weight:700;color:var(--navy);flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:8px 13px;border:1px solid var(--line);background:#fff;border-radius:8px;cursor:pointer;font-size:.88rem;text-decoration:none;color:var(--navy);transition:background .15s,border-color .15s}
+.btn:hover{background:var(--teal-l);border-color:var(--teal)}
+.btn.primary{background:var(--navy);color:#fff;border-color:var(--navy)}
+.btn.primary:hover{background:var(--navy-2)}
+.btn[aria-disabled="true"]{opacity:.45;pointer-events:none}
+.stage{flex:1;min-height:0;position:relative;background:#fff}
+#frame{position:absolute;inset:0;width:100%;height:100%;border:0;background:#fff}
+#frame.hidden{visibility:hidden}
+.hint{display:none;position:absolute;left:12px;right:12px;bottom:12px;background:#fff;border:1px solid var(--line);border-left:4px solid var(--teal);border-radius:var(--r);box-shadow:var(--shadow);padding:10px 14px;font-size:.85rem;color:var(--muted);align-items:center;gap:10px;z-index:3}
+.hint.show{display:flex}
+.hint span{flex:1}
+.hint button{border:0;background:transparent;cursor:pointer;color:var(--muted);font-size:1.2rem;line-height:1}
+
+/* Carga */
+#loader{position:absolute;inset:0;background:rgba(255,255,255,.88);display:none;place-items:center;z-index:2}
+#loader.show{display:grid}
+.spin{width:44px;height:44px;border:4px solid var(--teal-l);border-top-color:var(--teal);border-radius:50%;animation:sp .8s linear infinite;margin:0 auto 12px}
+@keyframes sp{to{transform:rotate(360deg)}}
+#loader p{color:var(--muted);text-align:center;font-size:.9rem}
+
+/* Error */
+#error{position:absolute;inset:0;background:var(--bg);display:none;place-items:center;padding:20px;z-index:4;overflow:auto}
+#error.show{display:grid}
+.errbox{max-width:520px;background:#fff;border:1px solid var(--line);border-top:4px solid var(--danger);border-radius:var(--r);box-shadow:var(--shadow);padding:26px;text-align:center}
+.errbox svg{width:38px;height:38px;color:var(--danger);margin-bottom:8px}
+.errbox h3{color:var(--navy);margin-bottom:8px}
+.errbox p{color:var(--muted);line-height:1.55;font-size:.93rem}
+.errbox code{background:var(--bg);padding:2px 6px;border-radius:5px;font-size:.85rem;color:var(--navy)}
+.errbox .row{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
+.errbox small{display:block;margin-top:14px;color:var(--muted);line-height:1.5}
+
+/* ===== 6. BIENVENIDA ===== */
+#home{position:absolute;inset:0;overflow-y:auto;padding:36px clamp(18px,4vw,52px);background:var(--bg);z-index:1}
+#home .intro{max-width:720px;margin-bottom:26px}
+#home h2{font-size:clamp(1.5rem,3vw,2.1rem);color:var(--navy);line-height:1.2;margin-bottom:10px}
+#home .intro p{color:var(--muted);line-height:1.6;font-size:1.02rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{display:flex;align-items:center;gap:14px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--shadow);cursor:pointer;text-align:left;transition:border-color .15s,transform .15s}
+.card:hover{border-color:var(--teal);transform:translateY(-2px)}
+.card .ic{width:46px;height:46px;border-radius:10px;background:var(--teal-l);color:var(--teal-d);display:grid;place-items:center;flex:none}
+.card .ic svg{width:26px;height:26px}
+.card b{display:block;color:var(--navy);font-size:1rem}
+.card span{font-size:.8rem;color:var(--muted)}
+[hidden]{display:none!important}
+
+/* ===== 7. RESPONSIVE ===== */
+.scrim{display:none}
+@media (max-width:860px){
+  #menuBtn{display:grid}
+  .current{display:none}
+  aside{position:fixed;top:var(--hh);bottom:0;left:0;width:min(86vw,320px);z-index:20;transform:translateX(-102%);transition:transform .25s;box-shadow:var(--shadow)}
+  body.open aside{transform:none}
+  body.open .scrim{display:block;position:fixed;inset:var(--hh) 0 0 0;background:rgba(11,37,69,.45);z-index:15}
+  .btn .t{display:none}
+  .btn{padding:8px 10px}
+  header{padding:0 12px}
+  .brand p{font-size:.72rem}
+}
+@media (max-width:480px){.brand h1{font-size:.85rem}.grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation-duration:2s!important}}
+</style>
+</head>
+<body>
+
+<!-- ===== 8. ESTRUCTURA HTML ===== -->
+<header>
+  <button id="menuBtn" aria-label="Abrir menú de temas" aria-expanded="false" aria-controls="sidebar">
+    <svg class="i" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+  <div class="logo" aria-hidden="true">
+    <svg class="i" viewBox="0 0 24 24" style="color:#fff"><path d="M8 3h4M10 3v6M7 11h6M8 14a3 3 0 0 0 5 0M5 21h14M12 17a5 5 0 0 0 5-5V9M12 17v4"/></svg>
+  </div>
+  <div class="brand">
+    <h1>BIBLIOTECA DE REPASOS DE PARASITOLOGÍA</h1>
+    <p>Facultad de Medicina Humana · Universidad Nacional del Altiplano – Puno</p>
+  </div>
+  <div class="current" id="current" aria-live="polite"><span class="dot"></span><span id="currentName">Inicio</span></div>
+</header>
+
+<div class="layout">
+  <aside id="sidebar" aria-label="Navegación de temas">
+    <div class="search">
+      <svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Buscar parasitosis…" aria-label="Buscar parasitosis" autocomplete="off">
+    </div>
+    <div class="navhead" id="count">11 temas</div>
+    <ul id="nav"></ul>
+    <div id="empty" role="status">
+      <svg class="i" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5M8.5 11h5"/></svg>
+      <div>No hay temas que coincidan con tu búsqueda.</div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <main>
+    <div class="bar">
+      <h2 id="title">Inicio de la biblioteca</h2>
+      <button class="btn" id="reload" aria-label="Recargar documento" aria-disabled="true"><svg class="i" viewBox="0 0 24 24"><path d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg><span class="t">Recargar</span></button>
+      <a class="btn" id="newtab" target="_blank" rel="noopener" aria-label="Abrir en pestaña nueva" aria-disabled="true"><svg class="i" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg><span class="t">Nueva pestaña</span></a>
+      <button class="btn primary" id="homeBtn" aria-label="Volver al inicio"><svg class="i" viewBox="0 0 24 24"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span class="t">Inicio</span></button>
+    </div>
+
+    <div class="stage">
+      <iframe id="frame" title="Material de repaso" class="hidden"></iframe>
+
+      <section id="home" aria-label="Bienvenida">
+        <div class="intro">
+          <h2>Bienvenido a la Biblioteca de Repasos de Parasitología</h2>
+          <p>Selecciona una parasitosis del menú de navegación para acceder a su material de repaso y estudio.</p>
+        </div>
+        <div class="grid" id="cards"></div>
+      </section>
+
+      <div id="loader" role="status"><div><div class="spin"></div><p>Cargando material…</p></div></div>
+
+      <div id="error" role="alert">
+        <div class="errbox">
+          <svg class="i" viewBox="0 0 24 24"><path d="M12 3 2 20h20L12 3zM12 10v4M12 17h.01"/></svg>
+          <h3>No se pudo cargar este material</h3>
+          <p>No se pudo cargar este material. Comprueba que el archivo HTML exista en la misma carpeta que <code>index.html</code> y que su nombre coincida exactamente con el configurado.</p>
+          <p style="margin-top:10px">Archivo esperado: <code id="errFile"></code></p>
+          <div class="row">
+            <button class="btn primary" id="retry">Intentar de nuevo</button>
+            <button class="btn" id="errHome">Volver a la biblioteca</button>
+          </div>
+          <small>Si abriste esta página con doble clic (file://), tu navegador puede bloquear la lectura de algunos archivos. Prueba con un servidor local: <code>python -m http.server</code> o Live Server de VS Code.</small>
+        </div>
+      </div>
+
+      <div class="hint" id="hint" role="status">
+        <span>¿El contenido no aparece o ves un error del navegador? Revisa que el archivo esté en la misma carpeta y usa <b>Recargar</b>, <b>Nueva pestaña</b> o un servidor local.</span>
+        <button id="hintClose" aria-label="Cerrar aviso">×</button>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script>
+/* ===== 9. CONFIGURACIÓN (nombres de archivo exactos) ===== */
+const ICONS = {
+  proto:'<circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="1.5"/><path d="M12 6V3M18 12h3M12 18v3M6 12H3"/>',
+  worm:'<path d="M4 8c3-4 5 4 8 0s5 4 8 0M4 15c3-4 5 4 8 0s5 4 8 0"/>',
+  insect:'<ellipse cx="12" cy="13" rx="3" ry="5"/><path d="M12 8V4M9 11 4 8M15 11l5-3M9 15l-5 3M15 15l5 3M10 4h4"/>',
+  cyst:'<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="M12 8v8"/>',
+  drop:'<path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.500 6-11 6-11z"/>',
+  lung:'<path d="M12 4v8M12 12c-2 0-5 1-6 5-1 3 1 4 3 3 2-1 3-3 3-8zM12 12c2 0 5 1 6 5 1 3-1 4-3 3-2-1-3-3-3-8z"/>'
+};
+const TOPICS = [
+  {id:'leishmaniosis', name:'Leishmaniosis', file:'leishmaniosis_repaso.html', icon:'insect'},
+  {id:'chagas', name:'Enfermedad de Chagas', file:'Repaso_Enfermedad_de_Chagas.html', icon:'insect'},
+  {id:'fasciolosis', name:'Fasciolosis', file:'Repaso_Fasciolosis.html', icon:'worm'},
+  {id:'amebiasis', name:'Amebiasis', file:'Repaso_Amebiasis.html', icon:'cyst'},
+  {id:'tricomoniasis', name:'Tricomoniasis', file:'Repaso_Tricomoniasis.html', icon:'proto'},
+  {id:'toxoplasmosis', name:'Toxoplasmosis', file:'Repaso_Toxoplasmosis.html', icon:'proto'},
+  {id:'hidatidosis', name:'Hidatidosis', file:'Repaso_Hidatidosis.html', icon:'cyst'},
+  {id:'cisticercosis', name:'Cisticercosis', file:'repaso_cisticercosis.html', icon:'worm'},
+  {id:'malaria', name:'Malaria', file:'repaso_malaria.html', icon:'drop'},
+  {id:'filariasis', name:'Filariasis', file:'repaso_filariasis.html', icon:'worm'},
+  {id:'neumocistosis', name:'Neumocistosis', file:'repaso_neumocistosis.html', icon:'lung'}
+];
+const svg = n => '<svg class="i" viewBox="0 0 24 24" aria-hidden="true">'+ICONS[n]+'</svg>';
+
+/* ===== 10. REFERENCIAS DOM ===== */
+const $ = id => document.getElementById(id);
+const el = {frame:$('frame'),home:$('home'),loader:$('loader'),error:$('error'),errFile:$('errFile'),
+  nav:$('nav'),q:$('q'),empty:$('empty'),count:$('count'),title:$('title'),cur:$('current'),curName:$('currentName'),
+  reload:$('reload'),newtab:$('newtab'),hint:$('hint'),cards:$('cards')};
+let active = null, loadTimer = null, token = 0;
+
+/* ===== 11. RENDER DE MENÚ Y TARJETAS ===== */
+function norm(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase()}
+function renderNav(filter){
+  const f = norm(filter||'').trim();
+  const list = TOPICS.filter(t => norm(t.name).includes(f));
+  el.nav.innerHTML = '';
+  list.forEach(t=>{
+    const li = document.createElement('li');
+    const b = document.createElement('button');
+    b.type='button'; b.dataset.id=t.id;
+    b.innerHTML = '<span class="ic">'+svg(t.icon)+'</span><span></span>';
+    b.lastChild.textContent = t.name;
+    if(active && active.id===t.id) b.setAttribute('aria-current','page');
+    b.addEventListener('click',()=>go(t.id));
+    li.appendChild(b); el.nav.appendChild(li);
+  });
+  el.empty.style.display = list.length ? 'none':'block';
+  el.count.textContent = list.length===TOPICS.length ? TOPICS.length+' temas' : list.length+' de '+TOPICS.length+' temas';
+}
+function renderCards(){
+  TOPICS.forEach(t=>{
+    const b = document.createElement('button');
+    b.type='button'; b.className='card';
+    b.innerHTML = '<span class="ic">'+svg(t.icon)+'</span><div><b></b><span>Abrir repaso</span></div>';
+    b.querySelector('b').textContent = t.name;
+    b.addEventListener('click',()=>go(t.id));
+    el.cards.appendChild(b);
+  });
+}
+
+/* ===== 12. ESTADOS DE LA VISTA ===== */
+function setHeader(){
+  el.title.textContent = active ? active.name : 'Inicio de la biblioteca';
+  el.curName.textContent = active ? active.name : 'Inicio';
+  el.cur.classList.toggle('on', !!active);
+  [el.reload, el.newtab].forEach(x=>x.setAttribute('aria-disabled', active?'false':'true'));
+  if(active) el.newtab.href = './'+active.file; else el.newtab.removeAttribute('href');
+  document.title = (active? active.name+' – ' : '') + 'Biblioteca de Repasos de Parasitología';
+  el.nav.querySelectorAll('button').forEach(b=>{
+    if(active && b.dataset.id===active.id) b.setAttribute('aria-current','page'); else b.removeAttribute('aria-current');
+  });
+}
+function showHome(){
+  clearTimeout(loadTimer); token++;
+  active = null;
+  el.frame.classList.add('hidden'); el.frame.removeAttribute('src');
+  el.loader.classList.remove('show'); el.error.classList.remove('show'); el.hint.classList.remove('show');
+  el.home.hidden = false; setHeader();
+}
+function showError(){
+  clearTimeout(loadTimer);
+  el.loader.classList.remove('show'); el.hint.classList.remove('show');
+  el.errFile.textContent = active ? active.file : '';
+  el.error.classList.add('show');
+  el.frame.classList.add('hidden');
+}
+function showTopic(t, force){
+  active = t; token++;
+  const my = token;
+  el.home.hidden = true; el.error.classList.remove('show'); el.hint.classList.remove('show');
+  el.loader.classList.add('show'); el.frame.classList.add('hidden');
+  setHeader(); closeMenu();
+  const url = './'+t.file;
+  /* Diagnóstico previo (solo con http/https): una petición HEAD no inserta contenido */
+  const http = /^https?:$/.test(location.protocol);
+  const start = () => {
+    if(my!==token) return;
+    if(force && el.frame.getAttribute('src')===url){ try{el.frame.contentWindow.location.replace(url)}catch(e){el.frame.src=url} }
+    else el.frame.src = url;
+    loadTimer = setTimeout(()=>{ if(my===token){ el.loader.classList.remove('show'); el.frame.classList.remove('hidden'); el.hint.classList.add('show'); } }, 9000);
+  };
+  if(http && window.fetch){
+    fetch(url,{method:'HEAD',cache:'no-store'}).then(r=>{
+      if(my!==token) return;
+      if(!r.ok) showError(); else start();
+    }).catch(()=>start());
+  } else start();
+}
+
+/* ===== 13. EVENTOS DEL IFRAME ===== */
+el.frame.addEventListener('load',()=>{
+  if(!active || !el.frame.getAttribute('src')) return;
+  clearTimeout(loadTimer);
+  let bad = false;
+  try{
+    const d = el.frame.contentDocument; /* lanza error si el origen es distinto (file://) */
+    if(d){
+      const ti = (d.title||'').toLowerCase(), body = (d.body && d.body.textContent || '').trim();
+      if(!d.body || !body && !d.body.children.length) bad = true;
+      else if(/404|not found|no encontrad|error response/.test(ti) && body.length<800) bad = true;
+    }
+  }catch(e){ /* No se puede inspeccionar: se muestra el aviso alternativo */
+    el.hint.classList.add('show');
+  }
+  if(bad){ showError(); return; }
+  el.loader.classList.remove('show'); el.frame.classList.remove('hidden');
+});
+el.frame.addEventListener('error',showError);
+
+/* ===== 14. ROUTER POR HASH ===== */
+function go(id){ location.hash = '#/'+id; }
+function route(){
+  const m = location.hash.match(/^#\/([a-z]+)$/);
+  const t = m && TOPICS.find(x=>x.id===m[1]);
+  if(t){ if(!active || active.id!==t.id || el.error.classList.contains('show')) showTopic(t); }
+  else showHome();
+}
+window.addEventListener('hashchange',route);
+
+/* ===== 15. CONTROLES ===== */
+$('homeBtn').addEventListener('click',()=>{ closeMenu(); if(location.hash && location.hash!=='#/') location.hash='#/'; else showHome(); });
+$('errHome').addEventListener('click',()=>$('homeBtn').click());
+$('retry').addEventListener('click',()=>{ if(active) showTopic(active,true); });
+el.reload.addEventListener('click',()=>{ if(active) showTopic(active,true); });
+$('hintClose').addEventListener('click',()=>el.hint.classList.remove('show'));
+el.q.addEventListener('input',()=>renderNav(el.q.value));
+el.q.addEventListener('keydown',e=>{ if(e.key==='Enter'){ const b=el.nav.querySelector('button'); if(b) b.click(); } });
+
+/* Menú móvil */
+function closeMenu(){ document.body.classList.remove('open'); $('menuBtn').setAttribute('aria-expanded','false'); }
+$('menuBtn').addEventListener('click',()=>{ const o=document.body.classList.toggle('open'); $('menuBtn').setAttribute('aria-expanded',o); });
+$('scrim').addEventListener('click',closeMenu);
+document.addEventListener('keydown',e=>{ if(e.key==='Escape') closeMenu(); });
+
+/* ===== 16. INICIO ===== */
+renderNav(''); renderCards(); route();
+</script>
+</body>
+</html>

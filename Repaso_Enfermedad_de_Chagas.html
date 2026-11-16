@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Repaso: Enfermedad de Chagas</title>
+<style>
+:root{--n:#0b2a4a;--c:#1c9bd7;--l:#e8f4fb;--bg:#f3f8fc;--ok:#1b8a4b;--bad:#c0392b;--w:#f5a623}
+*{box-sizing:border-box}body{margin:0;font:16px/1.5 system-ui,Segoe UI,Arial,sans-serif;background:var(--bg);color:#1d2b3a}
+header{background:var(--n);color:#fff;padding:12px 16px;position:sticky;top:0;z-index:5}
+header h1{margin:0 0 6px;font-size:1.15rem}
+#q{width:100%;max-width:420px;padding:7px 10px;border-radius:8px;border:0;font-size:1rem}
+#sc{font-size:.85rem;margin-left:8px;color:#bfe3f7}
+.pb{height:8px;background:#335;border-radius:5px;margin-top:8px;overflow:hidden}#bar{height:100%;width:0;background:var(--c);transition:width .3s}
+#pt{font-size:.8rem;color:#bfe3f7}
+#nav{display:flex;gap:6px;overflow-x:auto;padding:8px 12px;background:#fff;border-bottom:1px solid #cde;position:sticky;top:96px;z-index:4}
+#nav a{white-space:nowrap;padding:5px 10px;border-radius:14px;background:var(--l);color:var(--n);text-decoration:none;font-size:.85rem}
+#nav a:hover{background:var(--c);color:#fff}
+main{max-width:980px;margin:0 auto;padding:12px}
+.sec{background:#fff;border-radius:12px;padding:14px 16px;margin:14px 0;box-shadow:0 1px 4px #0b2a4a22;scroll-margin-top:150px}
+.sec[hidden]{display:none!important}
+h2{color:var(--n);margin:0 0 8px;border-bottom:3px solid var(--c);padding-bottom:4px;font-size:1.3rem}
+h3{color:var(--c);margin:12px 0 4px}
+details{border:1px solid #cde;border-radius:8px;margin:8px 0;padding:6px 10px;background:#fafdff}
+summary{cursor:pointer;font-weight:600;color:var(--n)}
+.key{background:#fff7e0;border-left:5px solid var(--w);padding:8px 12px;border-radius:6px;margin:8px 0}
+.warn{background:#fdecea;border-left:5px solid var(--bad);padding:8px 12px;border-radius:6px;margin:8px 0}
+.tbl{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.92rem;margin:8px 0}
+th{background:var(--n);color:#fff;text-align:left}th,td{padding:6px 8px;border:1px solid #cde;vertical-align:top}tr:nth-child(even) td{background:#f4faff}
+.chip{display:inline-block;font-size:.7rem;padding:1px 7px;border-radius:9px;background:var(--c);color:#fff;margin-right:4px}.chip.a{background:#6a4ca8}
+ul{margin:4px 0;padding-left:20px}
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(max-width:640px){.lanes{grid-template-columns:1fr}}
+.lane{border-radius:10px;padding:8px;background:var(--l)}.lane.m{background:#fff0f0}.lane h4{margin:0 0 6px;color:var(--n)}
+.st{background:#fff;border:1px solid #bcd;border-radius:8px;padding:6px 8px;margin-bottom:18px;position:relative;font-size:.92rem}
+.st:not(:last-child)::after{content:"▼";position:absolute;left:50%;bottom:-18px;color:var(--c);font-size:.9rem}
+.st b{background:var(--n);color:#fff;border-radius:50%;display:inline-block;width:22px;height:22px;text-align:center;margin-right:6px}
+#fc{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.card{border:2px solid var(--c);border-radius:10px;padding:10px;background:#fff}.card button{display:block;margin:6px 0}
+.ans{background:var(--l);padding:6px;border-radius:6px}
+button{cursor:pointer;border:0;background:var(--c);color:#fff;border-radius:8px;padding:6px 12px;font-size:.9rem;margin:2px}
+button:hover{background:var(--n)}
+.qbar{position:sticky;top:140px;background:#fff;padding:6px;border:1px solid #cde;border-radius:8px;z-index:3}
+.sc{font-weight:700;color:var(--n);margin-right:8px}
+.q{border:1px solid #cde;border-radius:10px;padding:10px;margin:10px 0}.q.real{border-left:6px solid var(--n)}.q.gen{border-left:6px solid #8e44ad;background:#fbf7fd}
+.tag{font-size:.75rem;font-weight:700;color:var(--n)}.q.gen .tag{color:#8e44ad}
+.opt{display:block;width:100%;text-align:left;background:#fff;color:#1d2b3a;border:1px solid #9bd;margin:4px 0}.opt:hover{background:var(--l)}
+.opt.ok{background:#d6f5e3;border-color:var(--ok)}.opt.bad{background:#fadbd8;border-color:var(--bad)}
+.fb{background:var(--l);padding:8px;border-radius:6px;margin-top:6px;font-size:.92rem}
+.done{display:block;margin-top:10px;font-size:.85rem;color:#456}
+</style></head><body>
+<header><h1>🩺 Enfermedad de Chagas (Tripanosomiasis americana) — Repaso interactivo</h1>
+<input id="q" type="search" placeholder="🔍 Buscar concepto (ej. xenodiagnóstico)"><span id="sc"></span>
+<div class="pb"><div id="bar"></div></div><div id="pt"></div></header>
+<nav id="nav"></nav>
+<main>
+
+<section class="sec" id="s1" data-t="1 Generalidades"><h2>🦠 A. Generalidades y definición</h2>
+<div class="key"><b>Definición:</b> infección de mamíferos por un <b>protozoo flagelado: <i>Trypanosoma cruzi</i></b>. <b>Sinonimia:</b> tripanosomosis americana. <span class="chip">Diap. 423</span></div>
+<ul><li><span class="chip a">Atías</span> Protozoo mastigóforo, familia Trypanosomatidae. Infecta mamíferos <b>y triatominos</b>. En el hombre puede ser <b>congénita o adquirida</b> y afecta sobre todo <b>corazón y tubo digestivo</b>.</li>
+<li><b>Hospederos mamíferos:</b> hombre, animales domésticos (perro, gato) y silvestres (roedores, carnívoros). <span class="chip">Diap. 425</span> <span class="chip a">Atías</span> Aves y animales de sangre fría son refractarios.</li>
+<li><b>Vector biológico:</b> insecto hematófago <b>reduvídeo</b>, subfamilia <b>Triatominae</b>, diversos géneros de triatomas: "chinches besadores". <span class="chip">Diap. 426</span></li></ul>
+<details><summary>Nombres populares del vector</summary>Colombia: <b>pitos</b> · Brasil: <b>barbeiros</b> · Venezuela: <b>chipos</b> · Argentina y Chile: <b>vinchucas</b> · <b>Perú: chirimacha</b>.</details></section>
+
+<section class="sec" id="s2" data-t="2 Morfología"><h2>🔬 B. Morfología de <i>T. cruzi</i></h2>
+<div class="tbl"><table><tr><th>Forma</th><th>Morfología</th><th>Ubicación</th><th>¿Se multiplica?</th><th>Importancia</th></tr>
+<tr><td><b>Tripomastigoto</b></td><td>Fusiforme (~20 µm). <b>Kinetoplasto subterminal, posterior al núcleo</b>; membrana ondulante y flagelo libre anterior</td><td>Sangre del mamífero; intestino posterior/recto y deyecciones del triatoma</td><td><b>NO</b></td><td><b>Forma INFECTANTE</b> (metacíclica) para mamíferos y triatomas; disemina por sangre</td></tr>
+<tr><td><b>Epimastigoto</b></td><td>Fusiforme (~20 µm). <b>Kinetoplasto anterior al núcleo</b> (o a su nivel); membrana ondulante corta, flagelo libre</td><td>Intestino (medio) del triatoma y medios de cultivo</td><td><b>SÍ</b>, por fisión binaria</td><td>Multiplicación <b>en el vector</b></td></tr>
+<tr><td><b>Amastigoto</b></td><td>Redondeado (~2 µm), se distingue núcleo y kinetoplasto; flagelo corto no emergente ("leishmanoide")</td><td><b>Dentro de células</b> del mamífero</td><td><b>SÍ</b>, por fisión binaria</td><td>Multiplicación <b>intracelular</b> en el mamífero</td></tr></table></div>
+<div class="key">Infectante = <b>tripomastigoto metacíclico</b> · Se multiplica en el vector = <b>epimastigoto</b> · Se multiplica en el mamífero = <b>amastigoto</b>.</div></section>
+
+<section class="sec" id="s3" data-t="3 Ciclo biológico"><h2>🔁 C. Ciclo biológico <span class="chip">Diap. 427-428</span></h2>
+<div class="lanes"><div class="lane"><h4>🪲 En el triatomino</h4><div id="cv"></div></div><div class="lane m"><h4>🧍 En el mamífero</h4><div id="cm"></div></div></div>
+<div class="key">El ciclo se cierra cuando un triatomino ingiere tripomastigotos circulantes de un mamífero infectado.</div></section>
+
+<section class="sec" id="s4" data-t="4 Epidemiología"><h2>🗺️ D. Epidemiología</h2>
+<h3>En el Perú <span class="chip">Diap. 429</span></h3>
+<ul><li>Vector principal: <b><i>Triatoma infestans</i></b> (reduvídeo, el más importante y frecuente en Sudamérica) = <b>chirimacha</b>.</li>
+<li>Vive en casas de <b>adobe y quincha</b>; prevalece en zonas <b>suburbanas y rurales</b>.</li>
+<li>Zonas: <b>valles de la costa sur, Tambo, Arequipa, Piura, Cajamarca, Pucallpa</b>. Problema de salud pública.</li>
+<li>Hay <b>más cardiopatías que enteropatías</b>.</li></ul>
+<details><summary>Ciclo doméstico y silvestre <span class="chip">Diap. 430</span></summary>El hábito domiciliario o selvático del vector define el ciclo. <b>Doméstico:</b> triatomas domiciliarios/peridomiciliarios, hombre, perros y gatos. <b>Silvestre:</b> triatomas de selva o contrafuertes y animales silvestres (roedores, otros mamíferos). El <b>cruce entre ambos</b> explicaría la perpetuación de la infección.</details>
+<details><summary>Complemento de Atías</summary><ul><li>~24 millones de infectados en el continente (OMS); triatomas desde el paralelo 43° N hasta el 49° S.</li><li>Perú: <i>T. infestans</i> en 17 de 23 departamentos; ~10% de infección humana en el valle de la costa sur (~80 000 infectados).</li><li>La infección ocurre con más frecuencia en la niñez; la sintomatología aparece años después. Compromiso visceral más frecuente en varones.</li></ul></details></section>
+
+<section class="sec" id="s5" data-t="5 Transmisión"><h2>🚨 E. Mecanismos de transmisión <span class="chip">Diap. 431</span></h2>
+<div class="warn"><b>Clave:</b> se transmite por las <b>DEYECCIONES del vector</b> (tripomastigotos metacíclicos) que penetran por la herida de la picadura o por mucosas — <b>no por la saliva ni "por la picadura" directamente</b>. El insecto defeca mientras pica (en zonas descubiertas, durante el sueño).</div>
+<div class="tbl"><table><tr><th>Vía</th><th>Dato clave</th></tr>
+<tr><td><b>Vectorial</b> (principal): deyecciones</td><td>Piel (sitio de picadura) o mucosas</td></tr>
+<tr><td>Congénita (placenta)</td><td><b>Segunda mitad de la gestación</b>; causa fetopatías, no embriopatías</td></tr>
+<tr><td>Transfusión</td><td><i>T. cruzi</i> sobrevive en bancos de sangre <b>hasta 2 meses</b>, aun refrigerado</td></tr>
+<tr><td>Trasplante de órganos</td><td>Principalmente <b>renal</b></td></tr>
+<tr><td>Leche materna</td><td>Posibilidad remota (<b>un solo caso</b> documentado)</td></tr>
+<tr><td>Manipulación de sangre/animales</td><td>Accidentes de laboratorio; quienes descueran animales infectados</td></tr>
+<tr><td>Oral</td><td>Diap.: directa con el flagelado o mediada por moscas. Atías: <b>experimental</b> (<i>Musca domestica</i>), poca o ninguna significación en el hombre</td></tr></table></div></section>
+
+<section class="sec" id="s6" data-t="6 Patogenia"><h2>🧬 F. Patogenia y anatomía patológica <span class="chip">Diap. 432-434</span></h2>
+<ul><li><b>Puerta de entrada:</b> piel/mucosas → <b>chagoma de inoculación</b> (si es en el párpado: <b>signo de Romaña-Mazza</b>).</li>
+<li>El tripomastigoto invade células → <b>amastigotos</b> → fisión binaria → <b>pseudoquistes (nidos de amastigotos)</b> → ruptura celular.</li>
+<li>Destrucción celular proporcional a la velocidad de multiplicación. <span class="chip a">Atías</span></li>
+<li><b>Aguda:</b> lesiones por la presencia del parásito. <b>Crónica:</b> lesiones inflamatorias por <b>mecanismos inmunitarios</b> (infiltrado linfocitario, muy pocos parásitos).</li>
+<li>Nido intacto: sin inflamación. Nido roto: infiltrado de <b>PMN</b> que fagocitan parásitos. Con el tiempo la inflamación pasa a <b>linfoplasmocitaria</b>. <span class="chip a">Atías</span></li></ul>
+<details open><summary>Órganos comprometidos</summary><ul><li><b>Aguda:</b> sistema reticuloendotelial (ganglios, hígado, bazo), SNC (meningoencefalitis), miocardio (miocarditis, dilatación de cavidades). Muertes: miocarditis, meningoencefalitis, bronconeumonía.</li>
+<li><b>Corazón crónico:</b> dilatación (sobre todo cavidad derecha), <b>trombosis mural</b>, lesión del sistema de conducción (<b>rama derecha del haz de His</b>); cardiomegalia con adelgazamiento y <b>aneurisma de la punta</b>.</li>
+<li><b>Tubo digestivo:</b> <b>megaesófago y megacolon</b> por <b>denervación</b> (destrucción neuronal de plexos parasimpáticos, p. ej. Auerbach) → alteración del peristaltismo → hipertrofia, dilatación y elongación.</li></ul></details>
+<details><summary>Teoría de la denervación (Köberle) <span class="chip a">Atías</span></summary>La destrucción neuronal ocurre en la <b>fase aguda</b>; años después aparecen cardiopatía y megas ("secuelas"). En el corazón habría desequilibrio neurovegetativo con predominio relativo del simpático.</details></section>
+
+<section class="sec" id="s7" data-t="7 Clínica"><h2>🩻 G. Manifestaciones clínicas por fases</h2>
+<div class="tbl"><table><tr><th></th><th>AGUDA</th><th>LATENTE / INDETERMINADA</th><th>CRÓNICA</th></tr>
+<tr><td><b>Inicio / duración</b></td><td>Incubación 4–14 días (Atías); dura 1–2 meses</td><td>Diap.: ~8–10 semanas tras la fase aguda; meses o años (Atías: puede ser toda la vida)</td><td>Habitualmente <b>&gt;10 años</b> tras la primoinfección</td></tr>
+<tr><td><b>Frecuencia</b></td><td>Solo ~<b>5%</b> es sintomático; ~90% de ellos niños</td><td>Mayoría de infectados</td><td>~30% con cardiopatía (Atías)</td></tr>
+<tr><td><b>Clínica</b></td><td><b>Chagoma de inoculación / signo de Romaña</b>, fiebre, malestar, anorexia, escalofríos, cefalea, mialgias, vómito, diarrea, <b>hepatoesplenomegalia</b>, anemia discreta, miocarditis, meningoencefalitis (niño menor)</td><td><b>Sin sintomatología</b>; baja parasitemia (oligoparasitemia)</td><td><b>Cardiopatía chagásica</b>, <b>megaesófago</b> (disfagia, regurgitación), <b>megacolon</b> (estreñimiento, fecaloma, vólvulo); otros megas (uréter, vejiga, vía biliar)</td></tr>
+<tr><td><b>ECG / corazón</b></td><td>Taquicardia sinusal, ↓ voltaje QRS, alteración de T/repolarización, ↑ PR. BRD y extrasístoles: excepcionales</td><td>—</td><td><b>Bloqueo de rama derecha</b> + hemibloqueo anterior izquierdo, extrasístoles; IC, <b>muerte súbita</b> (fibrilación ventricular)</td></tr>
+<tr><td><b>Parásito</b></td><td>Parasitemia alta, tripomastigotos en sangre</td><td>Lenta multiplicación intracelular</td><td>Parásitos escasos; daño irreversible</td></tr></table></div>
+<details><summary>Chagoma y signo de Romaña-Mazza <span class="chip a">Atías</span></summary>Edema <b>periocular unilateral, bipalpebral</b>, elástico, duro, violáceo ("ojo en tinta"), indoloro, con conjuntivitis y <b>adenopatía satélite</b> (preauricular, dolorosa a veces, 1–2 cm, sin supurar). Desaparece en ~4 semanas. En otras zonas de piel: chagoma cutáneo.</details>
+<details><summary>4 períodos de la cardiopatía crónica <span class="chip">Diap. 438</span></summary><ol><li>Sin evidencias clínicas, radiográficas ni ECG.</li><li>Sintomatología discreta y alteraciones del ECG.</li><li>Sintomatología marcada, cardiomegalia moderada, <b>BRD, hemibloqueo, extrasístoles</b>.</li><li>Insuficiencia cardíaca, cardiomegalia, arritmias y ECG severo.</li></ol><i>(El texto de la diapositiva tiene OCR parcial.)</i></details></section>
+
+<section class="sec" id="s8" data-t="8 Formas especiales"><h2>⚠️ H. Formas especiales <span class="chip a">Atías</span></h2>
+<div class="tbl"><table><tr><th>Forma</th><th>Características</th></tr>
+<tr><td><b>Congénita</b></td><td>Prematuridad, peso &lt;2500 g, <b>hepatoesplenomegalia</b> (signos principales), <b>meningoencefalitis ~50%</b>, miocarditis/IC, anemia e ictericia, chagomas cutáneos en piernas, compromiso ocular. <b>Sin chagoma de inoculación</b>. Grave, alta mortalidad.</td></tr>
+<tr><td><b>Transfusional</b></td><td><b>Inmunocompetente:</b> pasa inadvertida o aparece tarde (fiebre prolongada, adenopatías, hepatomegalia). <b>Inmunocomprometido:</b> cuadro agudo, fiebre alta sostenida, parásito fácil de hallar.</td></tr>
+<tr><td><b>Neurológica</b></td><td>Meningoencefalitis en <b>niño menor</b> (convulsiones, vómitos, trastornos motores); mal pronóstico.</td></tr>
+<tr><td><b>Cardíaca y digestiva</b></td><td>Fase crónica: cardiopatía (BRD, IC, muerte súbita); megaesófago (puede causar "enanismo chagásico" en el niño) y megacolon.</td></tr></table></div></section>
+
+<section class="sec" id="s9" data-t="9 Diagnóstico"><h2>🧪 I. Diagnóstico <span class="chip a">Atías</span></h2>
+<p>Base: antecedentes epidemiológicos (procedencia) y clínicos. Las diapositivas no desarrollan el diagnóstico; el banco destaca el <b>xenodiagnóstico</b>.</p>
+<div class="tbl"><table><tr><th>Método</th><th>Tipo</th><th>Qué detecta / uso</th><th>Etapa</th></tr>
+<tr><td>Sangre fresca (examen directo)</td><td>Directo</td><td>Tripomastigotos móviles; <b>método rápido en congénita</b></td><td>Aguda</td></tr>
+<tr><td>Gota gruesa</td><td>Directo</td><td>Tripomastigotos en sangre</td><td>Aguda</td></tr>
+<tr><td>Strout (centrifugación)</td><td>Directo</td><td>Concentra parásitos (sangre o suero)</td><td>Final de la aguda (parásitos escasos)</td></tr>
+<tr><td><b>Xenodiagnóstico</b></td><td>Directo</td><td>Multiplicación de <i>T. cruzi</i> en ninfas de triatominos</td><td><b>Aguda y crónica</b></td></tr>
+<tr><td>ELISA e IFI</td><td>Indirecto</td><td>Anticuerpos anti-<i>T. cruzi</i>; <b>más precoces y más usadas</b></td><td>Crónica (&gt;95% de casos)</td></tr>
+<tr><td>HAI</td><td>Indirecto</td><td>Anticuerpos; menos sensible; útil en encuestas seroepidemiológicas</td><td>Crónica (más tardía)</td></tr>
+<tr><td>Fijación del complemento (Machado-Guerreiro)</td><td>Indirecto</td><td>Anticuerpos; compleja, desplazada</td><td>Crónica (más tardía)</td></tr></table></div></section>
+
+<section class="sec" id="s10" data-t="10 Tratamiento y prevención"><h2>💊 J-K. Tratamiento, prevención y control</h2>
+<h3>Antiparasitario <span class="chip">Diap. 440</span></h3>
+<div class="key"><b>Nifurtimox:</b> 10 mg/kg, 3–4 veces al día, 2–3 meses. <b>Benznidazol:</b> 600 mg, 2 veces al día, 30 días.<br><small>Datos de las diapositivas para el examen; no son una pauta clínica actual. Atías no da dosis: solo menciona estos dos fármacos, que requieren vigilancia por efectos adversos, detienen la infección pero <b>no revierten lesiones establecidas</b>, y recomienda cautela con corticoides e inmunosupresores.</small></div>
+<ul><li><b>Cardíaco:</b> si hay insuficiencia, el tratamiento propio de la insuficiencia cardíaca.</li>
+<li><b>Digestivo:</b> megacolon: cirugía (resección del segmento afuncional; urgencias por fecaloma o vólvulo). Megaesófago grande: dilataciones progresivas u operación de Heller.</li></ul>
+<h3>Prevención y control</h3>
+<ul><li><b>Eliminar el vector</b> (medida fundamental): mejorar la vivienda: materiales no aptos para colonizar (tejas de barro o similares), cemento en pisos. <span class="chip">Diap. 441</span></li>
+<li><b>Insecticidas:</b> deltametrín, permetrín o cipermetrín; deltametrín 25–50 mg/m² mantiene viviendas libres 1–2 años. <span class="chip">Diap. 442</span> <span class="chip a">Atías</span> Cita lindano/gamexano (acción remanente), con rociado de todas las viviendas del área y repetido.</li>
+<li><b>Educación sanitaria</b> intensa de campesinos, niños y público.</li>
+<li>Sangre y órganos: las fuentes solo señalan el riesgo (transfusión, trasplante renal); no detallan medidas de tamizaje. Vacuna: aún experimental.</li></ul></section>
+
+<section class="sec" id="s11" data-t="11 Alto rendimiento"><h2>⭐ ALTO RENDIMIENTO: LO QUE NO DEBO OLVIDAR PARA EL EXAMEN</h2>
+<div class="tbl"><table><tr><th>Tema</th><th>Dato</th></tr>
+<tr><td>Agente / sinonimia</td><td><i>Trypanosoma cruzi</i> · tripanosomosis americana</td></tr>
+<tr><td>Forma infectante</td><td><b>Tripomastigoto metacíclico</b> (no se multiplica)</td></tr>
+<tr><td>Multiplicación</td><td>Vector: <b>epimastigoto</b> · Mamífero: <b>amastigoto</b> (intracelular)</td></tr>
+<tr><td>Mecanismo principal</td><td><b>Deyecciones</b> del triatomino</td></tr>
+<tr><td>Vector en Perú</td><td><i>Triatoma infestans</i> = <b>chirimacha</b></td></tr>
+<tr><td>Fases</td><td>Aguda (5% sintomático) → latente → crónica (&gt;10 años)</td></tr>
+<tr><td>Signos agudos</td><td>Chagoma / <b>Romaña-Mazza</b> (adenopatía satélite), fiebre, hepatoesplenomegalia, miocarditis</td></tr>
+<tr><td>Crónica</td><td>Cardiopatía (BRD) y <b>megaesófago / megacolon</b></td></tr>
+<tr><td>Diagnóstico</td><td>Agudo: sangre fresca/gota gruesa · Crónico: <b>xenodiagnóstico</b>, ELISA/IFI</td></tr>
+<tr><td>Fármacos</td><td><b>Nifurtimox y benznidazol</b></td></tr></table></div>
+<h3>🃏 Tarjetas de memorización</h3><div id="fc"></div>
+<h3>🚫 Errores frecuentes que debo evitar</h3>
+<ul><li>Decir que se transmite "por la picadura": es por las <b>deyecciones</b> depositadas en la herida/mucosas.</li>
+<li>Confundir <b>epimastigoto</b> (kinetoplasto anterior, se multiplica en el vector) con <b>tripomastigoto</b> (posterior, infectante, no se multiplica).</li>
+<li>Creer que el tripomastigoto se multiplica: lo hace el <b>amastigoto</b> dentro de células.</li>
+<li>Pensar que la fase aguda es siempre evidente: solo ~5% es sintomática.</li>
+<li>Atribuir BRD y extrasístoles a la fase aguda: son típicos de la <b>crónica</b>.</li>
+<li>Confundir vector del Perú (<i>T. infestans</i>, chirimacha) con "vinchuca" (Argentina/Chile) o "barbeiro" (Brasil).</li>
+<li>Creer que los fármacos revierten el daño crónico establecido.</li></ul>
+<div class="warn"><b>Importante: diferencias entre las fuentes</b><ul>
+<li><b>Vector de la selva alta:</b> el banco dice <i>Panstrongylus geniculatus</i> en una versión y <i>Triatoma infestans</i> en otras. Las diapositivas solo nombran <i>T. infestans</i> para el Perú; Atías cita <i>P. geniculatus</i> como vector silvestre (en Brasil).</li>
+<li><b>Dosis de nifurtimox:</b> diapositivas y una versión del banco: 10 mg/kg 3–4 veces/día × 2–3 meses; otras versiones del banco: 15–20 mg/kg/día × 30 días.</li>
+<li><b>Vía oral:</b> diapositivas la listan como mecanismo; Atías la considera experimental y poco relevante en el hombre.</li>
+<li><b>Insecticidas:</b> diapositivas: deltametrín/permetrín/cipermetrín; Atías: lindano o gamexano.</li>
+<li><b>Zonas del Perú:</b> el banco agrega Moquegua en algunas versiones; las diapositivas no.</li>
+<li><b>Taxonomía del vector:</b> diapositivas: familia Reduviidae, subfamilia Triatominae; Atías: "reduvídeos, de la familia de los triatominos".</li></ul></div></section>
+
+<section class="sec" id="s12" data-t="12 Preguntas reales"><h2>📄 PREGUNTAS REALES EXTRAÍDAS DEL PDF DE EXÁMENES</h2>
+<p>Banco_maestro_parasitologia: las preguntas repetidas en varios exámenes se unificaron. Casi todas son <b>abiertas</b> (sin alternativas en el PDF): revela la respuesta y autoevalúate. Solo dos traen alternativas.</p><div id="qr"></div></section>
+
+<section class="sec" id="s13" data-t="13 Practicar"><h2>✨ Preguntas nuevas generadas para practicar</h2>
+<p>Creadas a partir de tus diapositivas y de Atías. <b>No provienen del PDF.</b></p><div id="qg"></div></section>
+
+<section class="sec" id="s14" data-t="14 Repaso rápido"><h2>⏱️ Repaso rápido antes del examen</h2><ol>
+<li><i>T. cruzi</i>: flagelado; tripanosomosis americana.</li>
+<li>Tripomastigoto = infectante, no se multiplica, kinetoplasto posterior.</li>
+<li>Epimastigoto = se multiplica en el intestino del triatomino; kinetoplasto anterior.</li>
+<li>Amastigoto = se multiplica dentro de las células; forma pseudoquistes.</li>
+<li>Vector: reduvídeo triatomino; Perú: <i>T. infestans</i> (chirimacha), casas de adobe y quincha.</li>
+<li>Transmisión principal: deyecciones. Otras: placenta (2.ª mitad), transfusión (2 meses), trasplante renal.</li>
+<li>Aguda: chagoma, Romaña-Mazza, fiebre, hepatoesplenomegalia, miocarditis (5% sintomática).</li>
+<li>Latente sin síntomas; crónica &gt;10 años: cardiopatía (BRD) y megas.</li>
+<li>Megas por denervación (destrucción neuronal).</li>
+<li>Diagnóstico: sangre fresca/gota gruesa/Strout (aguda); xenodiagnóstico (aguda y crónica); ELISA/IFI/HAI/FC.</li>
+<li>Tratamiento: nifurtimox y benznidazol. Prevención: vivienda, insecticidas, educación.</li></ol></section>
+</main>
+<script>
+const $=(s,r=document)=>r.querySelector(s);
+const secs=[...document.querySelectorAll('.sec')],nav=$('#nav');
+function prog(){const n=secs.filter(s=>$('.done input',s).checked).length;$('#bar').style.width=(100*n/secs.length)+'%';$('#pt').textContent=n+' de '+secs.length+' secciones repasadas';}
+secs.forEach(s=>{const a=document.createElement('a');a.href='#'+s.id;a.textContent=s.dataset.t;nav.appendChild(a);
+const l=document.createElement('label');l.className='done';l.innerHTML='<input type="checkbox"> Marcar esta sección como repasada';s.appendChild(l);$('input',l).onchange=prog;});
+prog();
+$('#q').oninput=e=>{const v=e.target.value.toLowerCase().trim();let c=0;
+secs.forEach(s=>{const t=s.textContent.toLowerCase(),m=!v||t.includes(v);s.hidden=!m;if(m&&v)c++;
+s.querySelectorAll('details').forEach(d=>{if(v)d.open=d.textContent.toLowerCase().includes(v);});});
+$('#sc').textContent=v?c+' sección(es) coinciden':'';};
+const cv=["El triatomino pica a un mamífero infectado e ingiere tripomastigotos con la sangre","En el intestino medio se transforman y se multiplican como epimastigotos (fisión binaria)","A los 15–30 días aparecen tripomastigotos metacíclicos en el intestino posterior/recto","Al picar, el insecto defeca: deyecciones con tripomastigotos metacíclicos sobre piel o mucosas"];
+const cm=["Los tripomastigotos penetran por la herida o las mucosas e invaden células vecinas","Dentro de la célula se transforman en amastigotos","Los amastigotos se multiplican por fisión binaria (pseudoquiste) hasta romper la célula","Salen tripomastigotos a la sangre y se diseminan; infectan nuevas células (repiten el ciclo)","Otro triatomino los ingiere al picar: se cierra el ciclo"];
+const stp=(a,o)=>a.map((t,i)=>'<div class="st"><b>'+(i+1+o)+'</b>'+t+'</div>').join('');
+$('#cv').innerHTML=stp(cv,0);$('#cm').innerHTML=stp(cm,4);
+const fc=[["¿Forma infectante para el hombre?","Tripomastigoto metacíclico (no se multiplica)."],["¿Qué forma se multiplica en el vector?","Epimastigoto, en el intestino del triatomino."],["¿Qué forma se multiplica en el mamífero?","Amastigoto, dentro de las células."],["Mecanismo principal de transmisión","Deyecciones del triatomino sobre piel o mucosas, no la picadura en sí."],["Vector y nombre popular en Perú","Triatoma infestans: chirimacha."],["Complejo oftalmoganglionar","Signo de Romaña-Mazza: edema periocular unilateral + adenopatía satélite (fase aguda)."],["¿Cuántos infectados tienen fase aguda sintomática?","Alrededor del 5%."],["¿Cuándo aparece la fase crónica?","Habitualmente más de 10 años después de la primoinfección."],["ECG típico de fase crónica","Bloqueo de rama derecha del haz de His + hemibloqueo anterior izquierdo; extrasístoles."],["Megas digestivos","Megaesófago (disfagia) y megacolon (estreñimiento, fecaloma); por denervación."],["Métodos directos","Sangre fresca, gota gruesa, Strout, xenodiagnóstico."],["Métodos serológicos","ELISA, IFI (más precoces y usados), HAI, fijación del complemento (Machado-Guerreiro)."],["Fármacos","Nifurtimox y benznidazol."],["Transfusión: ¿cuánto vive el parásito en banco de sangre?","Hasta 2 meses."]];
+$('#fc').innerHTML=fc.map(c=>'<div class="card"><b>'+c[0]+'</b><button>Revelar</button><div class="ans" hidden>'+c[1]+'</div></div>').join('');
+$('#fc').onclick=e=>{if(e.target.tagName=='BUTTON'){const a=e.target.nextElementSibling;a.hidden=!a.hidden;e.target.textContent=a.hidden?'Revelar':'Ocultar';}};
+function quiz(id,items){
+const root=$(id);let all=items.slice(),list=all.slice(),res=new Map(),rev=new Set();
+root.innerHTML='<div class="qbar"><span class="sc"></span><button data-a="sh">🔀 Mezclar</button><button data-a="rt">↻ Reintentar incorrectas</button><button data-a="rs">Reiniciar</button></div><div class="ql"></div>';
+const ql=$('.ql',root),sc=$('.sc',root);
+function score(){const v=[...res.values()],ok=v.filter(x=>x.ok).length;sc.textContent='Puntaje: '+ok+'/'+list.length+' · respondidas: '+v.length+(v.length?' · '+Math.round(100*ok/v.length)+'% de aciertos':'');}
+function render(){ql.innerHTML=list.map((it,i)=>{const r=res.get(it);
+let h='<div class="q '+(it.real?'real':'gen')+'"><span class="tag">'+(it.real?'📄 PREGUNTA REAL DEL PDF':'✨ PREGUNTA NUEVA GENERADA')+(it.lvl?' · '+it.lvl:'')+'</span><p>'+(i+1)+'. '+it.q+'</p>';
+if(it.o){h+=it.o.map((o,j)=>{let c='';if(r){if(j==it.a)c='ok';else if(j==r.c)c='bad';}return '<button class="opt '+c+'" data-i="'+i+'" data-j="'+j+'"'+(r?' disabled':'')+'>'+'abcde'[j]+') '+o+'</button>';}).join('');}
+else if(!rev.has(it)){h+='<button data-i="'+i+'" data-a="rv">Mostrar respuesta</button>';}
+else{h+='<div class="fb"><b>Respuesta:</b> '+it.a+'</div>';if(!r)h+='<button data-i="'+i+'" data-a="y">✔ La sabía</button><button data-i="'+i+'" data-a="n">✘ No la sabía</button>';}
+if(r){h+='<div class="fb">'+(r.ok?'✅ Correcto':'❌ Incorrecto')+(it.o?' — correcta: <b>'+it.o[it.a]+'</b>':'')+'<br>'+it.e+(it.k?'<br><i>'+it.k+'</i>':'')+'<br><small>Fuente: '+it.s+'</small></div>';}
+return h+(it.ai&&rev.has(it)?'<div class="warn">Respuesta propuesta por la IA: el PDF no trae clave oficial.</div>':'')+'</div>';}).join('');score();}
+ql.onclick=e=>{const b=e.target.closest('button');if(!b||b.disabled)return;const it=list[b.dataset.i],a=b.dataset.a;
+if(b.dataset.j!==undefined)res.set(it,{c:+b.dataset.j,ok:+b.dataset.j==it.a});
+else if(a=='rv')rev.add(it);else if(a=='y')res.set(it,{ok:true});else if(a=='n')res.set(it,{ok:false});render();};
+$('.qbar',root).onclick=e=>{const a=e.target.dataset.a;if(!a)return;
+if(a=='sh'){for(let i=list.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[list[i],list[j]]=[list[j],list[i]];}}
+if(a=='rs'){list=all.slice();res.clear();rev.clear();}
+if(a=='rt'){const w=list.filter(i=>res.get(i)&&!res.get(i).ok);if(!w.length){sc.textContent='No tienes preguntas incorrectas 🎉';return;}list=w;w.forEach(i=>{res.delete(i);rev.delete(i);});}
+render();};
+render();}
+const R=(q,a,e,s,x)=>Object.assign({real:1,q,a,e,s},x||{});
+quiz('#qr',[
+R("Una de las formas evolutivas del <i>Trypanosoma cruzi</i> tiene kinetoplasto posterior al núcleo:","Tripomastigoto","En el tripomastigoto el kinetoplasto es subterminal y posterior al núcleo; en el epimastigoto es anterior.","Banco (4 exámenes repetida) · Diap. 425 · Atías cap. 28"),
+R("Diferencia entre epimastigoto y tripomastigoto:","Ubicación del kinetoplasto. Epimastigoto: anterior al núcleo, forma de multiplicación del parásito. Tripomastigoto: posterior al núcleo, no se multiplica (infectante).","Epimastigoto se multiplica en el intestino del triatomino; tripomastigoto es la forma infectante.","Banco (varios exámenes) · Diap. 425 · Atías"),
+R("Señale tres alteraciones del ECG en la fase aguda de la enfermedad de Chagas:","Taquicardia sinusal, bajo voltaje de QRS, alteración primaria de la onda T y alargamiento del intervalo PR.","Coincide con Atías (taquicardia sinusal, repolarización alterada, QRS de bajo voltaje, PR alargado). Una versión del banco escribe «PS» por «PR» (error de tipeo). BRD y extrasístoles son de la fase crónica.","Banco (Ex. II Unidad) · Atías cap. 28"),
+R("Tratamiento para la enfermedad de Chagas:","Nifurtimox 10 mg/kg, 3 a 4 veces al día por 2 a 3 meses. Benznidazol 600 mg, 2 veces al día por 30 días.","Coincide con la diap. 440. Otras versiones del banco dan nifurtimox 15–20 mg/kg/día × 30 días (y «profilaxis»). Dato de examen, no pauta clínica.","Banco · Diap. 440"),
+R("El signo de Romaña se caracteriza por: a) ser absceso b) ser necrótico c) adenopatía satélite d) todos e) ninguno",2,"Es edema periocular unilateral indoloro con adenopatía satélite (ganglio preauricular, sin supuración).","Banco (Ex. III) · Diap. 433 · Atías",{o:["Ser absceso","Ser necrótico","Adenopatía satélite","Todos","Ninguno"]}),
+R("¿Cuáles son las zonas chagásicas de nuestro país?","Valles de la costa sur, Tambo, Arequipa, Piura, Cajamarca, Pucallpa (versiones del banco agregan Moquegua).","Coincide con la diap. 429.","Banco · Diap. 429"),
+R("El vector identificado en la selva alta de nuestro país es:","Panstrongylus geniculatus (una versión del banco); otras versiones: Triatoma infestans.","Hay discrepancia entre versiones del banco. Las diapositivas solo nombran a T. infestans (chirimacha) para el Perú; Atías cita P. geniculatus como vector silvestre en Brasil.","Banco · Diap. 429 · Atías"),
+R("La fase aguda de la enfermedad de Chagas se presenta en un:",2,"Solo ~5% de los infectados tiene fase aguda sintomática.","Banco (Ex. IV) · Atías",{o:["7%","3%","5%","10%","Ninguna"],k:"Clave tomada de otra versión de la misma pregunta (Ex. II Unidad: 5%); esta copia no marca clave."}),
+R("El método de diagnóstico más importante de la fase crónica es:","Xenodiagnóstico (diagnóstico parasitológico directo).","Atías: sirve para fase aguda y crónica. Una versión de 2013 escribe «semidiagnóstico» (error).","Banco (varios exámenes) · Atías"),
+R("Señale las principales degeneraciones e infiltraciones en el Chagas:","Infiltraciones linfocitarias y perivasculares; degeneración hialina, cérea, granulomatosa y grasa. (Versión 2013: degeneración cérea y grasa; infiltración intersticial difusa y edema interfibrilar.)","Atías: lesiones vasculares y perivasculares, infiltrados linfocitarios difusos en la fase crónica. Los términos «cérea/grasa» provienen solo del banco.","Banco (Ex. II Unidad p.7, 2013) · Atías"),
+R("Las degeneraciones e infiltraciones se presentan en (2 parasitosis):","Enfermedad de Chagas y toxoplasmosis (otra versión agrega amebiasis).","Pregunta de patología general del banco.","Banco (Ex. 2 y I Unidad)"),
+R("Dos ejemplos de ingreso pasivo y activo a un huésped:","Pasivo: acariasis. Activo: enfermedad de Chagas.","Pregunta de generalidades; el Chagas es de ingreso activo (tripomastigotos penetran por piel/mucosas).","Banco (Ex. 3)"),
+R("¿Qué parásito produce acción patógena como necrosis?","Ascariasis, amebiasis, toxoplasmosis, tripanosomosis.","La tripanosomosis destruye las células parasitadas al romperse los pseudoquistes.","Banco (Ex. 1) · Atías"),
+R("Señale cuatro parasitosis causas de morbimortalidad:","Malaria, tripanosoma, leishmaniasis, fasciolasis en Puno (otra versión: malaria, leishmaniasis, esquistosomosis, filariosis).","El banco da dos versiones distintas.","Banco (Ex. 1 y p.34)"),
+R("En la patología de la tripanosomiasis existen dos tipos de reacción:","Propuesta: inflamación aguda por el parásito (predominio polimorfonuclear) y reacción crónica inmunitaria linfoplasmocitaria.","El PDF no trae clave. Propuesta basada en diap. 432 (aguda por parásitos; crónica por mecanismos inmunitarios) y Atías.","Banco (Ex. IV, sin clave) · Diap. 432 · Atías",{ai:1})
+]);
+const G=(lvl,q,o,a,e,s)=>({lvl,q,o,a,e,s});
+quiz('#qg',[
+G("Básico","¿Cuál es la forma infectante de <i>T. cruzi</i> para el ser humano?",["Amastigoto","Epimastigoto","Tripomastigoto metacíclico","Trofozoíto"],2,"Se elimina en las deyecciones del vector y no se multiplica.","Diap. 425, 428"),
+G("Básico","¿Cómo se llama el vector en el Perú?",["Vinchuca","Chirimacha","Barbeiro","Pito"],1,"Vinchuca: Argentina/Chile; barbeiro: Brasil; pito: Colombia.","Diap. 426"),
+G("Básico","Verdadero o falso: <i>T. cruzi</i> se transmite principalmente por la saliva del triatomino durante la picadura.",["Verdadero","Falso"],1,"Es por las deyecciones depositadas en piel o mucosas.","Diap. 431 · Atías"),
+G("Básico","¿Qué forma se multiplica dentro de las células del mamífero?",["Tripomastigoto","Epimastigoto","Amastigoto","Esquizonte"],2,"Por fisión binaria, formando pseudoquistes.","Diap. 425 · Atías"),
+G("Intermedio","Relacione: 1 tripomastigoto, 2 epimastigoto, 3 amastigoto con A infectante que no se multiplica, B se multiplica en el intestino del triatoma, C se multiplica en células del mamífero:",["1A, 2B, 3C","1B, 2A, 3C","1C, 2B, 3A","1A, 2C, 3B"],0,"Resume el rol de cada forma.","Diap. 425"),
+G("Intermedio","El método más útil al final de la fase aguda, cuando hay pocos parásitos, es:",["Gota gruesa","Strout (centrifugación)","IFI","HAI"],1,"Strout concentra parásitos en la parte final de la fase aguda.","Atías cap. 28"),
+G("Intermedio","Los megaórganos de la fase crónica se explican principalmente por:",["Obstrucción por quistes","Denervación por destrucción neuronal","Toxinas del insecto","Hemólisis"],1,"Teoría de Köberle: pérdida de neuronas de plexos parasimpáticos.","Diap. 434 · Atías"),
+G("Intermedio","La infección congénita ocurre sobre todo en:",["El primer trimestre","La segunda mitad de la gestación","Solo durante el parto","La lactancia"],1,"Produce fetopatías, no embriopatías.","Diap. 431 · Atías"),
+G("Intermedio","Verdadero o falso: los fármacos antiparasitarios revierten las lesiones crónicas ya establecidas.",["Verdadero","Falso"],1,"Pueden detener la infección, pero no actúan sobre lesiones establecidas.","Atías cap. 28"),
+G("Avanzado","Niña de 3 años de la costa sur, con edema bipalpebral unilateral violáceo indoloro, adenopatía preauricular y fiebre. ¿Diagnóstico y método inicial?",["Chagas crónico; xenodiagnóstico","Chagas agudo (Romaña-Mazza); sangre fresca o gota gruesa","Leishmaniosis; IFI","Toxoplasmosis; HAI"],1,"Complejo oftalmoganglionar de la fase aguda: se buscan tripomastigotos en sangre.","Diap. 433 · Atías"),
+G("Avanzado","Varón de 45 años de zona endémica con disfagia y regurgitación; ECG con bloqueo de rama derecha y hemibloqueo anterior izquierdo. ¿Qué fase y qué estudio parasitológico/serológico sirve?",["Aguda; gota gruesa","Latente; ninguno","Crónica; xenodiagnóstico, ELISA o IFI","Congénita; sangre fresca"],2,"Megaesófago + alteraciones de conducción = fase crónica.","Diap. 434, 438 · Atías"),
+G("Avanzado","Recién nacido prematuro, hepatoesplenomegalia, convulsiones; madre de zona endémica; sin chagoma. ¿Qué sospecha y qué examen rápido?",["Chagas transfusional; ELISA","Chagas congénito; sangre fresca","Chagas crónico; xenodiagnóstico","Toxoplasmosis; gota gruesa"],1,"La forma congénita no presenta chagoma de inoculación; el examen directo de sangre fresca es el método rápido.","Atías cap. 28")
+]);
+</script></body></html>
